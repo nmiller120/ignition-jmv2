@@ -1,8 +1,8 @@
 # Development Environment Reference
 
-HM SVR 02  |  November 13 2026
+HM SVR 02  |  November 14 2026
 
-This reference describes the Linux host, the three services, persistent storage, and Git configuration used by the two-developer Ignition environment. The [Service Access and Usage guide](Service_Access_and_Usage.md) contains login and operating procedures. Service passwords are supplied in `.env`. This private development repository intentionally permits `.env` to be committed.
+This reference describes the Linux host, the two local services, persistent storage, and Git configuration used by the two-developer Ignition environment. The [Service Access and Usage guide](Service_Access_and_Usage.md) contains login and operating procedures. Service passwords are supplied in `.env`. This private development repository intentionally permits `.env` to be committed.
 
 ## Host and purpose
 
@@ -14,15 +14,14 @@ Ignition Standard 8.3.9 runs at http://hm-svr-02:8088. It currently uses trial l
 
 SQL Server 2022 Developer Edition is published at hm-svr-02,1433. Its application database is IgnitionDev. The ignition login has db_owner rights within that database. The sa login administers the SQL Server instance. MSSQL_MEMORY_LIMIT_MB is set to 2048.
 
-Gitea runs at http://hm-svr-02:3000 and provides Git SSH on port 2222. It uses SQLite. Registration and Actions are disabled. The installed binary reported version 28.3.0. Compose pins the downloaded image by digest.
+Git hosting is provided by the private GitHub repository [nmiller120/ignition-jmv2](https://github.com/nmiller120/ignition-jmv2). Gitea was removed from hm-svr-02 on November 14, 2026.
 
-Docker starts at boot. All three services use restart policy unless-stopped. The nmiller42 account belongs to the Docker group, which provides root-equivalent control of the host.
+Docker starts at boot. Both local services use restart policy unless-stopped. The nmiller42 account belongs to the Docker group, which provides root-equivalent control of the host.
 
 ## Compose projects
 
 ```text
 /home/nmiller42/docker/Ignition/compose.yaml
-/home/nmiller42/docker/Gitea/compose.yaml
 ```
 
 Ignition and SQL Server share the ignition-dev Compose network. Ignition connects to sqlserver:1433 using the Microsoft SQLServer JDBC driver. The IgnitionDev connection uses encryption with trustServerCertificate=true for the development server certificate.
@@ -54,34 +53,38 @@ Container: /var/opt/mssql
 
 The volume contains database files, transaction logs, system databases, and SQL Server state. Its data subfolder contains database data and log files. Host access requires root privileges. SQL Server data remains in this Docker-managed volume.
 
-## Gitea storage
+## Retired Gitea installation
+
+Gitea's container, Docker network, and image were removed. It no longer runs or restarts at boot, and ports 3000 and 2222 are no longer published by Gitea. Its files remain on disk for optional recovery:
 
 ```text
-/home/nmiller42/docker/Gitea/data/ -> /data
+/home/nmiller42/docker/Gitea/data/
+/home/nmiller42/docker/Gitea/compose.yaml.retired
+/home/nmiller42/docker/Gitea/admin-credentials.txt
 ```
 
-This persistent directory holds Gitea configuration, its SQLite database, hosted repositories, SSH host keys, and application state. It must be included in an environment backup.
+These files are historical recovery material and are not required for normal development or rebuilding Ignition. They consume disk space but no running CPU or RAM resources.
 
 ## Git and private files
 
 ```text
 Working repository: /home/nmiller42/docker/Ignition
 Branch: main
-Remote: ssh://git@hm-svr-02:2222/nmiller42/Ignition.git
-Web: http://hm-svr-02:3000/nmiller42/Ignition
+Remote: git@github.com:nmiller120/ignition-jmv2.git
+Web: https://github.com/nmiller120/ignition-jmv2
 ```
 
-The private repository has a manual workflow. The local repository contained commit 2309f64, titled Iniitial Ignition configuration, when this package was prepared. No automatic commit job or CI runner was configured.
+The private repository has a manual workflow. The origin remote is GitHub, and main tracks origin/main. No automatic commit job or CI runner was configured.
 
-The .gitignore excludes the complete ignition/data folder, recovery files, caches, logs, internal databases, backups, keys, and selected authentication and secret-provider resource folders. Root-level .env are explicitly permitted for version control by the development environment owner. Eligible shared gateway resources and projects remain available for commits. Review each diff because future configuration can introduce new sensitive values.
+The .gitignore excludes the complete ignition/data folder, recovery files, caches, logs, internal databases, backups, keys, and selected authentication and secret-provider resource folders. The root-level .env file is explicitly permitted for version control by the development environment owner. Eligible shared gateway resources and projects remain available for commits. Review each diff because future configuration can introduce new sensitive values.
 
-The repository uses /home/nmiller42/.ssh/ignition_gitea through its local core.sshCommand setting. The public key is registered as a write-enabled deploy key for this repository. Its trusted host key is recorded in /home/nmiller42/.ssh/gitea_known_hosts. This setup belongs to the server working copy.
+The repository uses /home/nmiller42/.ssh/ignition_github through its local core.sshCommand setting. The public key is registered in GitHub as a write-enabled deploy key for ignition-jmv2. The private key stays on the server outside Git; this key authorizes pulls and pushes to that repository. Its trusted host key is recorded in /home/nmiller42/.ssh/github_known_hosts. This setup belongs to the server working copy.
 
 ## Credentials and recovery
 
-Ignition and SQL Server provisioning passwords are saved in the Ignition .env file. The database password used by Ignition is also stored in ignition/data/secrets/database-password and referenced through DockerSecrets / DatabasePassword. Gitea login reference values are included in .env as GITEA_ADMIN_USERNAME and GITEA_ADMIN_PASSWORD. The original Gitea provisioning record also remains at /home/nmiller42/docker/Gitea/admin-credentials.txt. Changes made later through service interfaces may leave these saved values out of date.
+Ignition and SQL Server provisioning passwords are saved in the Ignition .env file. The database password used by Ignition is also stored in ignition/data/secrets/database-password and referenced through DockerSecrets / DatabasePassword. Historical Gitea login reference values remain in .env as GITEA_ADMIN_USERNAME and GITEA_ADMIN_PASSWORD; they are no longer used by any running service. The original Gitea provisioning record also remains at /home/nmiller42/docker/Gitea/admin-credentials.txt. Changes made later through service interfaces may leave these saved values out of date.
 
-docker compose down preserves bind-mounted files and named volumes. Adding -v deletes Compose-managed named volumes, including the active SQL Server volume. Git contains only selected configuration. Full recovery also needs service credentials, gateway runtime data, SQL backups, and Gitea data. No scheduled off-machine backup was configured.
+docker compose down preserves bind-mounted files and named volumes. Adding -v deletes Compose-managed named volumes, including the active SQL Server volume. Git contains only selected configuration. Full recovery also needs service credentials, gateway runtime data, SQL backups, and access to the GitHub repository. No scheduled off-machine backup was configured.
 
 The former ignition-dev_ignition-data named volume and .deployment-backups directories were retained as migration recovery copies. They are historical snapshots and can become stale.
 
@@ -89,24 +92,24 @@ The former ignition-dev_ignition-data named volume and .deployment-backups direc
 
 ```text
 https://docs.inductiveautomation.com/docs/8.3/tutorials/version-control-guide
-https://docs.gitea.com/installation/install-with-docker/
+https://docs.github.com/en/authentication/connecting-to-github-with-ssh/managing-deploy-keys
 ```
 
 ## Development credential policy
 
-As of November 14, 2026, the owner has chosen to allow the root `.env` files in Git for this development environment. Anyone with access to the repository or its history can read committed passwords. Keep these credentials specific to this environment. Update the saved values when changing service passwords. Runtime data, SSH private keys, and excluded gateway authentication resources remain outside Git. Use `./setup.sh` to initialize the database and gateway connection after cloning; see the rebuild procedure below.
+As of November 14, 2026, the owner has chosen to allow the root `.env` file in Git for this development environment. Anyone with access to the repository or its history can read committed passwords. Keep these credentials specific to this environment. Update the saved values when changing service passwords. Runtime data, SSH private keys, and excluded gateway authentication resources remain outside Git. Use `./setup.sh` to initialize the database and gateway connection after cloning; see the rebuild procedure below.
 
 ## Credential variable reference
 
-The repository root `.env` is the consolidated saved credential reference. Docker Compose reads it automatically. Use `IGNITION_ADMIN_PASSWORD` for Ignition admin, `MSSQL_SA_PASSWORD` for SQL Server sa, `DB_PASSWORD` for the ignition database login, and `GITEA_ADMIN_USERNAME` / `GITEA_ADMIN_PASSWORD` for Gitea. The Gitea entries document the existing account and are not applied by Compose. Existing database logins and gateway accounts require service-level password changes. Ignition also reads its database password from `ignition/data/secrets/database-password`; keep that runtime secret synchronized when rotating the database login password.
+The repository root `.env` is the consolidated saved credential reference. Docker Compose reads it automatically. Use `IGNITION_ADMIN_PASSWORD` for Ignition admin, `MSSQL_SA_PASSWORD` for SQL Server sa, `DB_PASSWORD` for the ignition database login, with no GitHub password required by Compose. The retained `GITEA_ADMIN_USERNAME` / `GITEA_ADMIN_PASSWORD` entries are historical references for the retired service and are unused by this environment. Existing database logins and gateway accounts require service-level password changes. Ignition also reads its database password from `ignition/data/secrets/database-password`; keep that runtime secret synchronized when rotating the database login password.
 
 
 ## Rebuild from a fresh clone
 
-On a Linux host with Docker Engine, Docker Compose v2, Python 3, and Git installed, clone this repository using your Gitea account or SSH key. The current Compose file expects host UID/GID 1000 and available ports 8088, 8043, and 1433. The host account must have access to Docker.
+On a Linux host with Docker Engine, Docker Compose v2, Python 3, and Git installed, clone this repository using an SSH key authorized for your GitHub account or this repository. The current Compose file expects host UID/GID 1000 and available ports 8088, 8043, and 1433. The host account must have access to Docker.
 
 ```bash
-git clone ssh://git@hm-svr-02:2222/nmiller42/Ignition.git Ignition
+git clone git@github.com:nmiller120/ignition-jmv2.git Ignition
 cd Ignition
 chmod +x setup.sh
 ./setup.sh
@@ -118,6 +121,6 @@ You can rerun `./setup.sh`. Existing databases are retained, and existing login 
 
 `IGNITION_ADMIN_PASSWORD` initializes a new gateway admin account; editing it does not reset an existing account. `MSSQL_SA_PASSWORD` must match an existing SQL volume. `DB_PASSWORD` must match an existing `ignition` login. Shell environment overrides follow normal Compose precedence.
 
-This reconstructs the base database, login, connection, and committed Ignition configuration/projects. Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. Gitea itself and its accounts are managed separately; its `.env` entries are a login reference only. Commit and push `setup.sh`, `.env`, and the updated guides manually before rebuilding from a clone. Git SSH credentials are specific to each machine and are not included in the clone.
+This reconstructs the base database, login, connection, and committed Ignition configuration/projects. Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. GitHub access must be configured separately on each machine; setup.sh does not create GitHub accounts or SSH keys. Commit and push `setup.sh`, `.env`, and the updated guides manually before rebuilding from a clone. Git SSH credentials are specific to each machine and are not included in the clone.
 
 Fresh-clone test note: the tracked OPC UA connection refers to the excluded `opcua-module` user source. A fresh gateway may log an OPC UA authentication warning until that user source/connection is restored or configured. Database connectivity is verified independently by `setup.sh`.
