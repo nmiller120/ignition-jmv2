@@ -46,3 +46,6 @@ ignition/config/core/ignition/secret-provider/
 
 # Private service credential care package
 /passwords.txt
+
+# Development-only decision to version saved service credentials
+!/.env

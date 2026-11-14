@@ -2,7 +2,7 @@
 
 HM SVR 02  |  November 13 2026
 
-Use this guide to connect from Windows, develop in Ignition and SQL Server, and commit changes manually to Gitea. Commands identify their intended machine. Consult passwords.txt for the saved service passwords and the [Environment Setup reference](Environment_Setup.md) for storage details.
+Use this guide to connect from Windows, develop in Ignition and SQL Server, and commit changes manually to Gitea. Commands identify their intended machine. Consult .env for the saved service passwords and the [Environment Setup reference](Environment_Setup.md) for storage details.
 
 ## Connect to Linux from Windows PowerShell
 
@@ -14,7 +14,7 @@ This is the verified passwordless SSH key on Nick's workstation. Port 22 is the 
 
 ## Log in to Ignition
 
-Open http://hm-svr-02:8088 in a browser and log in as admin using passwords.txt. Use Launch Designer, or install the Designer Launcher from the gateway. Add this gateway in the launcher and open or create your development project. Save Designer changes before reviewing them with Git.
+Open http://hm-svr-02:8088 in a browser and log in as admin using .env. Use Launch Designer, or install the Designer Launcher from the gateway. Add this gateway in the launcher and open or create your development project. Save Designer changes before reviewing them with Git.
 
 Under Connections > Databases > Connections, IgnitionDev should show VALID. Trial mode has a time limit and may require a trial reset through the gateway for continued development. No production license was activated.
 
@@ -34,7 +34,7 @@ Use the ignition password for development within IgnitionDev. Use sa and its sep
 
 ## Log in to Gitea
 
-Open http://hm-svr-02:3000 and log in as nmiller42 with the password in passwords.txt. The repository is http://hm-svr-02:3000/nmiller42/Ignition. The account was created with the placeholder email nmiller42@hm-svr-02.local. Replace it with your preferred email in account settings. The administrator can create an account for the second developer and grant repository access.
+Open http://hm-svr-02:3000 and log in as nmiller42 with the password in .env. The repository is http://hm-svr-02:3000/nmiller42/Ignition. The account was created with the placeholder email nmiller42@hm-svr-02.local. Replace it with your preferred email in account settings. The administrator can create an account for the second developer and grant repository access.
 
 ## Set your commit identity
 
@@ -100,8 +100,36 @@ Database connection faulted. Check SQL Server container health and Ignition's co
 
 Slow startup. Check docker compose logs and free -h. Container recreation may spend time updating file ownership. The host has limited RAM and uses swap.
 
-Password mismatch. passwords.txt contains saved provisioning values. A later password change may require updating the corresponding application configuration and this private record.
+Password mismatch. .env contains saved provisioning values. A later password change may require updating the corresponding application configuration and this private record.
 
 ## Backup scope
 
 Keep off-machine copies of gateway backups and private gateway files, SQL Server backups, and Gitea configuration and data. Use service-aware backups or stop the relevant service before a filesystem copy. A live copy of database files may be inconsistent. Git history covers committed files and does not capture SQL database rows, all gateway state, or uncommitted work.
+
+## Development credential policy
+
+As of November 14, 2026, the owner has chosen to allow the root `.env` files in Git for this development environment. Anyone with access to the repository or its history can read committed passwords. Keep these credentials specific to this environment. Update the saved values when changing service passwords. Runtime data, SSH private keys, and excluded gateway authentication resources remain outside Git. Use `./setup.sh` to initialize the database and gateway connection after cloning; see the rebuild procedure below.
+
+## Credential variable reference
+
+The repository root `.env` is the consolidated saved credential reference. Docker Compose reads it automatically. Use `IGNITION_ADMIN_PASSWORD` for Ignition admin, `MSSQL_SA_PASSWORD` for SQL Server sa, `DB_PASSWORD` for the ignition database login, and `GITEA_ADMIN_USERNAME` / `GITEA_ADMIN_PASSWORD` for Gitea. The Gitea entries document the existing account and are not applied by Compose. Existing database logins and gateway accounts require service-level password changes. Ignition also reads its database password from `ignition/data/secrets/database-password`; keep that runtime secret synchronized when rotating the database login password.
+
+
+## Rebuild from a fresh clone
+
+On a Linux host with Docker Engine, Docker Compose v2, Python 3, and Git installed, clone this repository using your Gitea account or SSH key. The current Compose file expects host UID/GID 1000 and available ports 8088, 8043, and 1433. The host account must have access to Docker.
+
+```bash
+git clone ssh://git@hm-svr-02:2222/nmiller42/Ignition.git Ignition
+cd Ignition
+chmod +x setup.sh
+./setup.sh
+```
+
+Review `.env` before running. The script uses Docker Compose's environment parser, starts SQL Server, creates `IgnitionDev` and the `ignition` login when absent, grants that login `db_owner` in `IgnitionDev`, and verifies its password. It seeds missing Ignition runtime files, writes the database password from `DB_PASSWORD` to the runtime secret file, and configures the `DockerSecrets` provider and `IgnitionDev` connection. It then waits for Ignition to be healthy and verifies a database session from the gateway. First startup can take several minutes.
+
+You can rerun `./setup.sh`. Existing databases are retained, and existing login passwords are checked rather than reset. The script stops and starts Ignition when applying its connection configuration, so run it when a short interruption is acceptable. An error exits with a nonzero status; inspect `docker compose ps` and service logs before retrying. Normal daily startup remains `docker compose up -d`.
+
+`IGNITION_ADMIN_PASSWORD` initializes a new gateway admin account; editing it does not reset an existing account. `MSSQL_SA_PASSWORD` must match an existing SQL volume. `DB_PASSWORD` must match an existing `ignition` login. Shell environment overrides follow normal Compose precedence.
+
+This reconstructs the base database, login, connection, and committed Ignition configuration/projects. Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. Gitea itself and its accounts are managed separately; its `.env` entries are a login reference only. Commit and push `setup.sh`, `.env`, and the updated guides manually before rebuilding from a clone. Git SSH credentials are specific to each machine and are not included in the clone.
