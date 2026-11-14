@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "readOnly": false,
+    "type": "com.inductiveautomation.OpcUaServerType"
+  },
+  "settings": {
+    "advanced": {
+      "acknowledgeTimeout": 5000,
+      "browseOrigin": "OBJECTS_FOLDER",
+      "connectTimeout": 5000,
+      "deprecatedDataTypeDictionarySupport": false,
+      "maxArrayLength": 2147483647,
+      "maxMessageSize": 33554432,
+      "maxNotificationsPerPublish": 65535,
+      "maxPendingPublishRequests": 2,
+      "maxPerOperation": 8192,
+      "maxReferencesPerNode": 8192,
+      "maxStringLength": 2147483647,
+      "requestTimeout": 60000,
+      "sessionTimeout": 120000,
+      "timestampSource": "OPC_PREFER_SOURCE"
+    },
+    "authentication": {
+      "authenticationType": "USERNAME",
+      "password": {
+        "data": {
+          "ciphertext": "-w70VzRRmjLSRw",
+          "encrypted_key": "FOMsbSyIOjHZwDEL4Se2VGfNkXndXoFw4rUowEVNkByO1tpDkNxlWg",
+          "iv": "1SUVpBGlf_EHh9NN",
+          "protected": "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIiwiaWF0IjoxNzk0NjIxMjYwLCJ6aXAiOiJERUYifQ",
+          "tag": "dVyGIThtL8bDfvOtq9ri1A"
+        },
+        "type": "Embedded"
+      },
+      "username": "opcuauser"
+    },
+    "configVersion": 2,
+    "endpoint": {
+      "discoveryUrl": "opc.tcp://localhost:62541/discovery",
+      "endpointUrl": "opc.tcp://localhost:62541",
+      "hostOverride": "",
+      "securityMode": "SignAndEncrypt",
+      "securityPolicy": "Basic256Sha256"
+    },
+    "failover": {
+      "discoveryUrl": "",
+      "enabled": false,
+      "endpointUrl": "",
+      "hostOverride": "",
+      "threshold": 3
+    },
+    "keepAlive": {
+      "failuresAllowed": 1,
+      "interval": 15000,
+      "timeout": 10000
+    },
+    "security": {
+      "certificateValidationEnabled": true,
+      "keyStoreAlias": "client",
+      "keyStoreAliasPassword": {
+        "data": {
+          "ciphertext": "aM5hEYI-MyRfKQ",
+          "encrypted_key": "BXQiDPeKwicwdf44ujuexoGAUx7KQpx80q1FdxLm7n-brnN37BUGzg",
+          "iv": "OlsKx_iIvEvylTZ-",
+          "protected": "eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIiwiaWF0IjoxNzk0NjIxMjYwLCJ6aXAiOiJERUYifQ",
+          "tag": "4M0-f8T_4QK7SbKIpJPy3w"
+        },
+        "type": "Embedded"
+      }
+    }
+  }
+}

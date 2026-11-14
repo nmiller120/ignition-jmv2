@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "lock.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 462,
+    "lastModificationSignature": "6c16eccd3e79517ac21fb8a38aa2ffa7166ed42cf4ba960139bb1992b30b45bf",
+    "height": 24
+  }
+}

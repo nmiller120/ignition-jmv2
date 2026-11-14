@@ -1,0 +1,47 @@
+# Local credentials and deployment recovery files
+.env
+.env.*
+password.txt
+*password*.txt
+secrets/
+**/secrets/
+.deployment-backups/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Ignition runtime databases, caches, logs, and backups
+**/.resources/
+**/*.idb
+**/*.idb-*
+**/db/
+**/metricsdb/
+**/var/
+**/logs/
+**/autobackup/
+**/jar-cache/
+**/certificates/
+**/keystore/
+**/config/local/
+**/config/resources/local/
+**/.container-init.conf
+**/*.digest.json
+**/migration-log-*.md
+**/conversion-report.txt
+**/.alarms_*
+*.log
+*.tmp
+*.bak
+*.gwbk
+
+# Gateway authentication and encryption configuration
+ignition/config/core/ignition/user-source/
+ignition/config/core/ignition/identity-provider/
+ignition/config/core/ignition/api-key/
+ignition/config/core/ignition/secret-provider/
+**/keys/
+
+# Full gateway runtime data, including local settings and secrets
+/ignition/data/

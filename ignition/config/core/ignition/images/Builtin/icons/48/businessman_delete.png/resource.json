@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "businessman_delete.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 2030,
+    "lastModificationSignature": "2bc9e755c20e2b468f6abb528108161f6d933e0251a5e7f933cd9d5863f24bf5",
+    "height": 48
+  }
+}

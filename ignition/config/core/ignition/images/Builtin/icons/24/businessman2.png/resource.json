@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "businessman2.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 990,
+    "lastModificationSignature": "dacb680e38dd57467465cec3e0cb21327433bdc3b1d5a6d89f7aef59af89df17",
+    "height": 24
+  }
+}

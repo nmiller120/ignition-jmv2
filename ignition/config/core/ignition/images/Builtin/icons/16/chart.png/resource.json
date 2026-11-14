@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "chart.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 424,
+    "lastModificationSignature": "a3dbc05370a8039a4e3e0f22aeb8daee692e7f156396fc3d15502be5b3d6a2a7",
+    "height": 16
+  }
+}

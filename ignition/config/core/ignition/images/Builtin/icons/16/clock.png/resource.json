@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "clock.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 491,
+    "lastModificationSignature": "c2faa58cdbf71991dd172c1d2d96f905f80f08d6cb1d2c3b3bb780c7a38589e1",
+    "height": 16
+  }
+}

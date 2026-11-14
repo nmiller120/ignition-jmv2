@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "arrow_up_green.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 299,
+    "lastModificationSignature": "1ffa450ad706f8ee4e0a854a2fc7b7cb235417ca0add4d2a1446a4a912661b7d",
+    "height": 16
+  }
+}

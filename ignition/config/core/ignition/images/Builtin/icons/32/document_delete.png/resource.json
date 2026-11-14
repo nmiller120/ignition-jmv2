@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "document_delete.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:24Z"
+    },
+    "size": 797,
+    "lastModificationSignature": "2b53ffb374868da311005cf52a3f26ad3c8cbf592e0af731a22b126dd07a3c52",
+    "height": 32
+  }
+}

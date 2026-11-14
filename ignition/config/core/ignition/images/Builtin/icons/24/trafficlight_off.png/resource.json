@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "trafficlight_off.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 483,
+    "lastModificationSignature": "57ab41a9cd47b9a755dfa54a732342cb541c704448fe60062bd98a3b079a82ff",
+    "height": 24
+  }
+}

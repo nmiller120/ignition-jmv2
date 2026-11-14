@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "clipboard_empty.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 497,
+    "lastModificationSignature": "13164864b5bb8afad87ee3305c0bb2d7e4bcea0840616ec7850405bb9d6e5efb",
+    "height": 48
+  }
+}

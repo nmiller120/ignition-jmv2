@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "exit.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-11-14T01:53:25Z"
+    },
+    "size": 448,
+    "lastModificationSignature": "30ac1103eeb74b33b0f673a8cea70b6559ca6f38697d1e1f79d9fc61a198f32b",
+    "height": 16
+  }
+}

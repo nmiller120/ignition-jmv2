@@ -1,0 +1,17 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "unknown",
+      "timestamp": "2026-11-14T01:58:27Z"
+    },
+    "uuid": "35710ce4-c1e6-4125-a1d4-4b8fc290e6bd",
+    "lastModificationSignature": "86e35d6300bbc981465a587cefa22776d274e2ef36eb3075f05bfd164774c71a"
+  }
+}

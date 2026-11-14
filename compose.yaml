@@ -1,0 +1,47 @@
+name: ignition-dev
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    ports:
+      - "1433:1433"
+    restart: unless-stopped
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD}
+      MSSQL_MEMORY_LIMIT_MB: "2048"
+    volumes:
+      - sqlserver-data:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -Q 'SELECT 1' -b -o /dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+  ignition:
+    image: inductiveautomation/ignition:8.3.9
+    # Entrypoint adjusts ownership, then drops to UID/GID 1000.
+    user: "0:0"
+    restart: unless-stopped
+    ports:
+      - "8088:8088"
+      - "8043:8043"
+    environment:
+      ACCEPT_IGNITION_EULA: "Y"
+      GATEWAY_ADMIN_USERNAME: admin
+      GATEWAY_ADMIN_PASSWORD: ${IGNITION_ADMIN_PASSWORD}
+      IGNITION_EDITION: standard
+      DISABLE_QUICKSTART: "true"
+      TZ: America/New_York
+      IGNITION_UID: "1000"
+      IGNITION_GID: "1000"
+    command: ["-n", "hm-svr-02-dev", "-m", "768"]
+    volumes:
+      - ./ignition/data:/usr/local/bin/ignition/data
+      - ./ignition/projects:/usr/local/bin/ignition/data/projects
+      - ./ignition/config/core:/usr/local/bin/ignition/data/config/resources/core
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+volumes:
+  sqlserver-data:
