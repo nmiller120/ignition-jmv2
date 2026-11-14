@@ -132,4 +132,16 @@ Initialization preserves existing data and does not reset existing passwords. A 
 
 After pulling changes to `bootstrap/Dockerfile` or `bootstrap/ignition-init.py`, run `docker compose up -d --build`. Run `docker compose up -d` directly from the repository folder on Windows or Linux. Provisioning runs inside the initializer containers; no host setup script is required. Shell scripts are forced to LF line endings through `.gitattributes` for Windows checkouts. On Linux, the configured UID/GID is still 1000; adapt these settings and bind-mount permissions if your development account uses another ID.
 
-Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. The tracked OPC UA connection references an excluded `opcua-module` user source, which may need restoration or reconfiguration on a fresh gateway. GitHub credentials and SSH keys are not included in the clone.
+Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. On a fresh gateway, the initializer archives stale exported security settings so native commissioning creates the default identity provider and admin user from the configured environment variables. If the built-in OPC user source is absent, it archives the old local connection and one-time flags so Ignition generates matching local OPC credentials. Existing authentication resources are preserved. Archived resources are kept under `ignition/data/bootstrap-backups/`. GitHub credentials and SSH keys are not included in the clone.
+
+## Repair authentication after upgrading an older clone
+
+Stop the stack before pulling and rebuilding the initializer:
+
+```text
+docker compose down
+git pull
+docker compose up -d --build
+```
+
+Do not use -v; preserve the database volume. For an older clone with only the automatically generated temp account, initialization creates the missing default resources using that existing account without resetting its password. It also repairs the built-in local OPC connection when its opcua-module user source is missing. Customized OPC endpoints require manual review. After startup, confirm gateway login works and the built-in OPC connection shows Connected. Review any local Git changes before pulling; do not discard your project edits.
