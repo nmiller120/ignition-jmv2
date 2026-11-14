@@ -108,28 +108,39 @@ Keep off-machine copies of gateway backups and private gateway files, SQL Server
 
 ## Development credential policy
 
-As of November 14, 2026, the owner has chosen to allow the root `.env` file in Git for this development environment. Anyone with access to the repository or its history can read committed passwords. Keep these credentials specific to this environment. Update the saved values when changing service passwords. Runtime data, SSH private keys, and excluded gateway authentication resources remain outside Git. Use `./setup.sh` to initialize the database and gateway connection after cloning; see the rebuild procedure below.
+As of November 14, 2026, the owner has chosen to allow the root `.env` file in Git for this development environment. Anyone with access to the repository or its history can read committed passwords. Keep these credentials specific to this environment. Update the saved values when changing service passwords. Runtime data, SSH private keys, and excluded gateway authentication resources remain outside Git. Use `docker compose up -d` to initialize the database and gateway connection after cloning; see the rebuild procedure below.
 
 ## Credential variable reference
 
 The repository root `.env` is the consolidated saved credential reference. Docker Compose reads it automatically. Use `IGNITION_ADMIN_PASSWORD` for Ignition admin, `MSSQL_SA_PASSWORD` for SQL Server sa, `DB_PASSWORD` for the ignition database login, with no GitHub password required by Compose. The retained `GITEA_ADMIN_USERNAME` / `GITEA_ADMIN_PASSWORD` entries are historical references for the retired service and are unused by this environment. Existing database logins and gateway accounts require service-level password changes. Ignition also reads its database password from `ignition/data/secrets/database-password`; keep that runtime secret synchronized when rotating the database login password.
 
 
-## Rebuild from a fresh clone
+## Rebuild from a fresh clone (Windows or Linux)
 
-On a Linux host with Docker Engine, Docker Compose v2, Python 3, and Git installed, clone this repository using an SSH key authorized for your GitHub account or this repository. The current Compose file expects host UID/GID 1000 and available ports 8088, 8043, and 1433. The host account must have access to Docker.
+Install Docker Desktop using Linux containers on Windows, or Docker Engine with Compose v2 on Linux. Windows users can run these commands directly in PowerShell; an Ubuntu WSL distribution, host Python, and host Bash are not required. Docker Desktop must be running. GitHub authentication is configured separately on each machine.
 
-```bash
+```text
 git clone git@github.com:nmiller120/ignition-jmv2.git Ignition
 cd Ignition
-chmod +x setup.sh
-./setup.sh
+docker compose up -d
 ```
 
-Review `.env` before running. The script uses Docker Compose's environment parser, starts SQL Server, creates `IgnitionDev` and the `ignition` login when absent, grants that login `db_owner` in `IgnitionDev`, and verifies its password. It seeds missing Ignition runtime files, writes the database password from `DB_PASSWORD` to the runtime secret file, and configures the `DockerSecrets` provider and `IgnitionDev` connection. It then waits for Ignition to be healthy and verifies a database session from the gateway. First startup can take several minutes.
+Review `.env` before starting. Compose reads the three required passwords and builds the small Ignition initializer image automatically on first use. Initial downloads and startup can take several minutes. Use `docker compose up` without `-d` to watch logs in the foreground; Ctrl+C stops that foreground stack.
 
-You can rerun `./setup.sh`. Existing databases are retained, and existing login passwords are checked rather than reset. The script stops and starts Ignition when applying its connection configuration, so run it when a short interruption is acceptable. An error exits with a nonzero status; inspect `docker compose ps` and service logs before retrying. Normal daily startup remains `docker compose up -d`.
+The startup sequence is SQL Server, then `sql-init`, then `ignition-init`, then Ignition. `sql-init` waits for SQL recovery, creates `IgnitionDev` and the `ignition` login/user if absent, grants `db_owner` within that database, and verifies the application's credentials. `ignition-init` seeds missing image defaults and creates the runtime password file, file secret provider, and database connection. Both initializer containers should finish with `Exited (0)`; they do not keep consuming CPU or RAM. Ignition starts only after both succeed.
 
-`IGNITION_ADMIN_PASSWORD` initializes a new gateway admin account; editing it does not reset an existing account. `MSSQL_SA_PASSWORD` must match an existing SQL volume. `DB_PASSWORD` must match an existing `ignition` login. Shell environment overrides follow normal Compose precedence.
+```text
+docker compose ps -a
+docker compose logs sql-init ignition-init
+docker compose logs --tail 100 ignition
+```
 
-This reconstructs the base database, login, connection, and committed Ignition configuration/projects. Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. GitHub access must be configured separately on each machine; setup.sh does not create GitHub accounts or SSH keys. Commit and push `setup.sh`, `.env`, and the updated guides manually before rebuilding from a clone. Git SSH credentials are specific to each machine and are not included in the clone.
+On the local Windows or Linux workstation, open http://localhost:8088 and sign in as `admin` with `IGNITION_ADMIN_PASSWORD`. SSMS connects to `localhost,1433`, using `ignition`, `DB_PASSWORD`, database `IgnitionDev`, and Trust server certificate. Confirm the IgnitionDev connection is VALID in the gateway. When using the physical server remotely, continue using hm-svr-02 instead of localhost. Host ports 8088, 8043, and 1433 must be available. If a port is occupied, set `IGNITION_HTTP_PORT`, `IGNITION_HTTPS_PORT`, or `SQLSERVER_PORT` in `.env` (for example, `IGNITION_HTTP_PORT=18088`) and use that host port in your browser or SSMS. Internal container ports stay unchanged.
+
+For subsequent starts, use `docker compose up -d`. Stop with `docker compose down`; this preserves the SQL volume and Ignition bind mounts. Do not add `-v` unless you intend to delete the database volume. Each host has independent runtime data; cloning copies committed projects/configuration but not database rows or the server's runtime state.
+
+Initialization preserves existing data and does not reset existing passwords. A mismatch between `.env`, the existing SQL login, or Ignition's runtime secret fails initialization. Existing connection/provider settings are checked and preserved; conflicting bootstrap settings must be reviewed with the gateway stopped. Stop the stack before intentionally changing these settings. `IGNITION_ADMIN_PASSWORD` initializes a fresh gateway only. Password rotation requires service-level changes as well as updating `.env` and the runtime secret.
+
+After pulling changes to `bootstrap/Dockerfile` or `bootstrap/ignition-init.py`, run `docker compose up -d --build`. The legacy `setup.sh` is now just an optional Linux shortcut to `docker compose up -d`; no separate provisioning script is needed. Shell scripts are forced to LF line endings through `.gitattributes` for Windows checkouts. On Linux, the configured UID/GID is still 1000; adapt these settings and bind-mount permissions if your development account uses another ID.
+
+Application tables and rows require SQL migration scripts or a database backup. Excluded gateway users, certificates, and runtime settings require gateway backups or separate configuration. The tracked OPC UA connection references an excluded `opcua-module` user source, which may need restoration or reconfiguration on a fresh gateway. GitHub credentials and SSH keys are not included in the clone.

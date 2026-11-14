@@ -3,7 +3,7 @@ services:
   sqlserver:
     image: mcr.microsoft.com/mssql/server:2022-latest
     ports:
-      - "1433:1433"
+      - "${SQLSERVER_PORT:-1433}:1433"
     restart: unless-stopped
     environment:
       ACCEPT_EULA: "Y"
@@ -18,18 +18,43 @@ services:
       timeout: 5s
       retries: 30
       start_period: 30s
+  sql-init:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    restart: "no"
+    entrypoint: ["/bin/bash", "/bootstrap/sql-init.sh"]
+    environment:
+      MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD:?Set MSSQL_SA_PASSWORD in .env}
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    volumes:
+      - ./bootstrap/sql-init.sh:/bootstrap/sql-init.sh:ro
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+  ignition-init:
+    build: ./bootstrap
+    restart: "no"
+    environment:
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+      IGNITION_UID: "1000"
+      IGNITION_GID: "1000"
+    volumes:
+      - ./ignition/data:/target/data
+      - ./ignition/config/core:/target/core
+    depends_on:
+      sql-init:
+        condition: service_completed_successfully
   ignition:
     image: inductiveautomation/ignition:8.3.9
     # Entrypoint adjusts ownership, then drops to UID/GID 1000.
     user: "0:0"
     restart: unless-stopped
     ports:
-      - "8088:8088"
-      - "8043:8043"
+      - "${IGNITION_HTTP_PORT:-8088}:8088"
+      - "${IGNITION_HTTPS_PORT:-8043}:8043"
     environment:
       ACCEPT_IGNITION_EULA: "Y"
       GATEWAY_ADMIN_USERNAME: admin
-      GATEWAY_ADMIN_PASSWORD: ${IGNITION_ADMIN_PASSWORD}
+      GATEWAY_ADMIN_PASSWORD: ${IGNITION_ADMIN_PASSWORD:?Set IGNITION_ADMIN_PASSWORD in .env}
       IGNITION_EDITION: standard
       DISABLE_QUICKSTART: "true"
       TZ: America/New_York
@@ -41,7 +66,7 @@ services:
       - ./ignition/projects:/usr/local/bin/ignition/data/projects
       - ./ignition/config/core:/usr/local/bin/ignition/data/config/resources/core
     depends_on:
-      sqlserver:
-        condition: service_healthy
+      ignition-init:
+        condition: service_completed_successfully
 volumes:
   sqlserver-data:
