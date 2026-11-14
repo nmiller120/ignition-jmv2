@@ -45,3 +45,6 @@ ignition/config/core/ignition/secret-provider/
 
 # Full gateway runtime data, including local settings and secrets
 /ignition/data/
+
+# Private service credential care package
+/passwords.txt
