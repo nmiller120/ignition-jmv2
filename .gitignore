@@ -1,8 +1,6 @@
 # Local credentials and deployment recovery files
 .env
 .env.*
-password.txt
-*password*.txt
 secrets/
 **/secrets/
 .deployment-backups/
