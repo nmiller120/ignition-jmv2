@@ -1,6 +1,8 @@
 [
   {
     "dataType": "Boolean",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomBoolean1",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomBoolean1",
     "opcServer": "Ignition OPC UA Server",
@@ -9,6 +11,8 @@
   },
   {
     "dataType": "Boolean",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomBoolean2",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomBoolean2",
     "opcServer": "Ignition OPC UA Server",
@@ -17,6 +21,8 @@
   },
   {
     "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomDouble1",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomDouble1",
     "opcServer": "Ignition OPC UA Server",
@@ -25,6 +31,8 @@
   },
   {
     "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomDouble2",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomDouble2",
     "opcServer": "Ignition OPC UA Server",
@@ -33,6 +41,8 @@
   },
   {
     "dataType": "Int4",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomInteger1",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomInteger1",
     "opcServer": "Ignition OPC UA Server",
@@ -41,6 +51,8 @@
   },
   {
     "dataType": "Int4",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomInteger2",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomInteger2",
     "opcServer": "Ignition OPC UA Server",
@@ -49,6 +61,8 @@
   },
   {
     "dataType": "Int8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomLong1",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomLong1",
     "opcServer": "Ignition OPC UA Server",
@@ -57,6 +71,8 @@
   },
   {
     "dataType": "Int8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomLong2",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomLong2",
     "opcServer": "Ignition OPC UA Server",
@@ -65,6 +81,8 @@
   },
   {
     "dataType": "Int2",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomShort1",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomShort1",
     "opcServer": "Ignition OPC UA Server",
@@ -73,6 +91,8 @@
   },
   {
     "dataType": "Int2",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
     "name": "RandomShort2",
     "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomShort2",
     "opcServer": "Ignition OPC UA Server",

@@ -1,0 +1,19 @@
+{
+  "scope": "C",
+  "version": 2,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "window.bin",
+    "thumbnail.png"
+  ],
+  "attributes": {
+    "xml-format-version": 1,
+    "lastModificationSignature": "a8608f32f9dfeb88ba0c4b0a169b70c0d3b6d2302c9d14529066c8091cfb34cb",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-17T19:48:21Z"
+    },
+    "parameter-names": "tagPaths"
+  }
+}
