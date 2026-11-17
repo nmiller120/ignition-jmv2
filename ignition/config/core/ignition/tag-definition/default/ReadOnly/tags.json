@@ -1,0 +1,138 @@
+[
+  {
+    "dataType": "Boolean",
+    "name": "ReadOnlyBoolean1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyBoolean1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Boolean",
+    "name": "ReadOnlyBoolean2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyBoolean2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "ReadOnlyDouble1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyDouble1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "ReadOnlyDouble2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyDouble2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float4",
+    "name": "ReadOnlyFloat1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyFloat1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float4",
+    "name": "ReadOnlyFloat2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyFloat2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "ReadOnlyInteger1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyInteger1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "ReadOnlyInteger2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyInteger2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "ReadOnlyInteger3",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyInteger3",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "ReadOnlyInteger4",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyInteger4",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "ReadOnlyInteger5",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyInteger5",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int8",
+    "name": "ReadOnlyLong1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyLong1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int8",
+    "name": "ReadOnlyLong2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyLong2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int2",
+    "name": "ReadOnlyShort1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyShort1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int2",
+    "name": "ReadOnlyShort2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyShort2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "String",
+    "name": "ReadOnlyString1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyString1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "String",
+    "name": "ReadOnlyString2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]ReadOnly/ReadOnlyString2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  }
+]

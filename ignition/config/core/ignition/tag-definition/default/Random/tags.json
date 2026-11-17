@@ -1,0 +1,82 @@
+[
+  {
+    "dataType": "Boolean",
+    "name": "RandomBoolean1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomBoolean1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Boolean",
+    "name": "RandomBoolean2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomBoolean2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "RandomDouble1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomDouble1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "RandomDouble2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomDouble2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "RandomInteger1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomInteger1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "RandomInteger2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomInteger2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int8",
+    "name": "RandomLong1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomLong1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int8",
+    "name": "RandomLong2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomLong2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int2",
+    "name": "RandomShort1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomShort1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int2",
+    "name": "RandomShort2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Random/RandomShort2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  }
+]

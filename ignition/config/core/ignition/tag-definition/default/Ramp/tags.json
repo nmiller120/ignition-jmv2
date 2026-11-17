@@ -1,0 +1,102 @@
+[
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp0",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp0",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp3",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp3",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp4",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp4",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp5",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp5",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp6",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp6",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp7",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp7",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp8",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp8",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "historyEnabled": true,
+    "historyProvider": "Historian",
+    "name": "Ramp9",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Ramp/Ramp9",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  }
+]

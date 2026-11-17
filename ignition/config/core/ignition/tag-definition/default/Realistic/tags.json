@@ -1,0 +1,82 @@
+[
+  {
+    "dataType": "Float8",
+    "name": "Realistic0",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic0",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic3",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic3",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic4",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic4",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic5",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic5",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic6",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic6",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic7",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic7",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic8",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic8",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Realistic9",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Realistic/Realistic9",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  }
+]

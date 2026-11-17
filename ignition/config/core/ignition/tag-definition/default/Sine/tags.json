@@ -1,0 +1,82 @@
+[
+  {
+    "dataType": "Float4",
+    "name": "Sine0",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine0",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float4",
+    "name": "Sine1",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine1",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Sine2",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine2",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Sine3",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine3",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "Sine4",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine4",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int4",
+    "name": "Sine5",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine5",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int8",
+    "name": "Sine6",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine6",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Int8",
+    "name": "Sine7",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine7",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Sine8",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine8",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  },
+  {
+    "dataType": "Float8",
+    "name": "Sine9",
+    "opcItemPath": "ns\u003d1;s\u003d[simulator]Sine/Sine9",
+    "opcServer": "Ignition OPC UA Server",
+    "tagType": "AtomicTag",
+    "valueSource": "opc"
+  }
+]
