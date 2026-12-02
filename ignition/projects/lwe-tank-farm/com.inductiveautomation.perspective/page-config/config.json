@@ -1,0 +1,79 @@
+{
+  "pages": {
+    "/": {
+      "title": "",
+      "viewPath": "Main Views/Homepage"
+    },
+    "/alarms": {
+      "title": "",
+      "viewPath": "Main Views/Alarms"
+    },
+    "/blend-tank-1": {
+      "title": "",
+      "viewPath": "Main Views/Blend Tank 1"
+    },
+    "/blend-tank-2": {
+      "title": "",
+      "viewPath": "Main Views/Blend Tank 2"
+    },
+    "/bulk-acid": {
+      "title": "",
+      "viewPath": "Main Views/Bulk Acid"
+    },
+    "/cip": {
+      "title": "",
+      "viewPath": "Main Views/CIP"
+    },
+    "/flow-plates": {
+      "title": "",
+      "viewPath": "Main Views/Flow Plates"
+    },
+    "/job-management": {
+      "title": "",
+      "viewPath": "Main Views/Job Management"
+    },
+    "/tag-history": {
+      "title": "",
+      "viewPath": "Main Views/Tag History"
+    },
+    "/tank-farm": {
+      "title": "",
+      "viewPath": "Main Views/Tag History"
+    }
+  },
+  "sharedDocks": {
+    "cornerPriority": "top-bottom",
+    "left": [
+      {
+        "anchor": "fixed",
+        "autoBreakpoint": 480,
+        "content": "cover",
+        "handle": "hide",
+        "iconUrl": "",
+        "id": "LeftNav",
+        "modal": true,
+        "resizable": false,
+        "show": "onDemand",
+        "size": 350,
+        "viewParams": {},
+        "viewPath": "Docks/Left Nav"
+      }
+    ],
+    "top": [
+      {
+        "anchor": "fixed",
+        "autoBreakpoint": 480,
+        "content": "push",
+        "handle": "hide",
+        "iconUrl": "",
+        "id": "",
+        "modal": false,
+        "resizable": false,
+        "show": "visible",
+        "size": 42,
+        "viewParams": {},
+        "viewPath": "Docks/Header"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "custom": {
+    "exchange": {
+      "symbolLibrary": {
+        "showCp": false,
+        "stateOverride": "auto"
+      }
+    }
+  },
+  "propConfig": {
+    "custom.exchange.symbolLibrary.cpVis": {
+      "binding": {
+        "config": {
+          "expression": "if({session.custom.exchange.symbolLibrary.showCp}, \u0027visible\u0027, \u0027hidden\u0027)"
+        },
+        "type": "expr"
+      }
+    },
+    "custom.exchange.symbolLibrary.level": {
+      "binding": {
+        "config": {
+          "expression": "try(toDouble({[default]Exchange/SymbolLibrary/Sim/Level}), 50)"
+        },
+        "type": "expr"
+      }
+    },
+    "custom.exchange.symbolLibrary.simState": {
+      "binding": {
+        "config": {
+          "expression": "try(toStr({[default]Exchange/SymbolLibrary/Sim/StateName}), \u0027normal\u0027)"
+        },
+        "type": "expr"
+      }
+    },
+    "custom.exchange.symbolLibrary.state": {
+      "binding": {
+        "config": {
+          "expression": "if({session.custom.exchange.symbolLibrary.stateOverride} \u003d \u0027auto\u0027, {session.custom.exchange.symbolLibrary.simState}, {session.custom.exchange.symbolLibrary.stateOverride})"
+        },
+        "type": "expr"
+      }
+    },
+    "custom.exchange.symbolLibrary.stateColor": {
+      "binding": {
+        "config": {
+          "expression": "case({session.custom.exchange.symbolLibrary.state}, \u0027normal\u0027,\u0027#D1D5DB\u0027, \u0027running\u0027,\u0027#16A34A\u0027, \u0027warning\u0027,\u0027#D97706\u0027, \u0027alarm\u0027,\u0027#CA8A04\u0027, \u0027fault\u0027,\u0027#DC2626\u0027, \u0027#D1D5DB\u0027)"
+        },
+        "type": "expr"
+      }
+    },
+    "props.auth": {
+      "access": "PRIVATE",
+      "persistent": false
+    },
+    "props.device.accelerometer": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.device.identifier": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.device.timezone": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.device.type": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.device.userAgent": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.gateway": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.geolocation.data": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.geolocation.permissionGranted": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.host": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.id": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.lastActivity": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.offline.capable": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.offline.enabled": {
+      "access": "SYSTEM",
+      "persistent": false
+    },
+    "props.offline.lastSynced": {
+      "access": "SYSTEM",
+      "persistent": false
+    }
+  },
+  "props": {
+    "address": "172.18.0.1",
+    "device": {},
+    "geolocation": {},
+    "locale": "en-US",
+    "offline": {},
+    "timeZoneId": "America/New_York"
+  }
+}

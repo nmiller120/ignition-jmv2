@@ -1,0 +1,7 @@
+{
+  "title": "symbol-library",
+  "description": "Live catalogue of the 130-symbol P\u0026ID SVG library, state-driven from [default]Exchange/SymbolLibrary/Sim/*",
+  "enabled": true,
+  "inheritable": false,
+  "parent": ""
+}

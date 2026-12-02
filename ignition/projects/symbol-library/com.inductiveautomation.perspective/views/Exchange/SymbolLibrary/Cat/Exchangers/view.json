@@ -1,0 +1,623 @@
+{
+ "custom": {},
+ "params": {},
+ "propConfig": {},
+ "props": {
+  "defaultSize": {
+   "width": 1900,
+   "height": 1000
+  }
+ },
+ "root": {
+  "type": "ia.container.flex",
+  "meta": {
+   "name": "root"
+  },
+  "props": {
+   "direction": "column",
+   "style": {
+    "height": "100%",
+    "minHeight": "0px",
+    "backgroundColor": "#F6F7F9",
+    "overflow": "hidden"
+   }
+  },
+  "children": [
+   {
+    "type": "ia.display.label",
+    "meta": {
+     "name": "Bootstrap"
+    },
+    "props": {
+     "text": "",
+     "style": {
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "2px",
+      "color": "rgba(0,0,0,0)",
+      "overflow": "hidden",
+      "maxHeight": "2px"
+     }
+    },
+    "propConfig": {
+     "props.text": {
+      "binding": {
+       "type": "expr",
+       "config": {
+        "expression": "now(0)"
+       },
+       "transforms": [
+        {
+         "type": "script",
+         "code": "\timport exchange.symbolLibrary.sim as sim\n\ttry:\n\t\treturn sim.ensure_tags()\n\texcept Exception as e:\n\t\treturn 'ERR ' + str(e)"
+        }
+       ]
+      }
+     }
+    },
+    "position": {
+     "basis": "2px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.display.view",
+    "meta": {
+     "name": "Controlbar"
+    },
+    "props": {
+     "path": "Exchange/SymbolLibrary/Nav/ControlBar",
+     "params": {}
+    },
+    "position": {
+     "basis": "112px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.container.flex",
+    "meta": {
+     "name": "Content"
+    },
+    "props": {
+     "direction": "column",
+     "style": {
+      "padding": "12px 14px",
+      "gap": "8px",
+      "height": "100%",
+      "minHeight": "0px",
+      "overflow": "auto"
+     }
+    },
+    "children": [
+     {
+      "type": "ia.display.label",
+      "meta": {
+       "name": "H1"
+      },
+      "props": {
+       "text": "Exchangers - 1 symbol",
+       "style": {
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "18px",
+        "color": "#1F2933",
+        "fontWeight": "700"
+       }
+      },
+      "position": {
+       "basis": "24px",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.container.flex",
+      "meta": {
+       "name": "Grid"
+      },
+      "props": {
+       "direction": "row",
+       "style": {
+        "flexWrap": "wrap",
+        "gap": "10px",
+        "alignContent": "flex-start",
+        "padding": "4px 0 24px 0"
+       },
+       "wrap": "wrap",
+       "alignItems": "flex-start",
+       "alignContent": "flex-start"
+      },
+      "children": [
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "ExchangerShellTubePid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-exchanger-shell-tube-pid"
+          },
+          "props": {
+           "viewBox": "0 0 140 70",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "rect",
+               "id": "shell",
+               "name": "shell",
+               "x": 10,
+               "y": 8,
+               "rx": 2,
+               "width": 120,
+               "height": 54,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "tubesheet-left",
+               "name": "tubesheet-left",
+               "x1": 24,
+               "y1": 8,
+               "x2": 24,
+               "y2": 62,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1
+               }
+              },
+              {
+               "type": "line",
+               "id": "tubesheet-right",
+               "name": "tubesheet-right",
+               "x1": 116,
+               "y1": 8,
+               "x2": 116,
+               "y2": 62,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1
+               }
+              },
+              {
+               "type": "polyline",
+               "id": "tube-bundle",
+               "name": "tube-bundle",
+               "points": "24,21 112,21 112,35 24,35 24,49 116,49",
+               "fill": {
+                "paint": "#00000000"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "nozzles",
+             "name": "nozzles",
+             "elements": [
+              {
+               "type": "line",
+               "id": "nozzle-shell-in",
+               "name": "nozzle-shell-in",
+               "x1": 34,
+               "y1": 8,
+               "x2": 34,
+               "y2": 0,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "nozzle-shell-out",
+               "name": "nozzle-shell-out",
+               "x1": 106,
+               "y1": 62,
+               "x2": 106,
+               "y2": 70,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "nozzle-tube-in",
+               "name": "nozzle-tube-in",
+               "x1": 10,
+               "y1": 21,
+               "x2": 0,
+               "y2": 21,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "nozzle-tube-out",
+               "name": "nozzle-tube-out",
+               "x1": 10,
+               "y1": 49,
+               "x2": 0,
+               "y2": 49,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet",
+               "name": "cp-inlet",
+               "cx": 34,
+               "cy": 0,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-inlet-2",
+               "name": "cp-inlet-2",
+               "cx": 0,
+               "cy": 21,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet",
+               "name": "cp-outlet",
+               "cx": 106,
+               "cy": 70,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet-2",
+               "name": "cp-outlet-2",
+               "cx": 0,
+               "cy": 49,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet-audit",
+               "name": "cp-inlet-audit",
+               "cx": 34,
+               "cy": 0,
+               "r": 3.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.875
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-inlet-2-audit",
+               "name": "cp-inlet-2-audit",
+               "cx": 0,
+               "cy": 21,
+               "r": 3.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.875
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet-audit",
+               "name": "cp-outlet-audit",
+               "cx": 106,
+               "cy": 70,
+               "r": 3.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.875
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet-2-audit",
+               "name": "cp-outlet-2-audit",
+               "cx": 0,
+               "cy": 49,
+               "r": 3.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.875
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[3].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "exchanger-shell-tube-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 140 70",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-inlet · cp-inlet-2 · cp-outlet · cp-outlet-2",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: shell→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       }
+      ],
+      "position": {
+       "basis": "auto",
+       "grow": 0,
+       "shrink": 0
+      }
+     }
+    ],
+    "position": {
+     "basis": "auto",
+     "grow": 1,
+     "shrink": 1
+    }
+   }
+  ]
+ }
+}

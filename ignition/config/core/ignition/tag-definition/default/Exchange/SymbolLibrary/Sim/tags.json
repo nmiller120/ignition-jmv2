@@ -1,0 +1,72 @@
+[
+  {
+    "dataType": "Int4",
+    "defaultValue": 4000,
+    "name": "CycleMs",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Boolean",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "(toInt(floor((toMillis(now(500)) % 3600000) / max({[default]Exchange/SymbolLibrary/Sim/CycleMs}, 500))) % 5) \u003d 4",
+    "name": "EsdTripped",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  },
+  {
+    "dataType": "Float8",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "round(20 + (100 - abs(100 - (toInt(floor((toMillis(now(500)) % 3600000) / 150)) % 201))) * 1.35, 1)",
+    "name": "Flow",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  },
+  {
+    "dataType": "Float8",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "100 - abs(100 - (toInt(floor((toMillis(now(500)) % 3600000) / 200)) % 201))",
+    "name": "Level",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  },
+  {
+    "dataType": "Float8",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "round(1180 + (toInt(floor((toMillis(now(500)) % 3600000) / 500)) % 64) * 9.7, 1)",
+    "name": "Speed",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  },
+  {
+    "dataType": "Int4",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "toInt(floor((toMillis(now(500)) % 3600000) / max({[default]Exchange/SymbolLibrary/Sim/CycleMs}, 500))) % 5",
+    "name": "StateIndex",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  },
+  {
+    "dataType": "String",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "case({[default]Exchange/SymbolLibrary/Sim/StateIndex}, 0,\u0027normal\u0027, 1,\u0027running\u0027, 2,\u0027warning\u0027, 3,\u0027alarm\u0027, 4,\u0027fault\u0027, \u0027normal\u0027)",
+    "name": "StateName",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  },
+  {
+    "dataType": "Boolean",
+    "executionMode": null,
+    "executionRate": 500,
+    "expression": "(toInt(floor((toMillis(now(500)) % 3600000) / max({[default]Exchange/SymbolLibrary/Sim/CycleMs}, 500))) % 2) \u003d 1",
+    "name": "ValveOpen",
+    "tagType": "AtomicTag",
+    "valueSource": "expr"
+  }
+]

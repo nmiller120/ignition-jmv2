@@ -1,0 +1,1417 @@
+{
+ "custom": {},
+ "params": {},
+ "propConfig": {},
+ "props": {
+  "defaultSize": {
+   "width": 1900,
+   "height": 1000
+  }
+ },
+ "root": {
+  "type": "ia.container.flex",
+  "meta": {
+   "name": "root"
+  },
+  "props": {
+   "direction": "column",
+   "style": {
+    "height": "100%",
+    "minHeight": "0px",
+    "backgroundColor": "#F6F7F9",
+    "overflow": "hidden"
+   }
+  },
+  "children": [
+   {
+    "type": "ia.display.label",
+    "meta": {
+     "name": "Bootstrap"
+    },
+    "props": {
+     "text": "",
+     "style": {
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "2px",
+      "color": "rgba(0,0,0,0)",
+      "overflow": "hidden",
+      "maxHeight": "2px"
+     }
+    },
+    "propConfig": {
+     "props.text": {
+      "binding": {
+       "type": "expr",
+       "config": {
+        "expression": "now(0)"
+       },
+       "transforms": [
+        {
+         "type": "script",
+         "code": "\timport exchange.symbolLibrary.sim as sim\n\ttry:\n\t\treturn sim.ensure_tags()\n\texcept Exception as e:\n\t\treturn 'ERR ' + str(e)"
+        }
+       ]
+      }
+     }
+    },
+    "position": {
+     "basis": "2px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.display.view",
+    "meta": {
+     "name": "Controlbar"
+    },
+    "props": {
+     "path": "Exchange/SymbolLibrary/Nav/ControlBar",
+     "params": {}
+    },
+    "position": {
+     "basis": "112px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.container.flex",
+    "meta": {
+     "name": "Content"
+    },
+    "props": {
+     "direction": "column",
+     "style": {
+      "padding": "12px 14px",
+      "gap": "8px",
+      "height": "100%",
+      "minHeight": "0px",
+      "overflow": "auto"
+     }
+    },
+    "children": [
+     {
+      "type": "ia.display.label",
+      "meta": {
+       "name": "H1"
+      },
+      "props": {
+       "text": "Sensors - 3 symbols",
+       "style": {
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "18px",
+        "color": "#1F2933",
+        "fontWeight": "700"
+       }
+      },
+      "position": {
+       "basis": "24px",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.container.flex",
+      "meta": {
+       "name": "Grid"
+      },
+      "props": {
+       "direction": "row",
+       "style": {
+        "flexWrap": "wrap",
+        "gap": "10px",
+        "alignContent": "flex-start",
+        "padding": "4px 0 24px 0"
+       },
+       "wrap": "wrap",
+       "alignItems": "flex-start",
+       "alignContent": "flex-start"
+      },
+      "children": [
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "SensorMimic"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-sensor-mimic"
+          },
+          "props": {
+           "viewBox": "0 0 84 120",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "sensor/mimic",
+             "name": "sensor/mimic",
+             "elements": [
+              {
+               "type": "group",
+               "id": "sensor",
+               "name": "sensor",
+               "elements": [
+                {
+                 "type": "group",
+                 "id": "nozzle",
+                 "name": "nozzle",
+                 "transform": "translate(27.000000, 78.000000)",
+                 "elements": [
+                  {
+                   "type": "path",
+                   "id": "neck",
+                   "name": "neck",
+                   "d": "M26,17 L26,22 L4,22 L4,17 L26,17 Z",
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  },
+                  {
+                   "type": "path",
+                   "id": "Path",
+                   "name": "Path",
+                   "d": "M29,1 L29,9.81866542 L26.3069995,17 L3.69300047,17 L1,9.81866542 L1,1 L29,1 Z",
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  },
+                  {
+                   "type": "path",
+                   "id": "stick",
+                   "name": "stick",
+                   "d": "M19,22 L19,41 L11,41 L11,22 L19,22 Z",
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  }
+                 ]
+                },
+                {
+                 "type": "group",
+                 "id": "sensor-main",
+                 "name": "sensor-main",
+                 "elements": [
+                  {
+                   "type": "circle",
+                   "id": "outer-circle",
+                   "name": "outer-circle",
+                   "cx": 42,
+                   "cy": 42,
+                   "r": 39,
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  },
+                  {
+                   "type": "circle",
+                   "id": "inner-circle",
+                   "name": "inner-circle",
+                   "cx": 42,
+                   "cy": 42,
+                   "r": 29.5,
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 1
+                   }
+                  },
+                  {
+                   "type": "path",
+                   "id": "mount-bolts",
+                   "name": "mount-bolts",
+                   "d": "M47.0748147,69.5 L48.5238357,78.9292046 L48.0527326,83.5 L35.9542833,83.5 L35.4762422,78.92902 L36.932551,69.5 L47.0748147,69.5 Z M18.971336,57.8622089 L26.1429994,65.0338724 L20.5001574,72.7259394 L16.9349968,75.6248597 L8.38010132,67.0699642 L11.2742461,63.4997671 L18.971336,57.8622089 Z M65.0338724,57.8570006 L72.7259394,63.4998426 L75.6248597,67.0650032 L67.0699642,75.6198987 L63.4997671,72.7257539 L57.8622089,65.028664 L65.0338724,57.8570006 Z M78.9292046,35.4761643 L83.5,35.9472674 L83.5,48.0457167 L78.92902,48.5237578 L69.5,47.067449 L69.5,36.9251853 L78.9292046,35.4761643 Z M5.07097998,35.4762422 L14.5,36.932551 L14.5,47.0748147 L5.07079541,48.5238357 L0.5,48.0527326 L0.5,35.9542833 L5.07097998,35.4762422 Z M16.9300358,8.38010132 L20.5002329,11.2742461 L26.1377911,18.971336 L18.9661276,26.1429994 L11.2740606,20.5001574 L8.37514032,16.9349968 L16.9300358,8.38010132 Z M67.0650032,8.37514032 L75.6198987,16.9300358 L72.7257539,20.5002329 L65.028664,26.1377911 L57.8570006,18.9661276 L63.4998426,11.2740606 L67.0650032,8.37514032 Z M48.0457167,0.5 L48.5237578,5.07097998 L47.067449,14.5 L36.9251853,14.5 L35.4761643,5.07079541 L35.9472674,0.5 L48.0457167,0.5 Z",
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 1
+                   }
+                  },
+                  {
+                   "type": "rect",
+                   "id": "display",
+                   "name": "display",
+                   "x": 20.5,
+                   "y": 31.5,
+                   "rx": 1,
+                   "width": 43,
+                   "height": 21,
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 1
+                   }
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet",
+               "name": "cp-inlet",
+               "cx": 0,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet",
+               "name": "cp-outlet",
+               "cx": 84,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 42,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet-audit",
+               "name": "cp-inlet-audit",
+               "cx": 0,
+               "cy": 119,
+               "r": 3,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.75
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet-audit",
+               "name": "cp-outlet-audit",
+               "cx": 84,
+               "cy": 119,
+               "r": 3,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.75
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 42,
+               "cy": 119,
+               "r": 3,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.75
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].elements[1].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[2].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           },
+           "props.elements[0].elements[0].elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[0].elements[0].elements[0].elements[2].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "sensor-mimic",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 84 120",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet · cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: outer-circle→fill, neck→fill, stick→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "SensorPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-sensor-pid"
+          },
+          "props": {
+           "viewBox": "0 0 80 119",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "sensor/p&id",
+             "name": "sensor/p&id",
+             "elements": [
+              {
+               "type": "group",
+               "id": "sensor",
+               "name": "sensor",
+               "elements": [
+                {
+                 "type": "polygon",
+                 "id": "line-stroke",
+                 "name": "line-stroke",
+                 "points": "41 80 41 119 39 119 39 80",
+                 "fill": {
+                  "paint": "#5E5E5E",
+                  "rule": "evenodd"
+                 },
+                 "stroke": {
+                  "paint": "#00000000",
+                  "width": 1
+                 }
+                },
+                {
+                 "type": "group",
+                 "id": "body",
+                 "name": "body",
+                 "elements": [
+                  {
+                   "type": "circle",
+                   "id": "fill",
+                   "name": "fill",
+                   "cx": 40,
+                   "cy": 40,
+                   "r": 39,
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet",
+               "name": "cp-inlet",
+               "cx": 0,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet",
+               "name": "cp-outlet",
+               "cx": 80,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 40,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet-audit",
+               "name": "cp-inlet-audit",
+               "cx": 0,
+               "cy": 119,
+               "r": 2.975,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.74375
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet-audit",
+               "name": "cp-outlet-audit",
+               "cx": 80,
+               "cy": 119,
+               "r": 2.975,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.74375
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 40,
+               "cy": 119,
+               "r": 2.975,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.74375
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].elements[1].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[2].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "sensor-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 80 119",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet · cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: fill→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "SensorSimple"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-sensor-simple"
+          },
+          "props": {
+           "viewBox": "0 0 81 120",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "sensor/lsimple",
+             "name": "sensor/lsimple",
+             "elements": [
+              {
+               "type": "group",
+               "id": "sensor",
+               "name": "sensor",
+               "elements": [
+                {
+                 "type": "group",
+                 "id": "nozzle",
+                 "name": "nozzle",
+                 "transform": "translate(26.000000, 76.000000)",
+                 "elements": [
+                  {
+                   "type": "path",
+                   "id": "Path",
+                   "name": "Path",
+                   "d": "M28,1 L28,6.81866542 L25.3069995,14 L3.69300047,14 L1,6.81866542 L1,1 L28,1 Z",
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  },
+                  {
+                   "type": "path",
+                   "id": "stick",
+                   "name": "stick",
+                   "d": "M18,14 L18,43 L11,43 L11,14 L18,14 Z",
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  }
+                 ]
+                },
+                {
+                 "type": "group",
+                 "id": "sensor-main",
+                 "name": "sensor-main",
+                 "elements": [
+                  {
+                   "type": "circle",
+                   "id": "outer-circle",
+                   "name": "outer-circle",
+                   "cx": 40.5,
+                   "cy": 40,
+                   "r": 39,
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  },
+                  {
+                   "type": "circle",
+                   "id": "inner-circle",
+                   "name": "inner-circle",
+                   "cx": 40.5,
+                   "cy": 40,
+                   "r": 29,
+                   "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                   },
+                   "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                   }
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet",
+               "name": "cp-inlet",
+               "cx": 0,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet",
+               "name": "cp-outlet",
+               "cx": 81,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 40.5,
+               "cy": 119,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-inlet-audit",
+               "name": "cp-inlet-audit",
+               "cx": 0,
+               "cy": 119,
+               "r": 3,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.75
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-outlet-audit",
+               "name": "cp-outlet-audit",
+               "cx": 81,
+               "cy": 119,
+               "r": 3,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.75
+               }
+              },
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 40.5,
+               "cy": 119,
+               "r": 3,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.75
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].elements[1].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[2].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "sensor-simple",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 81 120",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet · cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: outer-circle→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       }
+      ],
+      "position": {
+       "basis": "auto",
+       "grow": 0,
+       "shrink": 0
+      }
+     }
+    ],
+    "position": {
+     "basis": "auto",
+     "grow": 1,
+     "shrink": 1
+    }
+   }
+  ]
+ }
+}

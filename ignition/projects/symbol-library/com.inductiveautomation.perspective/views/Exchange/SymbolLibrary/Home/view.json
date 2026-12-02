@@ -1,0 +1,2020 @@
+{
+ "custom": {},
+ "params": {},
+ "propConfig": {},
+ "props": {
+  "defaultSize": {
+   "width": 1900,
+   "height": 1000
+  }
+ },
+ "root": {
+  "type": "ia.container.flex",
+  "meta": {
+   "name": "root"
+  },
+  "props": {
+   "direction": "column",
+   "style": {
+    "height": "100%",
+    "minHeight": "0px",
+    "backgroundColor": "#F6F7F9",
+    "overflow": "hidden"
+   }
+  },
+  "children": [
+   {
+    "type": "ia.display.label",
+    "meta": {
+     "name": "Bootstrap"
+    },
+    "props": {
+     "text": "",
+     "style": {
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "2px",
+      "color": "rgba(0,0,0,0)",
+      "overflow": "hidden",
+      "maxHeight": "2px"
+     }
+    },
+    "propConfig": {
+     "props.text": {
+      "binding": {
+       "type": "expr",
+       "config": {
+        "expression": "now(0)"
+       },
+       "transforms": [
+        {
+         "type": "script",
+         "code": "\timport exchange.symbolLibrary.sim as sim\n\ttry:\n\t\treturn sim.ensure_tags()\n\texcept Exception as e:\n\t\treturn 'ERR ' + str(e)"
+        }
+       ]
+      }
+     }
+    },
+    "position": {
+     "basis": "2px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.display.view",
+    "meta": {
+     "name": "Controlbar"
+    },
+    "props": {
+     "path": "Exchange/SymbolLibrary/Nav/ControlBar",
+     "params": {}
+    },
+    "position": {
+     "basis": "112px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.container.flex",
+    "meta": {
+     "name": "Content"
+    },
+    "props": {
+     "direction": "column",
+     "style": {
+      "padding": "12px 14px",
+      "gap": "8px",
+      "height": "100%",
+      "minHeight": "0px",
+      "overflow": "auto"
+     }
+    },
+    "children": [
+     {
+      "type": "ia.display.label",
+      "meta": {
+       "name": "H1"
+      },
+      "props": {
+       "text": "P&ID SVG Symbol Library - 130 symbols, 11 categories",
+       "style": {
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "18px",
+        "color": "#1F2933",
+        "fontWeight": "700"
+       }
+      },
+      "position": {
+       "basis": "24px",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.display.label",
+      "meta": {
+       "name": "H2"
+      },
+      "props": {
+       "text": "Every tile is a real ia.shapes.svg built from assets/svg/library/**.svg. State colour is bound to the element the library README names as state-bound, driven by [default]Exchange/SymbolLibrary/Sim/StateName (or the control-bar override).",
+       "style": {
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "12px",
+        "color": "#6B7683"
+       }
+      },
+      "position": {
+       "basis": "18px",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.container.flex",
+      "meta": {
+       "name": "Live"
+      },
+      "props": {
+       "direction": "row",
+       "style": {
+        "backgroundColor": "#FFFFFF",
+        "border": "1px solid #D5DAE1",
+        "borderRadius": "8px",
+        "padding": "10px 14px",
+        "gap": "12px",
+        "alignItems": "center"
+       }
+      },
+      "children": [
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "Lb1"
+        },
+        "props": {
+         "text": "CURRENT STATE",
+         "style": {
+          "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "fontSize": "11px",
+          "color": "#6B7683",
+          "fontWeight": "600"
+         }
+        },
+        "position": {
+         "basis": "110px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "Lb2"
+        },
+        "props": {
+         "text": "",
+         "style": {
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "26px",
+          "color": "#1F2933",
+          "fontWeight": "800",
+          "letterSpacing": "0.04em"
+         }
+        },
+        "propConfig": {
+         "props.text": {
+          "binding": {
+           "type": "property",
+           "config": {
+            "path": "session.custom.exchange.symbolLibrary.state"
+           }
+          }
+         },
+         "props.style.color": {
+          "binding": {
+           "type": "property",
+           "config": {
+            "path": "session.custom.exchange.symbolLibrary.stateColor"
+           }
+          }
+         }
+        },
+        "position": {
+         "basis": "190px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "Lb3"
+        },
+        "props": {
+         "text": "",
+         "style": {
+          "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "fontSize": "12px",
+          "color": "#1F2933",
+          "borderRadius": "6px",
+          "border": "1px solid #D5DAE1",
+          "width": "54px",
+          "height": "38px"
+         }
+        },
+        "propConfig": {
+         "props.style.backgroundColor": {
+          "binding": {
+           "type": "property",
+           "config": {
+            "path": "session.custom.exchange.symbolLibrary.stateColor"
+           }
+          }
+         }
+        },
+        "position": {
+         "basis": "54px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "Lb4"
+        },
+        "props": {
+         "text": "",
+         "style": {
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+          "fontSize": "12px",
+          "color": "#6B7683"
+         }
+        },
+        "propConfig": {
+         "props.text": {
+          "binding": {
+           "type": "expr",
+           "config": {
+            "expression": "'sim=' + try(toStr({[default]Exchange/SymbolLibrary/Sim/StateName}),'?') + '  idx=' + try(toStr({[default]Exchange/SymbolLibrary/Sim/StateIndex}),'?') + '  level=' + try(numberFormat({[default]Exchange/SymbolLibrary/Sim/Level},'0.0'),'?') + '  speed=' + try(numberFormat({[default]Exchange/SymbolLibrary/Sim/Speed},'0'),'?') + '  flow=' + try(numberFormat({[default]Exchange/SymbolLibrary/Sim/Flow},'0'),'?') + '  valveOpen=' + try(toStr({[default]Exchange/SymbolLibrary/Sim/ValveOpen}),'?') + '  esd=' + try(toStr({[default]Exchange/SymbolLibrary/Sim/EsdTripped}),'?') + '  cycleMs=' + try(toStr({[default]Exchange/SymbolLibrary/Sim/CycleMs}),'?')"
+           }
+          }
+         }
+        },
+        "position": {
+         "basis": "auto",
+         "grow": 1,
+         "shrink": 1
+        }
+       }
+      ],
+      "position": {
+       "basis": "62px",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.container.flex",
+      "meta": {
+       "name": "Abc"
+      },
+      "props": {
+       "direction": "row",
+       "style": {
+        "gap": "8px",
+        "alignItems": "center"
+       },
+       "wrap": "wrap",
+       "alignItems": "center"
+      },
+      "children": [
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "A"
+        },
+        "props": {
+         "text": "A · responding to state: 130 / 130",
+         "style": {
+          "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "fontSize": "12px",
+          "color": "#14532D",
+          "backgroundColor": "#DCFCE7",
+          "borderRadius": "5px",
+          "padding": "6px 12px",
+          "fontWeight": "700",
+          "whiteSpace": "nowrap"
+         }
+        },
+        "position": {
+         "basis": "auto",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "B"
+        },
+        "props": {
+         "text": "B · static by design: 0",
+         "style": {
+          "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "fontSize": "12px",
+          "color": "#64748B",
+          "backgroundColor": "#F1F5F9",
+          "borderRadius": "5px",
+          "padding": "6px 12px",
+          "fontWeight": "700",
+          "whiteSpace": "nowrap"
+         }
+        },
+        "position": {
+         "basis": "auto",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "D"
+        },
+        "props": {
+         "text": "analog level-bound: 16",
+         "style": {
+          "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "fontSize": "12px",
+          "color": "#1E3A8A",
+          "backgroundColor": "#DBEAFE",
+          "borderRadius": "5px",
+          "padding": "6px 12px",
+          "fontWeight": "700",
+          "whiteSpace": "nowrap"
+         }
+        },
+        "position": {
+         "basis": "auto",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.display.label",
+        "meta": {
+         "name": "Abcnote"
+        },
+        "props": {
+         "text": "Every tile prints the element + channel its state binding lands on. 0 symbols bind via a <g> expanded to its body leaves; 0 fall back to a body-fill scan because the README names an id the SVG no longer has.",
+         "style": {
+          "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "fontSize": "11px",
+          "color": "#6B7683",
+          "lineHeight": "1.3"
+         }
+        },
+        "position": {
+         "basis": "auto",
+         "grow": 1,
+         "shrink": 1
+        }
+       }
+      ],
+      "position": {
+       "basis": "auto",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.container.flex",
+      "meta": {
+       "name": "Cards"
+      },
+      "props": {
+       "direction": "row",
+       "style": {
+        "flexWrap": "wrap",
+        "gap": "12px",
+        "alignContent": "flex-start"
+       },
+       "wrap": "wrap",
+       "alignItems": "flex-start",
+       "alignContent": "flex-start"
+      },
+      "children": [
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardArrow"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Arrows",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "3 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid, normal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoArrows"
+          },
+          "props": {
+           "text": "Browse Arrows",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/arrow')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardConnector"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Connectors",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "2 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-outlet · cp-inlet",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoConnectors"
+          },
+          "props": {
+           "text": "Browse Connectors",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/connector')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardExchanger"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Exchangers",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "1 symbol",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-inlet-2 · cp-outlet · cp-outlet-2",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoExchangers"
+          },
+          "props": {
+           "text": "Browse Exchangers",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/exchanger')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardHeater"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Heaters",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "1 symbol",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-inlet-2 · cp-outlet · cp-vent",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoHeaters"
+          },
+          "props": {
+           "text": "Browse Heaters",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/heater')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardInstrument"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Instruments",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "11 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid, normal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoInstruments"
+          },
+          "props": {
+           "text": "Browse Instruments",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/instrument')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardLine"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Lines",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "12 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoLines"
+          },
+          "props": {
+           "text": "Browse Lines",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/line')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardMotor"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Motors",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "3 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: mimic, pid, simple",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-signal · cp-drive",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoMotors"
+          },
+          "props": {
+           "text": "Browse Motors",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/motor')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardPump"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Pumps",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "20 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: mimic, pid, simple, normal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoPumps"
+          },
+          "props": {
+           "text": "Browse Pumps",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/pump')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardSensor"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Sensors",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "3 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: mimic, pid, simple",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet · cp-signal",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoSensors"
+          },
+          "props": {
+           "text": "Browse Sensors",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/sensor')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardValve"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Valves",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "25 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: mimic, pid, simple, normal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet · cp-signal · cp-relief",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoValves"
+          },
+          "props": {
+           "text": "Browse Valves",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/valve')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "CardVessel"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "8px",
+          "width": "270px",
+          "height": "158px",
+          "flexShrink": "0"
+         }
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "T"
+          },
+          "props": {
+           "text": "Vessels",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "15px",
+            "color": "#1F2933",
+            "fontWeight": "700"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 12,
+           "width": 240,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "N"
+          },
+          "props": {
+           "text": "49 symbols",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#6B7683"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 34,
+           "width": 240,
+           "height": 16
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "A"
+          },
+          "props": {
+           "text": "appearances: pid, mimic, simple, normal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#6B7683",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 54,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "E"
+          },
+          "props": {
+           "text": "cp-inlet · cp-outlet · cp-outlet-2 · cp-vent · cp-drain · cp-inlet-2",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9.5px",
+            "color": "#8A94A0",
+            "wordBreak": "break-word",
+            "lineHeight": "1.25"
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 86,
+           "width": 240,
+           "height": 30
+          }
+         },
+         {
+          "type": "ia.input.button",
+          "meta": {
+           "name": "GoVessels"
+          },
+          "props": {
+           "text": "Browse Vessels",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "borderRadius": "4px",
+            "backgroundColor": "#35506E",
+            "color": "#FFFFFF",
+            "border": "1px solid #4B6C90",
+            "padding": "0 10px"
+           }
+          },
+          "events": {
+           "component": {
+            "onActionPerformed": {
+             "config": {
+              "script": "\tsystem.perspective.navigate(page='/c/vessel')"
+             },
+             "scope": "G",
+             "type": "script"
+            }
+           }
+          },
+          "position": {
+           "x": 14,
+           "y": 122,
+           "width": 150,
+           "height": 26
+          }
+         }
+        ],
+        "position": {
+         "basis": "270px",
+         "grow": 0,
+         "shrink": 0
+        }
+       }
+      ],
+      "position": {
+       "basis": "auto",
+       "grow": 0,
+       "shrink": 0
+      }
+     }
+    ],
+    "position": {
+     "basis": "auto",
+     "grow": 1,
+     "shrink": 1
+    }
+   }
+  ]
+ }
+}

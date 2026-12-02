@@ -1,0 +1,4418 @@
+{
+ "custom": {},
+ "params": {},
+ "propConfig": {},
+ "props": {
+  "defaultSize": {
+   "width": 1900,
+   "height": 1000
+  }
+ },
+ "root": {
+  "type": "ia.container.flex",
+  "meta": {
+   "name": "root"
+  },
+  "props": {
+   "direction": "column",
+   "style": {
+    "height": "100%",
+    "minHeight": "0px",
+    "backgroundColor": "#F6F7F9",
+    "overflow": "hidden"
+   }
+  },
+  "children": [
+   {
+    "type": "ia.display.label",
+    "meta": {
+     "name": "Bootstrap"
+    },
+    "props": {
+     "text": "",
+     "style": {
+      "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "fontSize": "2px",
+      "color": "rgba(0,0,0,0)",
+      "overflow": "hidden",
+      "maxHeight": "2px"
+     }
+    },
+    "propConfig": {
+     "props.text": {
+      "binding": {
+       "type": "expr",
+       "config": {
+        "expression": "now(0)"
+       },
+       "transforms": [
+        {
+         "type": "script",
+         "code": "\timport exchange.symbolLibrary.sim as sim\n\ttry:\n\t\treturn sim.ensure_tags()\n\texcept Exception as e:\n\t\treturn 'ERR ' + str(e)"
+        }
+       ]
+      }
+     }
+    },
+    "position": {
+     "basis": "2px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.display.view",
+    "meta": {
+     "name": "Controlbar"
+    },
+    "props": {
+     "path": "Exchange/SymbolLibrary/Nav/ControlBar",
+     "params": {}
+    },
+    "position": {
+     "basis": "112px",
+     "grow": 0,
+     "shrink": 0
+    }
+   },
+   {
+    "type": "ia.container.flex",
+    "meta": {
+     "name": "Content"
+    },
+    "props": {
+     "direction": "column",
+     "style": {
+      "padding": "12px 14px",
+      "gap": "8px",
+      "height": "100%",
+      "minHeight": "0px",
+      "overflow": "auto"
+     }
+    },
+    "children": [
+     {
+      "type": "ia.display.label",
+      "meta": {
+       "name": "H1"
+      },
+      "props": {
+       "text": "Instruments - 11 symbols",
+       "style": {
+        "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+        "fontSize": "18px",
+        "color": "#1F2933",
+        "fontWeight": "700"
+       }
+      },
+      "position": {
+       "basis": "24px",
+       "grow": 0,
+       "shrink": 0
+      }
+     },
+     {
+      "type": "ia.container.flex",
+      "meta": {
+       "name": "Grid"
+      },
+      "props": {
+       "direction": "row",
+       "style": {
+        "flexWrap": "wrap",
+        "gap": "10px",
+        "alignContent": "flex-start",
+        "padding": "4px 0 24px 0"
+       },
+       "wrap": "wrap",
+       "alignItems": "flex-start",
+       "alignContent": "flex-start"
+      },
+      "children": [
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleAuxiliaryPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-auxiliary-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 30,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "mount-line",
+               "name": "mount-line",
+               "x1": 6,
+               "y1": 30,
+               "x2": 54,
+               "y2": 30,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2,
+                "dasharray": "5 3"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 27,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 43,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 54,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-auxiliary-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleComputerFunctionPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-computer-function-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "polygon",
+               "id": "body",
+               "name": "body",
+               "points": "16,7 44,7 57,30 44,53 16,53 3,30",
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 27,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 43,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 53,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-computer-function-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleDcsSharedPidValue"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-dcs-shared-pid-value"
+          },
+          "props": {
+           "viewBox": "0 0 60 74",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "rect",
+               "id": "enclosure",
+               "name": "enclosure",
+               "x": 3,
+               "y": 0,
+               "width": 54,
+               "height": 54,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 27,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 24,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "PIC",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 40,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "value-group",
+             "name": "value-group",
+             "elements": [
+              {
+               "type": "line",
+               "id": "value-stem",
+               "name": "value-stem",
+               "x1": 30,
+               "y1": 54,
+               "x2": 30,
+               "y2": 55,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              },
+              {
+               "type": "rect",
+               "id": "value-slot",
+               "name": "value-slot",
+               "x": 1,
+               "y": 55,
+               "rx": 2,
+               "width": 58,
+               "height": 16,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-text",
+               "name": "value-text",
+               "x": 33,
+               "y": 67,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "72.4",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "end"
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-unit",
+               "name": "value-unit",
+               "x": 35,
+               "y": 67,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "°C",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "9.5px",
+                "fontWeight": "400",
+                "textAnchor": "start"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 71,
+               "x2": 30,
+               "y2": 74,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 74,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 74,
+               "r": 1.85,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4625
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[1].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[5].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           },
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-dcs-shared-pid-value",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 74",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill, enclosure→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleDcsSharedPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-dcs-shared-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "rect",
+               "id": "enclosure",
+               "name": "enclosure",
+               "x": 3,
+               "y": 3,
+               "width": 54,
+               "height": 54,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 30,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 27,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 43,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 57,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[1].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           },
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-dcs-shared-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill, enclosure→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleFieldNormal"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-field-normal"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 30,
+               "r": 24,
+               "fill": {
+                "paint": "#FFFFFF"
+               },
+               "stroke": {
+                "paint": "#4B5563",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 26,
+               "fill": {
+                "paint": "#1F2937"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "10px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 40,
+               "fill": {
+                "paint": "#374151"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "10px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connections",
+             "name": "connections",
+             "elements": [
+              {
+               "type": "line",
+               "id": "connection",
+               "name": "connection",
+               "x1": 30,
+               "y1": 54,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#4B5563",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-field-normal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleFieldPidValue"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-field-pid-value"
+          },
+          "props": {
+           "viewBox": "0 0 60 74",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 27,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 24,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "PI",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 40,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "value-group",
+             "name": "value-group",
+             "elements": [
+              {
+               "type": "line",
+               "id": "value-stem",
+               "name": "value-stem",
+               "x1": 30,
+               "y1": 51,
+               "x2": 30,
+               "y2": 54,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              },
+              {
+               "type": "rect",
+               "id": "value-slot",
+               "name": "value-slot",
+               "x": 1,
+               "y": 54,
+               "rx": 2,
+               "width": 58,
+               "height": 17,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-text",
+               "name": "value-text",
+               "x": 33,
+               "y": 67,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "72.4",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "end"
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-unit",
+               "name": "value-unit",
+               "x": 35,
+               "y": 67,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "°C",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "9.5px",
+                "fontWeight": "400",
+                "textAnchor": "start"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 71,
+               "x2": 30,
+               "y2": 74,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 74,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 74,
+               "r": 1.85,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4625
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[5].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-field-pid-value",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 74",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubbleFieldPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-field-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 30,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 27,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 43,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 54,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-field-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubblePanelPidValue"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-panel-pid-value"
+          },
+          "props": {
+           "viewBox": "0 0 60 74",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 27,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "mount-line",
+               "name": "mount-line",
+               "x1": 6,
+               "y1": 27,
+               "x2": 54,
+               "y2": 27,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 24,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "PI",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 40,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "value-group",
+             "name": "value-group",
+             "elements": [
+              {
+               "type": "line",
+               "id": "value-stem",
+               "name": "value-stem",
+               "x1": 30,
+               "y1": 51,
+               "x2": 30,
+               "y2": 54,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              },
+              {
+               "type": "rect",
+               "id": "value-slot",
+               "name": "value-slot",
+               "x": 1,
+               "y": 54,
+               "rx": 2,
+               "width": 58,
+               "height": 17,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-text",
+               "name": "value-text",
+               "x": 33,
+               "y": 67,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "72.4",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "end"
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-unit",
+               "name": "value-unit",
+               "x": 35,
+               "y": 67,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "°C",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "9.5px",
+                "fontWeight": "400",
+                "textAnchor": "start"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 71,
+               "x2": 30,
+               "y2": 74,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 74,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 74,
+               "r": 1.85,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4625
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[5].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-panel-pid-value",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 74",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubblePanelPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-panel-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 30,
+               "r": 24,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "line",
+               "id": "mount-line",
+               "name": "mount-line",
+               "x1": 6,
+               "y1": 30,
+               "x2": 54,
+               "y2": 30,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 27,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 43,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 54,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-panel-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentBubblePlcSharedPid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-bubble-plc-shared-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 60",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "rect",
+               "id": "enclosure",
+               "name": "enclosure",
+               "x": 3,
+               "y": 3,
+               "width": 54,
+               "height": 54,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              },
+              {
+               "type": "polygon",
+               "id": "body",
+               "name": "body",
+               "points": "30,6 54,30 30,54 6,30",
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 27,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "FT",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 43,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "signal",
+             "name": "signal",
+             "elements": [
+              {
+               "type": "line",
+               "id": "signal-line",
+               "name": "signal-line",
+               "x1": 30,
+               "y1": 57,
+               "x2": 30,
+               "y2": 60,
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 60,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 60,
+               "r": 1.5,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.4
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[1].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           },
+           "props.elements[0].elements[0].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-bubble-plc-shared-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 60",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill, enclosure→fill",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       },
+       {
+        "type": "ia.container.coord",
+        "meta": {
+         "name": "InstrumentControllerFaceplatePid"
+        },
+        "props": {
+         "mode": "fixed",
+         "style": {
+          "backgroundColor": "#FFFFFF",
+          "border": "1px solid #D5DAE1",
+          "borderRadius": "6px",
+          "width": "178px",
+          "height": "236px",
+          "flexShrink": "0",
+          "overflow": "hidden"
+         }
+        },
+        "position": {
+         "basis": "178px",
+         "grow": 0,
+         "shrink": 0
+        },
+        "children": [
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Canvas"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "12px",
+            "color": "#1F2933",
+            "backgroundColor": "#EEF0F3",
+            "borderRadius": "4px"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 5,
+           "width": 166,
+           "height": 122
+          }
+         },
+         {
+          "type": "ia.shapes.svg",
+          "meta": {
+           "name": "Glyph",
+           "domId": "sym-instrument-controller-faceplate-pid"
+          },
+          "props": {
+           "viewBox": "0 0 60 76",
+           "preserveAspectRatio": "xMidYMid",
+           "elements": [
+            {
+             "type": "group",
+             "id": "body-group",
+             "name": "body-group",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "status-ring",
+               "name": "status-ring",
+               "cx": 30,
+               "cy": 27,
+               "r": 24,
+               "fill": {
+                "paint": "#00000000"
+               },
+               "stroke": {
+                "paint": "#D1D5DB",
+                "width": 4
+               }
+              },
+              {
+               "type": "circle",
+               "id": "body",
+               "name": "body",
+               "cx": 30,
+               "cy": 27,
+               "r": 20,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1.5
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "labels",
+             "name": "labels",
+             "elements": [
+              {
+               "type": "text",
+               "id": "tag-text",
+               "name": "tag-text",
+               "x": 30,
+               "y": 26,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "TIC",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              },
+              {
+               "type": "text",
+               "id": "loop-number",
+               "name": "loop-number",
+               "x": 30,
+               "y": 38,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "101",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "11px",
+                "fontWeight": "400",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "value-group",
+             "name": "value-group",
+             "elements": [
+              {
+               "type": "rect",
+               "id": "value-slot",
+               "name": "value-slot",
+               "x": 2,
+               "y": 56,
+               "rx": 2,
+               "width": 56,
+               "height": 17,
+               "fill": {
+                "paint": "#F4F4F4"
+               },
+               "stroke": {
+                "paint": "#5E5E5E",
+                "width": 1
+               }
+              },
+              {
+               "type": "text",
+               "id": "value-text",
+               "name": "value-text",
+               "x": 30,
+               "y": 69,
+               "fill": {
+                "paint": "#5E5E5E"
+               },
+               "text": "0.0",
+               "style": {
+                "fontFamily": "Roboto, Arial, sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "textAnchor": "middle"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-points",
+             "name": "connection-points",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal",
+               "name": "cp-signal",
+               "cx": 30,
+               "cy": 76,
+               "r": 0,
+               "style": {
+                "classes": "ia_drawingComponent__pipingAnchor"
+               }
+              }
+             ]
+            },
+            {
+             "type": "group",
+             "id": "connection-audit",
+             "name": "connection-audit",
+             "visibility": "hidden",
+             "elements": [
+              {
+               "type": "circle",
+               "id": "cp-signal-audit",
+               "name": "cp-signal-audit",
+               "cx": 30,
+               "cy": 76,
+               "r": 1.9000000000000001,
+               "fill": {
+                "paint": "#EF4444",
+                "opacity": 0.85
+               },
+               "stroke": {
+                "paint": "#7F1D1D",
+                "width": 0.47500000000000003
+               }
+              }
+             ]
+            }
+           ]
+          },
+          "propConfig": {
+           "props.elements[0].elements[1].fill.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[0].elements[0].stroke.paint": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.elements[4].visibility": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.cpVis"
+             }
+            }
+           }
+          },
+          "position": {
+           "x": 9,
+           "y": 8,
+           "width": 160,
+           "height": 116
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Fname"
+          },
+          "props": {
+           "text": "instrument-controller-faceplate-pid",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "10.5px",
+            "color": "#1F2933",
+            "fontWeight": "600",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 128,
+           "width": 166,
+           "height": 26
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Vbox"
+          },
+          "props": {
+           "text": "viewBox 0 0 60 76",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 155,
+           "width": 166,
+           "height": 11
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Cps"
+          },
+          "props": {
+           "text": "cp-signal",
+           "style": {
+            "fontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+            "fontSize": "9px",
+            "color": "#6B7683",
+            "textAlign": "center",
+            "lineHeight": "1.15",
+            "wordBreak": "break-word",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 167,
+           "width": 166,
+           "height": 20
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "Bound"
+          },
+          "props": {
+           "text": "bound: body→fill, status-ring→stroke",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "8.5px",
+            "color": "#2F7A55",
+            "textAlign": "center",
+            "wordBreak": "break-word",
+            "lineHeight": "1.15",
+            "overflow": "hidden"
+           }
+          },
+          "position": {
+           "x": 6,
+           "y": 188,
+           "width": 166,
+           "height": 17
+          }
+         },
+         {
+          "type": "ia.display.label",
+          "meta": {
+           "name": "State"
+          },
+          "props": {
+           "text": "",
+           "style": {
+            "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+            "fontSize": "10px",
+            "color": "#FFFFFF",
+            "fontWeight": "700",
+            "textAlign": "center",
+            "borderRadius": "3px",
+            "padding": "2px 0",
+            "letterSpacing": "0.04em"
+           }
+          },
+          "position": {
+           "x": 8,
+           "y": 208,
+           "width": 162,
+           "height": 18
+          },
+          "propConfig": {
+           "props.text": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.state"
+             }
+            }
+           },
+           "props.style.backgroundColor": {
+            "binding": {
+             "type": "property",
+             "config": {
+              "path": "session.custom.exchange.symbolLibrary.stateColor"
+             }
+            }
+           },
+           "props.style.color": {
+            "binding": {
+             "type": "expr",
+             "config": {
+              "expression": "if({session.custom.exchange.symbolLibrary.state} = 'normal', '#1F2933', '#FFFFFF')"
+             }
+            }
+           }
+          }
+         }
+        ]
+       }
+      ],
+      "position": {
+       "basis": "auto",
+       "grow": 0,
+       "shrink": 0
+      }
+     }
+    ],
+    "position": {
+     "basis": "auto",
+     "grow": 1,
+     "shrink": 1
+    }
+   }
+  ]
+ }
+}

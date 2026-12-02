@@ -1,0 +1,58 @@
+{
+ "pages": {
+  "/": {
+   "viewPath": "Exchange/SymbolLibrary/Home",
+   "title": "Symbol Library"
+  },
+  "/c/arrow": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Arrows",
+   "title": "Arrows"
+  },
+  "/c/connector": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Connectors",
+   "title": "Connectors"
+  },
+  "/c/exchanger": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Exchangers",
+   "title": "Exchangers"
+  },
+  "/c/heater": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Heaters",
+   "title": "Heaters"
+  },
+  "/c/instrument": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Instruments",
+   "title": "Instruments"
+  },
+  "/c/line": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Lines",
+   "title": "Lines"
+  },
+  "/c/motor": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Motors",
+   "title": "Motors"
+  },
+  "/c/pump": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Pumps",
+   "title": "Pumps"
+  },
+  "/c/sensor": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Sensors",
+   "title": "Sensors"
+  },
+  "/c/valve": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Valves",
+   "title": "Valves"
+  },
+  "/c/vessel": {
+   "viewPath": "Exchange/SymbolLibrary/Cat/Vessels",
+   "title": "Vessels"
+  },
+  "/wall": {
+   "viewPath": "Exchange/SymbolLibrary/Wall",
+   "title": "Symbol Wall - all 130"
+  }
+ },
+ "shared": {},
+ "defaultPageConfig": {}
+}
