@@ -1,0 +1,83 @@
+{
+  "custom": {
+    "levelPct": 33
+  },
+  "params": {},
+  "propConfig": {
+    "custom.levelPct": {
+      "persistent": true
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "height": 763,
+      "width": 759
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "Flat Vessel 6"
+        },
+        "props": {
+          "elements": [
+            {
+              "name": "symbol",
+              "type": "symbol"
+            },
+            {
+              "elements": [
+                {
+                  "d": "M70.158,112.5H40.767L0,100.45V8.671L19.257,0h72.41l18.693,8.671v91.779L70.158,112.5z",
+                  "fill": {
+                    "paint": "#D1D5DB"
+                  },
+                  "name": "path",
+                  "type": "path"
+                },
+                {
+                  "d": "M0.226,9.572h109.797",
+                  "fill": {
+                    "paint": "transparent"
+                  },
+                  "name": "path",
+                  "stroke": {
+                    "paint": "#4C4C4C",
+                    "width": "0.25"
+                  },
+                  "type": "path"
+                },
+                {
+                  "d": "M0.226,100.225h109.797",
+                  "fill": {
+                    "paint": "transparent"
+                  },
+                  "name": "path",
+                  "stroke": {
+                    "paint": "#4C4C4C",
+                    "width": "0.25"
+                  },
+                  "type": "path"
+                }
+              ],
+              "id": "Group_TankBody",
+              "name": "Group_TankBody",
+              "type": "group"
+            }
+          ],
+          "preserveAspectRatio": "none",
+          "viewBox": "0 0 110.361 112.5"
+        },
+        "type": "ia.shapes.svg"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column"
+    },
+    "type": "ia.container.flex"
+  }
+}

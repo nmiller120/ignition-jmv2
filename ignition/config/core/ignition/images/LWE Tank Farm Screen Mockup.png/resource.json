@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "LWE Tank Farm Screen Mockup.png"
+  ],
+  "attributes": {
+    "width": 1722,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-03T19:41:25Z"
+    },
+    "size": 183373,
+    "lastModificationSignature": "d7fc3f47a3d34c4af3b1bcbcd09c9cbd5a449c973063a380a5de7acecbbaf81c",
+    "height": 909
+  }
+}

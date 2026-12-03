@@ -1,0 +1,189 @@
+{
+  "custom": {
+    "fillColor": "#D1D5DB"
+  },
+  "params": {},
+  "propConfig": {
+    "custom.fillColor": {
+      "persistent": true
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "height": 200,
+      "width": 200
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "domId": "sym-motor-simple",
+          "name": "Glyph"
+        },
+        "position": {
+          "grow": 1
+        },
+        "propConfig": {
+          "props.elements[0].elements[0].elements[0].elements[0].fill.paint": {
+            "binding": {
+              "config": {
+                "path": "view.custom.fillColor"
+              },
+              "type": "property"
+            }
+          }
+        },
+        "props": {
+          "elements": [
+            {
+              "elements": [
+                {
+                  "elements": [
+                    {
+                      "elements": [
+                        {
+                          "d": "M76 1C78.209139 1 80.209139 1.8954304999999998 81.6568542 3.3431457499999997 83.1045695 4.790861 84 6.790861 84 9L84 9 84 47C84 49.209139 83.1045695 51.209139 81.6568542 52.6568542 80.209139 54.1045695 78.209139 55 76 55L76 55 10.1925824 55 2.88582797 52.0772982C2.3163404 51.8495032 1.84488341 51.4598241 1.51579831 50.9737546 1.18671321 50.487685 1 49.905225 1 49.2918682L1 49.2918682 1 6.708131850000001C1 6.094774959999999 1.18671321 5.512314960000001 1.51579831 5.02624542 1.84488341 4.54017588 2.3163404 4.150496799999999 2.88582797 3.9227017699999998L2.88582797 3.9227017699999998 10.1925824 1Z",
+                          "fill": {
+                            "rule": "evenodd"
+                          },
+                          "id": "main-body",
+                          "name": "main-body",
+                          "stroke": {
+                            "paint": "#5E5E5E",
+                            "width": 2
+                          },
+                          "type": "path"
+                        },
+                        {
+                          "d": "M12 1.5L12 6 59 6 59 1.5 61 1.5 61 54 59 54 59 50 12 50 12 54 10 54 10 1.5 12 1.5ZM59 44L12 44 12 48 59 48 59 44ZM59 38L12 38 12 42 59 42 59 38ZM59 32L12 32 12 36 59 36 59 32ZM59 26L12 26 12 30 59 30 59 26ZM59 20L12 20 12 24 59 24 59 20ZM59 14L12 14 12 18 59 18 59 14ZM59 8L12 8 12 12 59 12 59 8Z",
+                          "fill": {
+                            "paint": "#5E5E5E",
+                            "rule": "evenodd"
+                          },
+                          "id": "lines",
+                          "name": "lines",
+                          "stroke": {
+                            "paint": "#00000000",
+                            "width": 1
+                          },
+                          "type": "path"
+                        }
+                      ],
+                      "id": "body",
+                      "name": "body",
+                      "transform": "translate(17.000000, 0.000000)",
+                      "type": "group"
+                    },
+                    {
+                      "fill": {
+                        "paint": "#5E5E5E",
+                        "rule": "evenodd"
+                      },
+                      "height": 10,
+                      "id": "nose",
+                      "name": "nose",
+                      "stroke": {
+                        "paint": "#00000000",
+                        "width": 1
+                      },
+                      "type": "rect",
+                      "width": 17,
+                      "x": "0",
+                      "y": "23"
+                    }
+                  ],
+                  "id": "motor",
+                  "name": "motor",
+                  "transform": "translate(51.000000, 35.500000) scale(-1, 1) translate(-51.000000, -35.500000) ",
+                  "type": "group"
+                }
+              ],
+              "id": "motor/simple",
+              "name": "motor/simple",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "cx": "42.5",
+                  "cy": "1",
+                  "id": "cp-signal",
+                  "name": "cp-signal",
+                  "r": 0,
+                  "style": {
+                    "classes": "ia_drawingComponent__pipingAnchor"
+                  },
+                  "type": "circle"
+                },
+                {
+                  "cx": "102",
+                  "cy": "28",
+                  "id": "cp-drive",
+                  "name": "cp-drive",
+                  "r": 0,
+                  "style": {
+                    "classes": "ia_drawingComponent__pipingAnchor"
+                  },
+                  "type": "circle"
+                }
+              ],
+              "id": "connection-points",
+              "name": "connection-points",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "cx": "42.5",
+                  "cy": "1",
+                  "fill": {
+                    "opacity": 0.85,
+                    "paint": "#EF4444"
+                  },
+                  "id": "cp-signal-audit",
+                  "name": "cp-signal-audit",
+                  "r": 2.5500000000000003,
+                  "stroke": {
+                    "paint": "#7F1D1D",
+                    "width": 0.6375000000000001
+                  },
+                  "type": "circle"
+                },
+                {
+                  "cx": "102",
+                  "cy": "28",
+                  "fill": {
+                    "opacity": 0.85,
+                    "paint": "#EF4444"
+                  },
+                  "id": "cp-drive-audit",
+                  "name": "cp-drive-audit",
+                  "r": 2.5500000000000003,
+                  "stroke": {
+                    "paint": "#7F1D1D",
+                    "width": 0.6375000000000001
+                  },
+                  "type": "circle"
+                }
+              ],
+              "id": "connection-audit",
+              "name": "connection-audit",
+              "type": "group",
+              "visibility": "hidden"
+            }
+          ],
+          "viewBox": "0 0 102 56"
+        },
+        "type": "ia.shapes.svg"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column"
+    },
+    "type": "ia.container.flex"
+  }
+}

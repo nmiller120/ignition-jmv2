@@ -1,0 +1,161 @@
+{
+  "custom": {
+    "fillPaint": "value"
+  },
+  "params": {},
+  "propConfig": {
+    "custom.fillPaint": {
+      "persistent": true
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "height": 307,
+      "width": 294
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "domId": "sym-valve-solenoid-pid",
+          "name": "Glyph"
+        },
+        "position": {
+          "grow": 1
+        },
+        "props": {
+          "elements": [
+            {
+              "fill": {
+                "paint": "#00FF00"
+              },
+              "name": "perspective-arc_1",
+              "specialPath": {
+                "end": 0,
+                "height": 37.79999542236328,
+                "slice": true,
+                "start": 0,
+                "width": 34.59999084472656,
+                "x": 112.49989885091782,
+                "y": 49.866699238649666
+              },
+              "stroke": {
+                "paint": "#5E5E5E",
+                "width": "2px"
+              },
+              "transform": "matrix(-1.0000001192092896 6.633367632957743e-8 -6.633367632957743e-8 -1.0000001192092896 148.39991760253906 113.53333282470703)",
+              "type": "perspective-arc"
+            },
+            {
+              "fill": {
+                "paint": "#00FF00"
+              },
+              "name": "perspective-arc_2",
+              "specialPath": {
+                "end": 0,
+                "height": 37.799997329711914,
+                "slice": true,
+                "start": 0,
+                "width": 34.59999084472656,
+                "x": 112.49990075826645,
+                "y": 19.633298893801165
+              },
+              "stroke": {
+                "paint": "#5E5E5E",
+                "width": "2px"
+              },
+              "transform": "matrix(-1.0000001192092896 6.633367632957743e-8 -6.633367632957743e-8 -1.0000001192092896 148.39991760253906 113.53333282470703)",
+              "type": "perspective-arc"
+            },
+            {
+              "fill": {
+                "paint": "#D1D5DB"
+              },
+              "height": "10",
+              "name": "rect",
+              "stroke": {
+                "paint": "#5E5E5E",
+                "width": "1px"
+              },
+              "type": "rect",
+              "width": "30.130828857421875",
+              "x": "3.5345897674560547",
+              "y": "54.800048828125"
+            },
+            {
+              "fill": {
+                "paint": "#70757A"
+              },
+              "height": "17.600000381469727",
+              "name": "rect_0",
+              "stroke": {
+                "paint": "#5E5E5E"
+              },
+              "type": "rect",
+              "width": "0.800000011920929",
+              "x": "18.20000457763672",
+              "y": "14.000001907348633"
+            },
+            {
+              "d": "M58.80277067961889-55.03000483354451L58.80277067961889-32.570008538716024 39.402773979354144-43.80000668334109 58.80277067961889-55.03000483354451Z",
+              "fill": {
+                "paint": "#D1D5DB",
+                "rule": "evenodd"
+              },
+              "id": "right-valve_2",
+              "name": "right-valve_2",
+              "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+              },
+              "transform": "matrix(1.99598147787583e-7 -0.9999998211860657 0.9999998211860657 1.99598147787583e-7 62.39999008178711 91.5333251953125)",
+              "type": "path"
+            },
+            {
+              "d": "M73.43332920013378-55.030007811740305L73.43332920013378-32.570011516911805 54.03333249986906-43.80000966153686 73.43332920013378-55.030007811740305Z",
+              "fill": {
+                "paint": "#D1D5DB",
+                "rule": "evenodd"
+              },
+              "id": "right-valve_3",
+              "name": "right-valve_3",
+              "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+              },
+              "transform": "matrix(1.99598147787583e-7 0.9999998211860657 0.9999998211860657 -1.99598147787583e-7 62.39999008178711 13.266674041748047)",
+              "type": "path"
+            },
+            {
+              "fill": {
+                "paint": "#F4F4F4",
+                "rule": "evenodd"
+              },
+              "height": "16.600000381469727",
+              "id": "square",
+              "name": "square",
+              "stroke": {
+                "paint": "#5E5E5E",
+                "width": 2
+              },
+              "type": "rect",
+              "width": "32",
+              "x": "2.600004196166992",
+              "y": "1.1999988555908203"
+            }
+          ],
+          "viewBox": "0 0 37 95"
+        },
+        "type": "ia.shapes.svg"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column"
+    },
+    "type": "ia.container.flex"
+  }
+}

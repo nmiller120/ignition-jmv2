@@ -1,0 +1,139 @@
+{
+  "custom": {},
+  "params": {
+    "inputParams": {
+      "text": "value"
+    }
+  },
+  "propConfig": {
+    "params.inputParams": {
+      "paramDirection": "input",
+      "persistent": true
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "height": 60,
+      "width": 150
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "domId": "sym-connector-chevron-in-pid",
+          "name": "Glyph"
+        },
+        "propConfig": {
+          "props.elements[1].elements[0].text": {
+            "binding": {
+              "config": {
+                "path": "view.params.inputParams.text"
+              },
+              "type": "property"
+            }
+          }
+        },
+        "props": {
+          "elements": [
+            {
+              "elements": [
+                {
+                  "fill": {
+                    "paint": "#D1D5DB"
+                  },
+                  "id": "body",
+                  "name": "body",
+                  "points": "18,2 92,2 92,34 18,34 2,18",
+                  "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                  },
+                  "type": "polygon"
+                }
+              ],
+              "id": "body-group",
+              "name": "body-group",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "fill": {
+                    "paint": "#5E5E5E"
+                  },
+                  "id": "label-text",
+                  "name": "label-text",
+                  "style": {
+                    "fontFamily": "Roboto, Arial, sans-serif",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "textAnchor": "middle"
+                  },
+                  "type": "text",
+                  "x": 54,
+                  "y": 21
+                }
+              ],
+              "id": "labels",
+              "name": "labels",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "cx": 0,
+                  "cy": 16,
+                  "id": "cp-inlet",
+                  "name": "cp-inlet",
+                  "r": 0,
+                  "style": {
+                    "classes": "ia_drawingComponent__pipingAnchor"
+                  },
+                  "type": "circle"
+                }
+              ],
+              "id": "connection-points",
+              "name": "connection-points",
+              "type": "group"
+            },
+            {
+              "elements": [
+                {
+                  "cx": 0,
+                  "cy": 16,
+                  "fill": {
+                    "opacity": 0.85,
+                    "paint": "#EF4444"
+                  },
+                  "id": "cp-inlet-audit",
+                  "name": "cp-inlet-audit",
+                  "r": 2.25,
+                  "stroke": {
+                    "paint": "#7F1D1D",
+                    "width": 0.5625
+                  },
+                  "type": "circle"
+                }
+              ],
+              "id": "connection-audit",
+              "name": "connection-audit",
+              "type": "group",
+              "visibility": "hidden"
+            }
+          ],
+          "viewBox": "0 0 94 36"
+        },
+        "type": "ia.shapes.svg"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "justify": "center"
+    },
+    "type": "ia.container.flex"
+  }
+}

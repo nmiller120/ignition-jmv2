@@ -1,0 +1,68 @@
+{
+  "custom": {},
+  "params": {
+    "inputParams": {
+      "position": {
+        "orientation": "bottom"
+      }
+    }
+  },
+  "propConfig": {
+    "params.inputParams": {
+      "paramDirection": "input",
+      "persistent": true
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "height": 143,
+      "width": 146
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "Sensor"
+        },
+        "position": {
+          "basis": "100px",
+          "grow": 1
+        },
+        "propConfig": {
+          "props.orientation": {
+            "binding": {
+              "config": {
+                "path": "view.params.inputParams.position.orientation"
+              },
+              "type": "property"
+            }
+          }
+        },
+        "props": {
+          "appearance": "p\u0026id",
+          "label": {
+            "style": {
+              "fontSize": "16px"
+            },
+            "text": ""
+          },
+          "value": {
+            "style": {
+              "fontSize": "20px"
+            },
+            "text": ""
+          }
+        },
+        "type": "ia.symbol.sensor"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column"
+    },
+    "type": "ia.container.flex"
+  }
+}

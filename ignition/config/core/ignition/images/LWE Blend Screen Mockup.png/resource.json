@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "LWE Blend Screen Mockup.png"
+  ],
+  "attributes": {
+    "width": 1722,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-03T17:41:32Z"
+    },
+    "size": 169235,
+    "lastModificationSignature": "e7e9ded0d8955a38449aac954b83b76ca562622adab28fa7b55212543f86206b",
+    "height": 1010
+  }
+}

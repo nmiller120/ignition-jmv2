@@ -10,7 +10,7 @@
     },
     "/blend-tank-1": {
       "title": "",
-      "viewPath": "Main Views/Blend Tank 1"
+      "viewPath": "Main Views/Blend Tank 1_"
     },
     "/blend-tank-2": {
       "title": "",
@@ -38,7 +38,7 @@
     },
     "/tank-farm": {
       "title": "",
-      "viewPath": "Main Views/Tag History"
+      "viewPath": "Main Views/Tank Farm_"
     }
   },
   "sharedDocks": {
@@ -56,7 +56,7 @@
         "show": "onDemand",
         "size": 350,
         "viewParams": {},
-        "viewPath": "Docks/Left Nav"
+        "viewPath": "HFPG/Docks/Left Nav"
       }
     ],
     "top": [
@@ -72,7 +72,7 @@
         "show": "visible",
         "size": 42,
         "viewParams": {},
-        "viewPath": "Docks/Header"
+        "viewPath": "HFPG/Docks/Header"
       }
     ]
   }

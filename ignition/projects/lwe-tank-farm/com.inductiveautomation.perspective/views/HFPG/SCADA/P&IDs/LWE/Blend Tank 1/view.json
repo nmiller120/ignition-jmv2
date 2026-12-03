@@ -1,0 +1,1889 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {
+    "defaultSize": {
+      "height": 900,
+      "width": 1534
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "Image"
+        },
+        "position": {
+          "height": 900,
+          "width": 1534
+        },
+        "props": {
+          "fit": {
+            "mode": "contain"
+          },
+          "source": "/system/images/LWE Blend Screen Mockup.png",
+          "style": {
+            "opacity": 0,
+            "overflow": "hidden"
+          }
+        },
+        "type": "ia.display.image"
+      },
+      {
+        "meta": {
+          "name": "VFD"
+        },
+        "position": {
+          "height": 49,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 84,
+          "x": 625.16,
+          "y": 205.412
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/VFD"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.37,
+          "x": 234.66,
+          "y": 41.96
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "Citric Acid"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Right"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 454.16,
+          "y": 140.35
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Vessel"
+        },
+        "position": {
+          "height": 257,
+          "width": 298.12,
+          "x": 480.25,
+          "y": 265.34
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Vessel"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_0"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 499.09,
+          "y": 89.19
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_1"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%"
+          },
+          "width": 41.8,
+          "x": 658.4,
+          "y": 2.95
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_2"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 697.03,
+          "y": 70.12
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_0"
+        },
+        "position": {
+          "height": 39.8,
+          "width": 99.37,
+          "x": 31.95,
+          "y": 75.1
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "Malic Acid"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Right"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_1"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.38,
+          "x": 353.5,
+          "y": 107.64
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "P. Glycol"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Right"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_2"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.37,
+          "x": 304.73,
+          "y": 154.99
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "RO Water"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Right"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_3"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.37,
+          "x": 46.91,
+          "y": 274.99
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "Tank Farm"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Left"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_4"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.37,
+          "x": 52.91,
+          "y": 373.96
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "CIP Return"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Left"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_3"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 586.829,
+          "y": 478.12
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_4"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%"
+          },
+          "width": 41.8,
+          "x": 658.0103321838379,
+          "y": 572.12
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_5"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%"
+          },
+          "width": 41.8,
+          "x": 559.093,
+          "y": 636.12
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_6"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 423.706,
+          "y": 636.274
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_7"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 587.64,
+          "y": 644.27
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_8"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "anchor": "38% 100%",
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 587.57,
+          "y": 727.27
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_9"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 721.711,
+          "y": 777.27
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_10"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 41.8,
+          "x": 199.71000000000004,
+          "y": 667.27
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Valve_11"
+        },
+        "position": {
+          "height": 72.12,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 45,
+          "x": 170.678,
+          "y": 432.762
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Divert Valve"
+        },
+        "position": {
+          "height": 64,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 45,
+          "x": 166.3,
+          "y": 362.53
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Divert Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Divert Valve_0"
+        },
+        "position": {
+          "height": 64,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 45,
+          "x": 165.933,
+          "y": 520.533
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Divert Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Divert Valve_1"
+        },
+        "position": {
+          "height": 64,
+          "rotate": {
+            "angle": "90deg"
+          },
+          "width": 45,
+          "x": 447.991,
+          "y": 764.428
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Divert Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Divert Valve_2"
+        },
+        "position": {
+          "height": 64,
+          "width": 45,
+          "x": 556.067,
+          "y": 805.43
+        },
+        "props": {
+          "path": "HFPG/SCADA/Symbols/Divert Valve"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_5"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.37,
+          "x": 186.161,
+          "y": 823.701
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "CIP Supply"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Right"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Pump"
+        },
+        "position": {
+          "height": 78,
+          "width": 63,
+          "x": 335,
+          "y": 570.54
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "orientation": "left"
+              }
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Pump"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Pump_0"
+        },
+        "position": {
+          "height": 78,
+          "width": 63,
+          "x": 832,
+          "y": 738.5
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "orientation": "right"
+              }
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Pump"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Pump_1"
+        },
+        "position": {
+          "height": 78,
+          "width": 63,
+          "x": 908,
+          "y": 738.5
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "orientation": "right"
+              }
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Pump"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Flag_6"
+        },
+        "position": {
+          "height": 39.79,
+          "width": 99.37,
+          "x": 721.408,
+          "y": 599.076
+        },
+        "props": {
+          "params": {
+            "inputParams": {
+              "text": "Plant Air"
+            }
+          },
+          "path": "HFPG/SCADA/Symbols/Flag Left"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "meta": {
+          "name": "Label"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 708.898,
+          "y": 845
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "Drain"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_0"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 186.502,
+          "y": 742.289
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "Drain"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_1"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 110.797,
+          "y": 587.509
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "Tote"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_2"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 222.402,
+          "y": 376.51
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV330"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_3"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 221.002,
+          "y": 450.838
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV311"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_4"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 221,
+          "y": 535.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV312"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_5"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 343,
+          "y": 552.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "P318"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_6"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 553,
+          "y": 617.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV305"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_7"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 497,
+          "y": 697.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV321"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_8"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 484,
+          "y": 753.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV320"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_9"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 364,
+          "y": 781.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "Drain"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_10"
+        },
+        "position": {
+          "height": 22,
+          "width": 50,
+          "x": 554,
+          "y": 877.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "Drain"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_11"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 553,
+          "y": 772.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV318"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_12"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 247,
+          "y": 687.84
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV319"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_13"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 660.656,
+          "y": 788.309
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV313"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_14"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 664.316,
+          "y": 704.701
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV306"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_15"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 654.32,
+          "y": 629.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV310"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_16"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 660.32,
+          "y": 539.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV304"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_17"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 763.32,
+          "y": 797.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV308"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_18"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 831.32,
+          "y": 801.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "P306"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_19"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 911.32,
+          "y": 801.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "P307"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_20"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 776.32,
+          "y": 131.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV314"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_21"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 656.32,
+          "y": 61.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV301"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_22"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 476.32,
+          "y": 133.7
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV302"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_23"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 430.554375,
+          "y": 187.61015625
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "FV303"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_24"
+        },
+        "position": {
+          "height": 32,
+          "width": 50,
+          "x": 641.190625,
+          "y": 155.52015625
+        },
+        "props": {
+          "style": {
+            "textAlign": "center"
+          },
+          "text": "AG301"
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Label_25"
+        },
+        "position": {
+          "height": 56,
+          "width": 130,
+          "x": 639.95,
+          "y": 364.12
+        },
+        "props": {
+          "style": {
+            "fontSize": "20px",
+            "fontWeight": "bold",
+            "textAlign": "center"
+          },
+          "text": "Mix Tank #1"
+        },
+        "type": "ia.display.label"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "pipes": [
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 586.81,
+                    "y": 271.66
+                  }
+                ],
+                "x": 586.81,
+                "y": 95.1
+              }
+            ],
+            "x": 113.95,
+            "y": 95.1
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_0",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 541.65,
+                    "y": 147.64
+                  }
+                ],
+                "x": 541.65,
+                "y": 127.64
+              }
+            ],
+            "x": 428.5,
+            "y": 127.64
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_1",
+          "origin": {
+            "connections": [
+              {
+                "x": 540,
+                "y": 271.66
+              }
+            ],
+            "x": 540,
+            "y": 183
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_2",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 497,
+                    "y": 203.61
+                  }
+                ],
+                "x": 497,
+                "y": 174.99
+              }
+            ],
+            "x": 376,
+            "y": 174.99
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_3",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 497,
+                    "y": 303
+                  }
+                ],
+                "x": 497,
+                "y": 258
+              }
+            ],
+            "x": 497,
+            "y": 229.66
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_4",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 184.68,
+                    "y": 379.99
+                  }
+                ],
+                "x": 184.68,
+                "y": 294.99
+              }
+            ],
+            "x": 130.95,
+            "y": 294.99
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_5",
+          "origin": {
+            "connections": [
+              {
+                "x": 183,
+                "y": 450
+              }
+            ],
+            "x": 183,
+            "y": 412
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_6",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "connections": [
+                      {
+                        "connections": [
+                          {
+                            "connections": [
+                              {
+                                "x": 343,
+                                "y": 594
+                              }
+                            ],
+                            "x": 273,
+                            "y": 594
+                          }
+                        ],
+                        "x": 273,
+                        "y": 664
+                      },
+                      {
+                        "x": 210,
+                        "y": 691.94
+                      }
+                    ],
+                    "x": 210,
+                    "y": 664
+                  }
+                ],
+                "x": 182,
+                "y": 664
+              }
+            ],
+            "x": 182,
+            "y": 569
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_8",
+          "origin": {
+            "connections": [
+              {
+                "x": 465,
+                "y": 782.8
+              }
+            ],
+            "x": 465,
+            "y": 726
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_9",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 263.16,
+                    "y": 843
+                  },
+                  {
+                    "x": 559.09,
+                    "y": 843
+                  }
+                ],
+                "x": 465,
+                "y": 843
+              }
+            ],
+            "x": 465,
+            "y": 812
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_10",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 629.25,
+                    "y": 818.49
+                  }
+                ],
+                "x": 629.25,
+                "y": 843
+              }
+            ],
+            "x": 594,
+            "y": 843
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_11",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 629,
+                    "y": 733.94
+                  },
+                  {
+                    "connections": [
+                      {
+                        "connections": [
+                          {
+                            "connections": [
+                              {
+                                "connections": [
+                                  {
+                                    "connections": [
+                                      {
+                                        "connections": [
+                                          {
+                                            "x": 692,
+                                            "y": 47.84
+                                          },
+                                          {
+                                            "x": 739,
+                                            "y": 134.84
+                                          }
+                                        ],
+                                        "x": 739,
+                                        "y": 47.84
+                                      }
+                                    ],
+                                    "x": 1010,
+                                    "y": 47.84
+                                  }
+                                ],
+                                "x": 1010,
+                                "y": 395.84
+                              }
+                            ],
+                            "x": 1010,
+                            "y": 764
+                          }
+                        ],
+                        "x": 962,
+                        "y": 764
+                      },
+                      {
+                        "x": 733,
+                        "y": 803.8
+                      }
+                    ],
+                    "x": 733,
+                    "y": 764
+                  }
+                ],
+                "x": 629,
+                "y": 764
+              }
+            ],
+            "x": 629,
+            "y": 791
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_12",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 465,
+                    "y": 699.87
+                  },
+                  {
+                    "connections": [
+                      {
+                        "connections": [],
+                        "x": 376,
+                        "y": 606
+                      }
+                    ],
+                    "x": 465,
+                    "y": 606
+                  }
+                ],
+                "x": 465,
+                "y": 679
+              }
+            ],
+            "x": 567,
+            "y": 679
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_13",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "connections": [
+                      {
+                        "x": 629.25,
+                        "y": 569
+                      },
+                      {
+                        "x": 666.58,
+                        "y": 617
+                      }
+                    ],
+                    "x": 629.25,
+                    "y": 617
+                  },
+                  {
+                    "x": 594,
+                    "y": 679
+                  }
+                ],
+                "x": 629.25,
+                "y": 679
+              }
+            ],
+            "x": 629.25,
+            "y": 709
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_14",
+          "origin": {
+            "connections": [
+              {
+                "x": 736,
+                "y": 619
+              }
+            ],
+            "x": 692,
+            "y": 619
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_15",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "connections": [
+                      {
+                        "x": 629.25,
+                        "y": 271.66
+                      },
+                      {
+                        "connections": [
+                          {
+                            "x": 700.4,
+                            "y": 271.66
+                          }
+                        ],
+                        "x": 700.4,
+                        "y": 122
+                      }
+                    ],
+                    "x": 629.25,
+                    "y": 122
+                  }
+                ],
+                "x": 629.25,
+                "y": 47
+              }
+            ],
+            "x": 662,
+            "y": 47
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_16",
+          "origin": {
+            "connections": [
+              {
+                "x": 739,
+                "y": 281
+              }
+            ],
+            "x": 739,
+            "y": 162
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_17",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 314.66,
+                    "y": 61.96
+                  }
+                ],
+                "x": 609,
+                "y": 61.96
+              }
+            ],
+            "x": 609,
+            "y": 273
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_7",
+          "origin": {
+            "connections": [
+              {
+                "x": 181,
+                "y": 534.06
+              }
+            ],
+            "x": 181,
+            "y": 482
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_18",
+          "origin": {
+            "connections": [
+              {
+                "x": 211,
+                "y": 749
+              }
+            ],
+            "x": 211,
+            "y": 719
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_19",
+          "origin": {
+            "connections": [
+              {
+                "x": 578,
+                "y": 879
+              }
+            ],
+            "x": 578,
+            "y": 858
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_20",
+          "origin": {
+            "connections": [
+              {
+                "x": 130.95,
+                "y": 394
+              }
+            ],
+            "x": 168,
+            "y": 394
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_21",
+          "origin": {
+            "connections": [
+              {
+                "x": 733,
+                "y": 851
+              }
+            ],
+            "x": 733,
+            "y": 827
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_22",
+          "origin": {
+            "connections": [
+              {
+                "x": 628,
+                "y": 500
+              }
+            ],
+            "x": 628,
+            "y": 543
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_23",
+          "origin": {
+            "connections": [
+              {
+                "x": 422,
+                "y": 798
+              }
+            ],
+            "x": 450,
+            "y": 798
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_24",
+          "origin": {
+            "connections": [
+              {
+                "connections": [
+                  {
+                    "x": 136,
+                    "y": 594
+                  }
+                ],
+                "x": 136,
+                "y": 551
+              }
+            ],
+            "x": 167,
+            "y": 551
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 8
+        },
+        {
+          "appearance": "auto",
+          "end": "none",
+          "fill": "",
+          "flanges": true,
+          "lineVariant": "solid",
+          "name": "pipe_25",
+          "origin": {
+            "x": 433,
+            "y": 307
+          },
+          "start": "none",
+          "stroke": "",
+          "visible": true,
+          "width": 10
+        }
+      ],
+      "style": {
+        "fontSize": "12px"
+      }
+    },
+    "type": "ia.container.coord"
+  }
+}

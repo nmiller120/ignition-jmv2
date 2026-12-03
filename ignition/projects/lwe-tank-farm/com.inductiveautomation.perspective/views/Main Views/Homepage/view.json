@@ -1,14 +1,16 @@
 {
   "custom": {},
   "params": {},
-  "props": {},
+  "props": {
+    "defaultSize": {
+      "height": 1080,
+      "width": 1920
+    }
+  },
   "root": {
     "meta": {
       "name": "root"
     },
-    "props": {
-      "direction": "column"
-    },
-    "type": "ia.container.flex"
+    "type": "ia.container.coord"
   }
 }
