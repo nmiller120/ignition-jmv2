@@ -18,15 +18,15 @@
     },
     "/bulk-acid": {
       "title": "",
-      "viewPath": "Main Views/Bulk Acid"
+      "viewPath": "Main Views/Bulk Acid_"
     },
     "/cip": {
       "title": "",
-      "viewPath": "Main Views/CIP"
+      "viewPath": "Main Views/CIP_"
     },
     "/flow-plates": {
       "title": "",
-      "viewPath": "Main Views/Flow Plates"
+      "viewPath": "Main Views/Flow Plates_"
     },
     "/job-management": {
       "title": "",

@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "LWE Filler FP Screen Mockup.png"
+  ],
+  "attributes": {
+    "width": 0,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-03T20:20:54Z"
+    },
+    "size": 53571,
+    "lastModificationSignature": "ee19483b6faa86d2dac73295e11fe602cfef18972d824b995dd897d25d2fafc4",
+    "height": 0
+  }
+}

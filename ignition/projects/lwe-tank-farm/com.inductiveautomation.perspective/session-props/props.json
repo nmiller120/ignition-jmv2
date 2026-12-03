@@ -26,23 +26,156 @@
       {
         "backActionText": "",
         "enabled": true,
-        "items": [],
+        "items": [
+          {
+            "backActionText": "",
+            "enabled": true,
+            "items": [],
+            "label": {
+              "icon": {
+                "path": ""
+              },
+              "text": "Blend Tank 1"
+            },
+            "navIcon": {
+              "color": "",
+              "path": ""
+            },
+            "resetOnClick": false,
+            "showHeader": true,
+            "style": {
+              "classes": ""
+            },
+            "target": "/blend-tank-1",
+            "visible": true
+          },
+          {
+            "backActionText": "",
+            "enabled": true,
+            "items": [],
+            "label": {
+              "icon": {
+                "path": ""
+              },
+              "text": "Blend Tank 2"
+            },
+            "navIcon": {
+              "color": "",
+              "path": ""
+            },
+            "resetOnClick": false,
+            "showHeader": true,
+            "style": {
+              "classes": ""
+            },
+            "target": "/blend-tank-2",
+            "visible": true
+          },
+          {
+            "backActionText": "",
+            "enabled": true,
+            "items": [],
+            "label": {
+              "icon": {
+                "path": ""
+              },
+              "text": "Bulk Acid"
+            },
+            "navIcon": {
+              "color": "",
+              "path": ""
+            },
+            "resetOnClick": false,
+            "showHeader": true,
+            "style": {
+              "classes": ""
+            },
+            "target": "/bulk-acid",
+            "visible": true
+          },
+          {
+            "backActionText": "",
+            "enabled": true,
+            "items": [],
+            "label": {
+              "icon": {
+                "path": ""
+              },
+              "text": "Flow Plates"
+            },
+            "navIcon": {
+              "color": "",
+              "path": ""
+            },
+            "resetOnClick": false,
+            "showHeader": true,
+            "style": {
+              "classes": ""
+            },
+            "target": "/flow-plates",
+            "visible": true
+          },
+          {
+            "backActionText": "",
+            "enabled": true,
+            "items": [],
+            "label": {
+              "icon": {
+                "path": ""
+              },
+              "text": "CIP"
+            },
+            "navIcon": {
+              "color": "",
+              "path": ""
+            },
+            "resetOnClick": false,
+            "showHeader": true,
+            "style": {
+              "classes": ""
+            },
+            "target": "/cip",
+            "visible": true
+          },
+          {
+            "backActionText": "",
+            "enabled": true,
+            "items": [],
+            "label": {
+              "icon": {
+                "path": ""
+              },
+              "text": "Tank Farm"
+            },
+            "navIcon": {
+              "color": "",
+              "path": ""
+            },
+            "resetOnClick": false,
+            "showHeader": true,
+            "style": {
+              "classes": ""
+            },
+            "target": "/tank-farm",
+            "visible": true
+          }
+        ],
         "label": {
           "icon": {
             "path": ""
           },
-          "text": "Blend Tank 1"
+          "text": "SCADA"
         },
         "navIcon": {
           "color": "",
-          "path": ""
+          "path": "material/chevron_right"
         },
         "resetOnClick": false,
         "showHeader": true,
         "style": {
           "classes": ""
         },
-        "target": "/blend-tank-1",
+        "target": "",
         "visible": true
       },
       {
@@ -53,117 +186,7 @@
           "icon": {
             "path": ""
           },
-          "text": "Blend Tank 2"
-        },
-        "navIcon": {
-          "color": "",
-          "path": ""
-        },
-        "resetOnClick": false,
-        "showHeader": true,
-        "style": {
-          "classes": ""
-        },
-        "target": "/blend-tank-2",
-        "visible": true
-      },
-      {
-        "backActionText": "",
-        "enabled": true,
-        "items": [],
-        "label": {
-          "icon": {
-            "path": ""
-          },
-          "text": "Bulk Acid"
-        },
-        "navIcon": {
-          "color": "",
-          "path": ""
-        },
-        "resetOnClick": false,
-        "showHeader": true,
-        "style": {
-          "classes": ""
-        },
-        "target": "/bulk-acid",
-        "visible": true
-      },
-      {
-        "backActionText": "",
-        "enabled": true,
-        "items": [],
-        "label": {
-          "icon": {
-            "path": ""
-          },
-          "text": "CIP"
-        },
-        "navIcon": {
-          "color": "",
-          "path": ""
-        },
-        "resetOnClick": false,
-        "showHeader": true,
-        "style": {
-          "classes": ""
-        },
-        "target": "/cip",
-        "visible": true
-      },
-      {
-        "backActionText": "",
-        "enabled": true,
-        "items": [],
-        "label": {
-          "icon": {
-            "path": ""
-          },
-          "text": "Flow Plates"
-        },
-        "navIcon": {
-          "color": "",
-          "path": ""
-        },
-        "resetOnClick": false,
-        "showHeader": true,
-        "style": {
-          "classes": ""
-        },
-        "target": "/flow-plates",
-        "visible": true
-      },
-      {
-        "backActionText": "",
-        "enabled": true,
-        "items": [],
-        "label": {
-          "icon": {
-            "path": ""
-          },
-          "text": "Tank Farm"
-        },
-        "navIcon": {
-          "color": "",
-          "path": ""
-        },
-        "resetOnClick": false,
-        "showHeader": true,
-        "style": {
-          "classes": ""
-        },
-        "target": "/tank-farm",
-        "visible": true
-      },
-      {
-        "backActionText": "",
-        "enabled": true,
-        "items": [],
-        "label": {
-          "icon": {
-            "path": ""
-          },
-          "text": "History"
+          "text": "Tag History"
         },
         "navIcon": {
           "color": "",

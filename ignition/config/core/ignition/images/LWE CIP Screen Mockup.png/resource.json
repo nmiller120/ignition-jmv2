@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "LWE CIP Screen Mockup.png"
+  ],
+  "attributes": {
+    "width": 0,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-03T20:17:55Z"
+    },
+    "size": 137400,
+    "lastModificationSignature": "d5cc2c98324c548c899fb7de26ca4e7eb5566cc8ac0770d9aa3ba7ae69731959",
+    "height": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "A",
+  "description": "",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "LWE Bulk Acid Screen Mockup.png"
+  ],
+  "attributes": {
+    "width": 0,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-12-03T20:14:13Z"
+    },
+    "size": 197341,
+    "lastModificationSignature": "ebd0b5dfffe2ee2fb45c4e1975c4881a4129091548e5b98d1f8f853b4dcec135",
+    "height": 0
+  }
+}

@@ -1,9 +1,31 @@
 {
   "custom": {
+    "breadcrumbs": [
+      "Homepage"
+    ],
     "path": "/"
   },
   "params": {},
   "propConfig": {
+    "custom.breadcrumbs": {
+      "binding": {
+        "config": {
+          "struct": {
+            "path": "{view.custom.path}",
+            "tree": "{session.custom.NavTree}"
+          },
+          "waitOnAll": true
+        },
+        "transforms": [
+          {
+            "code": "\n\tdef browse(items, path, trail):\n\t\tfor elem in items or []:\n\t\t\tlabel \u003d elem.get(\"label\") or {}\n\t\t\ttext \u003d label.get(\"text\", \"\") if hasattr(label, \"get\") else label\n\t\t\tcurrent \u003d trail + [text]\n\t\t\tif path and elem.get(\"target\") \u003d\u003d path:\n\t\t\t\treturn current\n\t\t\tfound \u003d browse(elem.get(\"items\"), path, current)\n\t\t\tif found:\n\t\t\t\treturn found\n\t\treturn []\n\n\treturn browse(value.get(\"tree\"), value.get(\"path\"), [])",
+            "type": "script"
+          }
+        ],
+        "type": "expr-struct"
+      },
+      "persistent": true
+    },
     "custom.path": {
       "binding": {
         "config": {
@@ -80,6 +102,22 @@
         "position": {
           "basis": "30px"
         },
+        "propConfig": {
+          "position.display": {
+            "binding": {
+              "config": {
+                "path": "view.custom.breadcrumbs"
+              },
+              "transforms": [
+                {
+                  "expression": "len({value}) \u003e 1",
+                  "type": "expression"
+                }
+              ],
+              "type": "property"
+            }
+          }
+        },
         "props": {
           "color": "white",
           "path": "material/chevron_right"
@@ -94,22 +132,76 @@
           "shrink": 0
         },
         "propConfig": {
-          "props.text": {
+          "position.display": {
             "binding": {
               "config": {
-                "struct": {
-                  "path": "{view.custom.path}",
-                  "tree": "{session.custom.NavTree}"
-                },
-                "waitOnAll": true
+                "path": "view.custom.breadcrumbs"
               },
               "transforms": [
                 {
-                  "code": "\tfor elem in value[\"tree\"]:\n\t\tif elem[\"target\"] \u003d\u003d value[\"path\"]:\n\t\t\treturn elem[\"label\"][\"text\"]\n\treturn \"\"",
+                  "expression": "len({value}) \u003e 1",
+                  "type": "expression"
+                }
+              ],
+              "type": "property"
+            }
+          },
+          "props.text": {
+            "binding": {
+              "config": {
+                "path": "view.custom.breadcrumbs"
+              },
+              "transforms": [
+                {
+                  "code": "\tif len(value) \u003e 1:\n\t\treturn value[-2]\n\telse:\n\t\treturn \"\"",
                   "type": "script"
                 }
               ],
-              "type": "expr-struct"
+              "type": "property"
+            }
+          }
+        },
+        "props": {
+          "style": {
+            "color": "white",
+            "margin": "5px"
+          }
+        },
+        "type": "ia.display.label"
+      },
+      {
+        "meta": {
+          "name": "Icon_0"
+        },
+        "position": {
+          "basis": "30px"
+        },
+        "props": {
+          "color": "white",
+          "path": "material/chevron_right"
+        },
+        "type": "ia.display.icon"
+      },
+      {
+        "meta": {
+          "name": "Label_1"
+        },
+        "position": {
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.text": {
+            "binding": {
+              "config": {
+                "path": "view.custom.breadcrumbs"
+              },
+              "transforms": [
+                {
+                  "code": "\treturn value[-1]",
+                  "type": "script"
+                }
+              ],
+              "type": "property"
             }
           }
         },
