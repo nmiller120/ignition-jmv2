@@ -1,0 +1,74 @@
+{
+  "custom": {},
+  "params": {
+    "inputParams": {
+      "inAlarm": true,
+      "label": "value"
+    }
+  },
+  "propConfig": {
+    "params.inputParams": {
+      "paramDirection": "input",
+      "persistent": true
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "height": 40,
+      "width": 262
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "Icon"
+        },
+        "position": {
+          "basis": "40px",
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.color": {
+            "binding": {
+              "config": {
+                "expression": "if({view.params.inputParams.inAlarm}, \"#FF0000\", \"--neutral-40\")"
+              },
+              "type": "expr"
+            }
+          }
+        },
+        "props": {
+          "path": "material/notifications",
+          "style": {
+            "marginRight": "10px"
+          }
+        },
+        "type": "ia.display.icon"
+      },
+      {
+        "meta": {
+          "name": "Label_0"
+        },
+        "position": {
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.text": {
+            "binding": {
+              "config": {
+                "path": "view.params.inputParams.label"
+              },
+              "type": "property"
+            }
+          }
+        },
+        "type": "ia.display.label"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "type": "ia.container.flex"
+  }
+}

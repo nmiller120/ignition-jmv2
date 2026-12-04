@@ -1,0 +1,2654 @@
+[
+  {
+    "name": "AnalogInput",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": ""
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Alm_Hi",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_Hi"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_HiHi",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_HiHi"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_Lo",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_Lo"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_LoLo",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_LoLo"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "String",
+                "name": "EngUnit",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_EU"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Int4",
+                "name": "EUMax",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_PVEUMax"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Int4",
+                "name": "EUMin",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_PVEUMin"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "enabled": false,
+                "name": "HiLim",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_HiHiLim"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "Value",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Val"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Label"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ControlValve",
+    "parameters": {
+      "AlmDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "DeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "IntlDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "CIP1"
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "ActuatorFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_ActuatorFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_IOFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_IOFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "InterlockFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_IntlkTrip"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceControl",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "name": "CmdOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.PCmd_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.PCmd_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "InpReset",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Inp_Reset"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "ManualPosSP",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OSet_CV"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Float4",
+                "name": "Position",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Out_CV"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "tooltip": "",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "StsNotRdy",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_IOFault"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "tooltip": "",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "Val_Fdbk",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "tooltip": "",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "Val_Pos",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "tooltip": "",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "DeviceName",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Tag"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Label"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Interlock",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Inp_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Inp_NBIntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "name": "Interlock",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{IntlDeviceName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Components/InterlockGroup"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Sts_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{IntlDeviceName}.Sts_IntlkOK"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "DigitalInput",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": ""
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Alm_IOFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_IOFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_TgtDisagree",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_TgtDisagree"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "CmdResetAckAll",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_ResetAckAll"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "RdyResetAckAll",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.ORdy_ResetAckAll"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": true,
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "String",
+                "name": "Cfg0StText",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_0StText"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "String",
+                "name": "Cfg1StText",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_1StText"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CfgTgtDisagree",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_HasTgtDisagreeAlm"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": false,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "Status",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Label"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Interlock",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "Number": {
+        "dataType": "Integer",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{PLCName}"
+        }
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "dataType": "String",
+        "name": "Condition Description",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_CondTxt[{Number}]"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Sts_Intlk",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Intlk.{Number}"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": true,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  },
+  {
+    "name": "InterlockGroup",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{PLCName}"
+        }
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Interlock_00",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 0
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_01",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 1
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_02",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 2
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_03",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 3
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_04",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 4
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_05",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 5
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_06",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 6
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_07",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 7
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_08",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 8
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_09",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 9
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_10",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 10
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_11",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 11
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_12",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 12
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_13",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 13
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_14",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 14
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      },
+      {
+        "name": "Interlock_15",
+        "parameters": {
+          "DeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            }
+          },
+          "Number": {
+            "dataType": "Integer",
+            "value": 15
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Components/Interlock"
+      }
+    ]
+  },
+  {
+    "dataType": "Int4",
+    "enabled": true,
+    "name": "MixedProofValve",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": ""
+      },
+      "IntlDeviceName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{DeviceName}_Intlk"
+        }
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": ""
+      }
+    },
+    "readOnly": false,
+    "readPermissions": {
+      "securityLevels": [],
+      "type": "AllOf"
+    },
+    "tagGroup": "Default",
+    "tagType": "UdtType",
+    "writePermissions": {
+      "securityLevels": [],
+      "type": "AllOf"
+    },
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "enabled": true,
+            "name": "Alm_Fail",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_Fail"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": false,
+            "readPermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            },
+            "tagGroup": "Default",
+            "tagType": "AtomicTag",
+            "valueSource": "opc",
+            "writePermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            }
+          },
+          {
+            "dataType": "Boolean",
+            "enabled": true,
+            "name": "Alm_IOFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_IOFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": false,
+            "readPermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            },
+            "tagGroup": "Default",
+            "tagType": "AtomicTag",
+            "valueSource": "opc",
+            "writePermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceControl",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "name": "CmdClose",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Close"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdLiftLower",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_LiftLower"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdLiftUpper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_LiftUpper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdOpen",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Open"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.CmdSrc.OCmd_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.CmdSrc.OCmd_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "DeviceOutput",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "OutLiftLower",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Out_LiftLower"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "OutLiftUpper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Out_LiftUpper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "OutOpen",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Out_Open"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsClosed",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Closed"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsIOFault",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_IOFault"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsLiftLower",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_LiftLower"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsLiftUpper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_LiftUpper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsNotRdy",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_NotRdy"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsOpened",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Opened"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "HasInterlock",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_HasIntlkObj"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": true,
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Label"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Interlock",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "Interlock",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{IntlDeviceName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Components/InterlockGroup"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Sts_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{IntlDeviceName}.Sts_IntlkOK"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": true,
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "PIDInput",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "CIP1"
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder"
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Float4",
+                "name": "CVvalue",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Out_CV"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "PVvalue",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Val_PV"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "SPvalue",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Val_SP"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "name": "Sts_Auto",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Auto"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "name": "Sts_Man",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Man"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "GainSettings",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Float4",
+                "name": "Dgain",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_DGain"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "Igain",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_IGain"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "Pgain",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_PGain"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "Setpoints",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "String",
+                "name": "CVEU",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_CVEU"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "CVMax",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_MaxCV"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "CVMin",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_MinCV"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "String",
+                "name": "PVEU",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_PVEU"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "PVMax",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_PVEUMax"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Float4",
+                "name": "PVMin",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_PVEUMin"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Label"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Interlocks",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Inp_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Inp_NBIntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "name": "Interlock",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{IntlDeviceName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Components/InterlockGroup"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Sts_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{IntlDeviceName}.Sts_IntlkOK"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dataType": "Int4",
+    "enabled": true,
+    "name": "SolenoidValve",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": ""
+      },
+      "IntlDeviceName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{DeviceName}_Intlk"
+        }
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": ""
+      }
+    },
+    "readOnly": false,
+    "readPermissions": {
+      "securityLevels": [],
+      "type": "AllOf"
+    },
+    "tagGroup": "Default",
+    "tagType": "UdtType",
+    "writePermissions": {
+      "securityLevels": [],
+      "type": "AllOf"
+    },
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "enabled": true,
+            "name": "Alm_FullStall",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_FullStall"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": false,
+            "readPermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            },
+            "tagGroup": "Default",
+            "tagType": "AtomicTag",
+            "valueSource": "opc",
+            "writePermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            }
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_IntlkTrip",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_IOFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_IOFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "enabled": true,
+            "name": "Alm_TransitStall",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_TransitStall"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": false,
+            "readPermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            },
+            "tagGroup": "Default",
+            "tagType": "AtomicTag",
+            "valueSource": "opc",
+            "writePermissions": {
+              "securityLevels": [],
+              "type": "AllOf"
+            }
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Inp_Reset",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Inp_Reset"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "OCmd_Reset",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Reset"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceControl",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "name": "CmdClose",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Close"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdOpen",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Open"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.CmdSrc.OCmd_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.CmdSrc.OCmd_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "DeviceOutput",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "name": "Out",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Out"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsClosed",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Closed"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsClosing",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Closing"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsIOFault",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_IOFault"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsNotRdy",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_NotRdy"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsOpened",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Opened"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsOpening",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Opening"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Cfg_FailOpen",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "DeviceName",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Tag"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "HasInterlock",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Nrdy_Intlk"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": true,
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Label"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Interlock",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Inp_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Inp_NBIntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "name": "Interlock",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{IntlDeviceName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Components/InterlockGroup"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Sts_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{IntlDeviceName}.Sts_IntlkOK"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": true,
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "VFD",
+    "parameters": {
+      "Description": {
+        "dataType": "String",
+        "value": null
+      },
+      "DeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "IntlDeviceName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{DeviceName}_Intlk"
+        }
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Alm_DriveFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_DriveFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_FailToStart",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_FailToStart"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_FailToStop",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_FailToStop"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_IntlkTrip",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Alm_IOFault",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Alm_IOFault"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "OCmd_Reset",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Reset"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceControl",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "name": "CmdOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.PCmd_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.PCmd_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdStartFwd",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_StartFwd"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "CmdStop",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OCmd_Stop"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Int4",
+                "name": "SpeedRef",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.OSet_SpeedRef"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          },
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Int4",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "name": "SpeedFdbk",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Val_SpeedFdbk"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsAlarm",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Alarm"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsNotRdy",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_NotRdy"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "name": "StsNotReady",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_NotReady"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsOper",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Oper"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsProg",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Prog"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsRunningFwd",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_RunningFwd"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              },
+              {
+                "dataType": "Boolean",
+                "historyEnabled": true,
+                "historyProvider": "IgnitionHistorian",
+                "historyTagGroup": "Fast Scan",
+                "name": "StsStopped",
+                "opcItemPath": {
+                  "bindType": "parameter",
+                  "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Stopped"
+                },
+                "opcServer": "Ignition OPC-UA Server",
+                "readOnly": true,
+                "sampleMode": "TagGroup",
+                "tagType": "AtomicTag",
+                "valueSource": "opc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Description",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Desc"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{Description}"
+            },
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "String",
+            "name": "Label",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Cfg_Tag"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{DeviceName}"
+            },
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Interlock",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Inp_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Inp_NBIntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "opc"
+          },
+          {
+            "name": "Interlock",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{IntlDeviceName}"
+                }
+              },
+              "PLCName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{PLCName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Components/InterlockGroup",
+            "tags": [
+              {
+                "name": "Interlock_00",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Condition Description",
+                    "tagType": "AtomicTag",
+                    "value": ""
+                  },
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_01",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_02",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_03",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_04",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_05",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_06",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_07",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_08",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_09",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_10",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_11",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_12",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_13",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_14",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              },
+              {
+                "name": "Interlock_15",
+                "tagType": "UdtInstance",
+                "tags": [
+                  {
+                    "name": "Sts_Intlk",
+                    "tagType": "AtomicTag",
+                    "value": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Sts_IntlkOK",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{IntlDeviceName}.{TagName}"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "readOnly": true,
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "opc"
+          }
+        ]
+      }
+    ]
+  }
+]

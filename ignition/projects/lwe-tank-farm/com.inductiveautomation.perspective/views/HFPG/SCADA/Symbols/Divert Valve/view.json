@@ -2,216 +2,310 @@
   "custom": {
     "fillPaint": "#D1D5DB"
   },
-  "params": {},
+  "params": {
+    "inputParams": {
+      "position": {
+        "rotate": {
+          "anchor": "50% 50%",
+          "angle": "0deg"
+        }
+      }
+    }
+  },
   "propConfig": {
     "custom.fillPaint": {
+      "persistent": true
+    },
+    "params.inputParams": {
+      "paramDirection": "input",
       "persistent": true
     }
   },
   "props": {
     "defaultSize": {
-      "height": 224,
-      "width": 200
+      "height": 75,
+      "width": 55
     }
   },
   "root": {
     "children": [
       {
-        "meta": {
-          "domId": "sym-valve-solenoid-pid",
-          "name": "Glyph"
-        },
-        "propConfig": {
-          "props.elements[1].elements[0].elements[0].fill.paint": {
-            "binding": {
-              "config": {
-                "path": "view.custom.fillPaint"
+        "children": [
+          {
+            "custom": {
+              "fillPaintOff": "#D1D5DB",
+              "fillPaintOn": "#00FF00"
+            },
+            "meta": {
+              "domId": "sym-valve-solenoid-pid",
+              "name": "Glyph"
+            },
+            "position": {
+              "height": 1,
+              "width": 1
+            },
+            "propConfig": {
+              "custom.bottomOn": {
+                "binding": {
+                  "config": {
+                    "path": "/root.custom.bottomOn"
+                  },
+                  "type": "property"
+                }
               },
-              "type": "property"
-            }
+              "custom.leftOn": {
+                "binding": {
+                  "config": {
+                    "path": "/root.custom.leftOn"
+                  },
+                  "type": "property"
+                }
+              },
+              "custom.rightOn": {
+                "binding": {
+                  "config": {
+                    "path": "/root.custom.rightOn"
+                  },
+                  "type": "property"
+                }
+              },
+              "position.rotate": {
+                "binding": {
+                  "config": {
+                    "path": "view.params.inputParams.position.rotate"
+                  },
+                  "type": "property"
+                }
+              },
+              "props.elements[1].elements[0].elements[0].fill.paint": {
+                "binding": {
+                  "config": {
+                    "expression": "if({this.custom.leftOn}, \r\n{this.custom.fillPaintOn}, \r\n{this.custom.fillPaintOff})"
+                  },
+                  "type": "expr"
+                }
+              },
+              "props.elements[1].elements[0].elements[1].fill.paint": {
+                "binding": {
+                  "config": {
+                    "expression": "if({this.custom.rightOn}, \r\n{this.custom.fillPaintOn}, \r\n{this.custom.fillPaintOff})"
+                  },
+                  "type": "expr"
+                }
+              },
+              "props.elements[1].elements[0].elements[2].fill.paint": {
+                "binding": {
+                  "config": {
+                    "expression": "if({this.custom.bottomOn}, \r\n{this.custom.fillPaintOn}, \r\n{this.custom.fillPaintOff})"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "elements": [
+                {
+                  "fill": {
+                    "paint": "#F4F4F4",
+                    "rule": "evenodd"
+                  },
+                  "height": "23.19999885559082",
+                  "id": "square_0",
+                  "name": "square_0",
+                  "stroke": {
+                    "paint": "#5E5E5E",
+                    "width": 2
+                  },
+                  "type": "rect",
+                  "width": "0.40000152587890625",
+                  "x": "32",
+                  "y": "29.39999771118164"
+                },
+                {
+                  "elements": [
+                    {
+                      "elements": [
+                        {
+                          "d": "M1 1.86851709L31.1972244 22 1 42.1314829 1 1.86851709Z",
+                          "fill": {
+                            "rule": "evenodd"
+                          },
+                          "id": "left-valve",
+                          "name": "left-valve",
+                          "stroke": {
+                            "paint": "#5E5E5E",
+                            "width": 2
+                          },
+                          "type": "path"
+                        },
+                        {
+                          "d": "M63 1.86851709L63 42.1314829 32.8027756 22 63 1.86851709Z",
+                          "fill": {
+                            "rule": "evenodd"
+                          },
+                          "id": "right-valve",
+                          "name": "right-valve",
+                          "stroke": {
+                            "paint": "#5E5E5E",
+                            "width": 2
+                          },
+                          "type": "path"
+                        },
+                        {
+                          "d": "M6.098611912874452 62.06851580328281L6.098611912874452 102.33148161328282-24.098612487125543 82.19999871328281 6.098611912874452 62.06851580328281Z",
+                          "fill": {
+                            "rule": "evenodd"
+                          },
+                          "id": "right-valve_0",
+                          "name": "right-valve_0",
+                          "stroke": {
+                            "paint": "#5E5E5E",
+                            "width": 2
+                          },
+                          "transform": "matrix(-2.327779924371498e-8 1 -1 -2.327779924371498e-8 114.19999694824219 46.599998474121094)",
+                          "type": "path"
+                        }
+                      ],
+                      "id": "2-way-valve",
+                      "name": "2-way-valve",
+                      "transform": "translate(0.000000, 32.000000)",
+                      "type": "group"
+                    },
+                    {
+                      "elements": [
+                        {
+                          "fill": {
+                            "paint": "#F4F4F4",
+                            "rule": "evenodd"
+                          },
+                          "height": "25.400001525878906",
+                          "id": "square",
+                          "name": "square",
+                          "stroke": {
+                            "paint": "#5E5E5E",
+                            "width": 2
+                          },
+                          "type": "rect",
+                          "width": "40.80000305175781",
+                          "x": "-3",
+                          "y": "5.999999046325684"
+                        }
+                      ],
+                      "id": "activation",
+                      "name": "activation",
+                      "transform": "translate(15.000000, 0.000000)",
+                      "type": "group"
+                    }
+                  ],
+                  "id": "valve/solenoid-valve/light/p\u0026id",
+                  "name": "valve/solenoid-valve/light/p\u0026id",
+                  "type": "group"
+                },
+                {
+                  "elements": [
+                    {
+                      "cx": 1,
+                      "cy": 54,
+                      "id": "cp-inlet",
+                      "name": "cp-inlet",
+                      "r": 0,
+                      "style": {
+                        "classes": "ia_drawingComponent__pipingAnchor"
+                      },
+                      "type": "circle"
+                    },
+                    {
+                      "cx": 63,
+                      "cy": 54,
+                      "id": "cp-outlet",
+                      "name": "cp-outlet",
+                      "r": 0,
+                      "style": {
+                        "classes": "ia_drawingComponent__pipingAnchor"
+                      },
+                      "type": "circle"
+                    },
+                    {
+                      "cx": 32,
+                      "cy": 1,
+                      "id": "cp-signal",
+                      "name": "cp-signal",
+                      "r": 0,
+                      "style": {
+                        "classes": "ia_drawingComponent__pipingAnchor"
+                      },
+                      "type": "circle"
+                    }
+                  ],
+                  "id": "connection-points",
+                  "name": "connection-points",
+                  "type": "group"
+                },
+                {
+                  "fill": {
+                    "paint": "#5E5E5E"
+                  },
+                  "fontFamily": "Verdana",
+                  "fontSize": "16pt",
+                  "fontWeight": "bold",
+                  "name": "text",
+                  "text": "NC",
+                  "type": "text",
+                  "x": "15.400002479553223",
+                  "y": "27"
+                }
+              ],
+              "style": {
+                "padding": "4px"
+              },
+              "viewBox": "0 0 64 86"
+            },
+            "type": "ia.shapes.svg"
           },
-          "props.elements[1].elements[0].elements[1].fill.paint": {
-            "binding": {
-              "config": {
-                "path": "view.custom.fillPaint"
-              },
-              "type": "property"
-            }
-          },
-          "props.elements[1].elements[0].elements[2].fill.paint": {
-            "binding": {
-              "config": {
-                "path": "view.custom.fillPaint"
-              },
-              "enabled": false,
-              "type": "property"
-            }
+          {
+            "meta": {
+              "name": "EmbeddedView"
+            },
+            "position": {
+              "height": 1,
+              "width": 1
+            },
+            "props": {
+              "path": "HFPG/SCADA/Symbols/_Symbol Overlay"
+            },
+            "type": "ia.display.view"
           }
+        ],
+        "meta": {
+          "name": "CoordinateContainer"
+        },
+        "position": {
+          "grow": 1
         },
         "props": {
-          "elements": [
-            {
-              "fill": {
-                "paint": "#F4F4F4",
-                "rule": "evenodd"
-              },
-              "height": "23.19999885559082",
-              "id": "square_0",
-              "name": "square_0",
-              "stroke": {
-                "paint": "#5E5E5E",
-                "width": 2
-              },
-              "type": "rect",
-              "width": "0.40000152587890625",
-              "x": "32",
-              "y": "29.39999771118164"
-            },
-            {
-              "elements": [
-                {
-                  "elements": [
-                    {
-                      "d": "M1,1.86851709 L31.1972244,22 L1,42.1314829 L1,1.86851709 Z",
-                      "fill": {
-                        "rule": "evenodd"
-                      },
-                      "id": "left-valve",
-                      "name": "left-valve",
-                      "stroke": {
-                        "paint": "#5E5E5E",
-                        "width": 2
-                      },
-                      "type": "path"
-                    },
-                    {
-                      "d": "M63,1.86851709 L63,42.1314829 L32.8027756,22 L63,1.86851709 Z",
-                      "fill": {
-                        "rule": "evenodd"
-                      },
-                      "id": "right-valve",
-                      "name": "right-valve",
-                      "stroke": {
-                        "paint": "#5E5E5E",
-                        "width": 2
-                      },
-                      "type": "path"
-                    },
-                    {
-                      "d": "M6.098611912874452 62.06851580328281L6.098611912874452 102.33148161328282-24.098612487125543 82.19999871328281 6.098611912874452 62.06851580328281Z",
-                      "fill": {
-                        "paint": "#D1D5DB",
-                        "rule": "evenodd"
-                      },
-                      "id": "right-valve_0",
-                      "name": "right-valve_0",
-                      "stroke": {
-                        "paint": "#5E5E5E",
-                        "width": 2
-                      },
-                      "transform": "matrix(-2.327779924371498e-8 1 -1 -2.327779924371498e-8 114.19999694824219 46.599998474121094)",
-                      "type": "path"
-                    }
-                  ],
-                  "id": "2-way-valve",
-                  "name": "2-way-valve",
-                  "transform": "translate(0.000000, 32.000000)",
-                  "type": "group"
-                },
-                {
-                  "elements": [
-                    {
-                      "fill": {
-                        "paint": "#F4F4F4",
-                        "rule": "evenodd"
-                      },
-                      "height": "32.400001525878906",
-                      "id": "square",
-                      "name": "square",
-                      "stroke": {
-                        "paint": "#5E5E5E",
-                        "width": 2
-                      },
-                      "type": "rect",
-                      "width": "43.400001525878906",
-                      "x": "-5",
-                      "y": "1.2000007629394531"
-                    }
-                  ],
-                  "id": "activation",
-                  "name": "activation",
-                  "transform": "translate(15.000000, 0.000000)",
-                  "type": "group"
-                }
-              ],
-              "id": "valve/solenoid-valve/light/p\u0026id",
-              "name": "valve/solenoid-valve/light/p\u0026id",
-              "type": "group"
-            },
-            {
-              "elements": [
-                {
-                  "cx": 1,
-                  "cy": 54,
-                  "id": "cp-inlet",
-                  "name": "cp-inlet",
-                  "r": 0,
-                  "style": {
-                    "classes": "ia_drawingComponent__pipingAnchor"
-                  },
-                  "type": "circle"
-                },
-                {
-                  "cx": 63,
-                  "cy": 54,
-                  "id": "cp-outlet",
-                  "name": "cp-outlet",
-                  "r": 0,
-                  "style": {
-                    "classes": "ia_drawingComponent__pipingAnchor"
-                  },
-                  "type": "circle"
-                },
-                {
-                  "cx": 32,
-                  "cy": 1,
-                  "id": "cp-signal",
-                  "name": "cp-signal",
-                  "r": 0,
-                  "style": {
-                    "classes": "ia_drawingComponent__pipingAnchor"
-                  },
-                  "type": "circle"
-                }
-              ],
-              "id": "connection-points",
-              "name": "connection-points",
-              "type": "group"
-            },
-            {
-              "fill": {
-                "paint": "#5E5E5E"
-              },
-              "fontFamily": "Verdana",
-              "fontSize": "16pt",
-              "fontWeight": "bold",
-              "name": "text",
-              "text": "NC",
-              "type": "text",
-              "x": "15.200000762939453",
-              "y": "25"
-            }
-          ],
-          "viewBox": "0 0 64 86"
+          "mode": "percent",
+          "style": {
+            "overflow": "hidden"
+          }
         },
-        "type": "ia.shapes.svg"
+        "type": "ia.container.coord"
       }
     ],
+    "custom": {
+      "alarm": false,
+      "bottomOn": true,
+      "interlock": false,
+      "leftOn": false,
+      "normallyClosed": false,
+      "operator": false,
+      "rightOn": true
+    },
     "meta": {
       "name": "root"
     },
     "props": {
-      "direction": "column"
+      "direction": "column",
+      "style": {}
     },
     "type": "ia.container.flex"
   }

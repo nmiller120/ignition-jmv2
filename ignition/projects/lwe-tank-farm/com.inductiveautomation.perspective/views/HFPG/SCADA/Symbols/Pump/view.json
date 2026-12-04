@@ -1,11 +1,15 @@
 {
   "custom": {
-    "fillPaint": "#00FF00"
+    "fillPaint": "#D1D5DB"
   },
   "params": {
     "inputParams": {
       "position": {
-        "orientation": "right"
+        "orientation": "right",
+        "rotate": {
+          "anchor": "50% 50%",
+          "angle": "0deg"
+        }
       }
     }
   },
@@ -27,33 +31,150 @@
   "root": {
     "children": [
       {
+        "children": [
+          {
+            "meta": {
+              "domId": "sym-pump-blower-pid",
+              "name": "Glyph"
+            },
+            "position": {
+              "height": 1,
+              "width": 1
+            },
+            "propConfig": {
+              "props.elements[0].elements[0].fill.paint": {
+                "binding": {
+                  "config": {
+                    "expression": "\"#00FF00\""
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "elements": [
+                {
+                  "elements": [
+                    {
+                      "d": "M86,1.00009283 L86,38.9365603 L72.8964959,38.9372459 C72.3838259,48.6188417 68.0481512,57.2855041 61.3731316,63.4541368 C54.9611175,69.3797164 46.3899517,73 36.9738364,73 C27.0400166,73 18.0466627,68.9706208 11.5367428,62.4560943 C5.0265669,55.9413116 1,46.9412065 1,37 C1,27.2739772 4.85411603,18.4487381 11.1175034,11.9704272 C17.4015595,5.4707383 26.1107458,1.33325023 35.7771647,1.01949391 L35.7771647,1.01949391 L36.3988943,1.00469731 L86,1.00009283 Z",
+                      "fill": {
+                        "rule": "evenodd"
+                      },
+                      "id": "blower",
+                      "name": "blower",
+                      "stroke": {
+                        "paint": "#5E5E5E",
+                        "width": 2
+                      },
+                      "type": "path"
+                    }
+                  ],
+                  "id": "pump/blower-pump/light/p\u0026id",
+                  "name": "pump/blower-pump/light/p\u0026id",
+                  "type": "group"
+                },
+                {
+                  "elements": [
+                    {
+                      "cx": 1,
+                      "cy": 37,
+                      "id": "cp-inlet",
+                      "name": "cp-inlet",
+                      "r": 0,
+                      "style": {
+                        "classes": "ia_drawingComponent__pipingAnchor"
+                      },
+                      "type": "circle"
+                    },
+                    {
+                      "cx": 86,
+                      "cy": 20,
+                      "id": "cp-outlet",
+                      "name": "cp-outlet",
+                      "r": 0,
+                      "style": {
+                        "classes": "ia_drawingComponent__pipingAnchor"
+                      },
+                      "type": "circle"
+                    }
+                  ],
+                  "id": "connection-points",
+                  "name": "connection-points",
+                  "type": "group"
+                },
+                {
+                  "elements": [
+                    {
+                      "cx": 1,
+                      "cy": 37,
+                      "fill": {
+                        "opacity": 0.85,
+                        "paint": "#EF4444"
+                      },
+                      "id": "cp-inlet-audit",
+                      "name": "cp-inlet-audit",
+                      "r": 2.1750000000000003,
+                      "stroke": {
+                        "paint": "#7F1D1D",
+                        "width": 0.5437500000000001
+                      },
+                      "type": "circle"
+                    },
+                    {
+                      "cx": 86,
+                      "cy": 20,
+                      "fill": {
+                        "opacity": 0.85,
+                        "paint": "#EF4444"
+                      },
+                      "id": "cp-outlet-audit",
+                      "name": "cp-outlet-audit",
+                      "r": 2.1750000000000003,
+                      "stroke": {
+                        "paint": "#7F1D1D",
+                        "width": 0.5437500000000001
+                      },
+                      "type": "circle"
+                    }
+                  ],
+                  "id": "connection-audit",
+                  "name": "connection-audit",
+                  "type": "group",
+                  "visibility": "hidden"
+                }
+              ],
+              "style": {
+                "padding": "4px"
+              },
+              "viewBox": "0 0 87 74"
+            },
+            "type": "ia.shapes.svg"
+          },
+          {
+            "meta": {
+              "name": "EmbeddedView"
+            },
+            "position": {
+              "height": 1,
+              "width": 1
+            },
+            "props": {
+              "path": "HFPG/SCADA/Symbols/_Symbol Overlay"
+            },
+            "type": "ia.display.view"
+          }
+        ],
         "meta": {
-          "name": "Pump"
+          "name": "CoordinateContainer"
         },
         "position": {
           "basis": "100px",
           "grow": 1
         },
-        "propConfig": {
-          "props.orientation": {
-            "binding": {
-              "config": {
-                "path": "view.params.inputParams.position.orientation"
-              },
-              "type": "property"
-            }
-          }
-        },
         "props": {
-          "appearance": "p\u0026id",
-          "label": {
-            "text": ""
-          },
-          "value": {
-            "text": ""
-          }
+          "mode": "percent"
         },
-        "type": "ia.symbol.pump"
+        "type": "ia.container.coord"
       }
     ],
     "meta": {

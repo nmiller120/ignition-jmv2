@@ -1,0 +1,18 @@
+{
+  "base": {
+    "style": {
+      "borderColor": "orange"
+    }
+  },
+  "variants": [
+    {
+      "pseudo": "hover",
+      "style": {
+        "borderColor": "brown",
+        "borderStyle": "solid",
+        "borderWidth": "2px",
+        "cursor": "pointer"
+      }
+    }
+  ]
+}

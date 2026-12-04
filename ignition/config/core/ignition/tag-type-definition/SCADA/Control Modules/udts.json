@@ -1,0 +1,2513 @@
+[
+  {
+    "name": "HFPG_DropDown_Control",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{PLCName}"
+        }
+      },
+      "Rank": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "dataType": "Boolean",
+        "name": "Active",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.Active"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "DataSet",
+        "name": "Data",
+        "tagType": "AtomicTag",
+        "valueSource": "memory"
+      },
+      {
+        "name": "List",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "0",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[0]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "1",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[1]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "2",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[2]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "3",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[3]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "4",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[4]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "5",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[5]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "6",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[6]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "7",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[7]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "8",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[8]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "9",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[9]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "10",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[10]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "11",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[11]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "12",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[12]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "13",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[13]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "14",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[14]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "15",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[15]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "16",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[16]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "17",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[17]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "18",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[18]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "19",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[19]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "20",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[20]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "21",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[21]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "22",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[22]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "23",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[23]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "24",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[24]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "25",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[25]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "26",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[26]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "27",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[27]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "28",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[28]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "29",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[29]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "30",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[30]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "31",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[31]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "32",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[32]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "33",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[33]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "34",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[34]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "35",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[35]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "36",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[36]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "37",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[37]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "38",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[38]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "39",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[39]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "40",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[40]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "41",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[41]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "42",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[42]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "43",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[43]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "44",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[44]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "45",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[45]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "46",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[46]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "47",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[47]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "48",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[48]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "49",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[49]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "50",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.List[50]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "dataType": "String",
+        "name": "Name",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.Name"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Int4",
+        "name": "Selection",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{Rank}.Selection"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  },
+  {
+    "name": "HFPG_Phase_Basic_Message_32",
+    "parameters": {
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      },
+      "TagName": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "dataType": "Boolean",
+        "name": "Acknowledgement",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Acknowledgement"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Active",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Active"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "name": "Message",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Message_0_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[0]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_1_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[1]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_2_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[2]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_3_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[3]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_4_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[4]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_5_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[5]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_6_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[6]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_7_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[7]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_8_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[8]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_9_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[9]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_10_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[10]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_11_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[11]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_12_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[12]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_13_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[13]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_14_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[14]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_15_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[15]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_16_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[16]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_17_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[17]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_18_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[18]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_19_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[19]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_20_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[20]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_21_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[21]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_22_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[22]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_23_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[23]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_24_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[24]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_25_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[25]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_26_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[26]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_27_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[27]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_28_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[28]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_29_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[29]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_30_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[30]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Message_31_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Message[31]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "dataType": "String",
+        "name": "Title_String",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Title_String"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "name": "TriggerMessage",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_0_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.0"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_1_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.1"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_2_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.2"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_3_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.3"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_4_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.4"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_5_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.5"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_6_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.6"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_7_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.7"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_8_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.8"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_9_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.9"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_10_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.10"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_11_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.11"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_12_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.12"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_13_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.13"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_14_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.14"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_15_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.15"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_16_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.16"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_17_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.17"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_18_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.18"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_19_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.19"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_20_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.20"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_21_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.21"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_22_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.22"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_23_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.23"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_24_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.24"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_25_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.25"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_26_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.26"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_27_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.27"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_28_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.28"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_29_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.29"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_30_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.30"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "Trigger_31_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger.31"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "expression": "binEnc({[.]TriggerMessage/Trigger_0_},\r\n{[.]TriggerMessage/Trigger_1_},\r\n{[.]TriggerMessage/Trigger_2_},\r\n{[.]TriggerMessage/Trigger_3_},\r\n{[.]TriggerMessage/Trigger_4_},\r\n{[.]TriggerMessage/Trigger_5_},\r\n{[.]TriggerMessage/Trigger_6_},\r\n{[.]TriggerMessage/Trigger_7_},\r\n{[.]TriggerMessage/Trigger_8_},\r\n{[.]TriggerMessage/Trigger_9_},\r\n{[.]TriggerMessage/Trigger_10_},\r\n{[.]TriggerMessage/Trigger_11_},\r\n{[.]TriggerMessage/Trigger_12_},\r\n{[.]TriggerMessage/Trigger_13_},\r\n{[.]TriggerMessage/Trigger_14_},\r\n{[.]TriggerMessage/Trigger_15_},\r\n{[.]TriggerMessage/Trigger_16_},\r\n{[.]TriggerMessage/Trigger_17_},\r\n{[.]TriggerMessage/Trigger_18_},\r\n{[.]TriggerMessage/Trigger_19_},\r\n{[.]TriggerMessage/Trigger_20_},\r\n{[.]TriggerMessage/Trigger_21_},\r\n{[.]TriggerMessage/Trigger_22_},\r\n{[.]TriggerMessage/Trigger_23_},\r\n{[.]TriggerMessage/Trigger_24_},\r\n{[.]TriggerMessage/Trigger_25_},\r\n{[.]TriggerMessage/Trigger_26_},\r\n{[.]TriggerMessage/Trigger_27_},\r\n{[.]TriggerMessage/Trigger_28_},\r\n{[.]TriggerMessage/Trigger_29_},\r\n{[.]TriggerMessage/Trigger_30_},\r\n{[.]TriggerMessage/Trigger_31_}\r\n)",
+        "formatString": "#",
+        "name": "TriggerTotal",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TagName}.Trigger"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  },
+  {
+    "name": "HFPG_Phase_Control",
+    "parameters": {
+      "ControlDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": ""
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "dataType": "Boolean",
+        "name": "Abort",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{ControlDeviceName}.Abort_Request"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": false,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Pause",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{ControlDeviceName}.Pause_Request"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": false,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Resume",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{ControlDeviceName}.Resume_Request"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": false,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Start",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{ControlDeviceName}.Start_Request"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": false,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Stop",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{ControlDeviceName}.Stop_Request"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": false,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  },
+  {
+    "name": "HFPG_Phase_Control_Module",
+    "parameters": {
+      "AlarmsDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "AlertsDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "ControlDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "IntlkDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      },
+      "ParamDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PermDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "PhaseHMIDeviceName": {
+        "dataType": "String",
+        "value": null
+      },
+      "TransferStatusDeviceName": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "HFPG_Phase_Alarms",
+        "parameters": {
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          },
+          "TagName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{AlarmsDeviceName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_Basic_Message_32"
+      },
+      {
+        "name": "HFPG_Phase_Alerts",
+        "parameters": {
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          },
+          "TagName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{AlertsDeviceName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_Basic_Message_32"
+      },
+      {
+        "name": "HFPG_Phase_Control",
+        "parameters": {
+          "ControlDeviceName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{ControlDeviceName}"
+            }
+          },
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_Control"
+      },
+      {
+        "name": "HFPG_Phase_Interlocks",
+        "parameters": {
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          },
+          "TagName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{IntlkDeviceName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_Basic_Message_32"
+      },
+      {
+        "name": "HFPG_Phase_Parameter",
+        "parameters": {
+          "HMITagname": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PhaseHMIDeviceName}"
+            }
+          },
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          },
+          "Tagname": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{ParamDeviceName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_Parameter"
+      },
+      {
+        "name": "HFPG_Phase_Permissives",
+        "parameters": {
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          },
+          "TagName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PermDeviceName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_Basic_Message_32"
+      },
+      {
+        "name": "HFPG_Phase_TransferStatus",
+        "parameters": {
+          "PLCName": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{PLCName}"
+            }
+          },
+          "TransferStatus": {
+            "dataType": "String",
+            "value": {
+              "bindType": "parameter",
+              "binding": "{TransferStatusDeviceName}"
+            }
+          }
+        },
+        "tagType": "UdtInstance",
+        "typeId": "Control Modules/HFPG_Phase_TransferStatus"
+      }
+    ]
+  },
+  {
+    "name": "HFPG_Phase_Parameter",
+    "parameters": {
+      "HMITagname": {
+        "dataType": "String",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      },
+      "Tagname": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "name": "Descriptions",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "String",
+            "name": "Descriptions_0_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[0]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_1_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[1]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_2_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[2]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_3_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[3]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_4_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[4]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_5_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[5]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_6_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[6]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_7_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[7]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_8_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[8]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_9_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[9]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_10_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[10]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_11_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[11]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_12_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[12]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_13_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[13]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_14_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[14]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_15_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[15]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_16_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[16]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_17_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[17]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_18_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[18]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Descriptions_19_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Descriptions[19]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Dint",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Int4",
+            "name": "Dint_0_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[0]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_1_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[1]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_2_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[2]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_3_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[3]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_4_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[4]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_5_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[5]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_6_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[6]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_7_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[7]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_8_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[8]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Int4",
+            "name": "Dint_9_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Dint[9]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Display",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "Displayed_0",
+            "parameters": {
+              "ArrayNumber": {
+                "dataType": "Integer",
+                "value": 0
+              },
+              "HMITagname": {
+                "dataType": "Integer",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{HMITagname}"
+                }
+              },
+              "PLCName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{PLCName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Control Modules/HFPG_Phase_Parameter_Displayed"
+          },
+          {
+            "name": "Displayed_1",
+            "parameters": {
+              "ArrayNumber": {
+                "dataType": "Integer",
+                "value": 1
+              },
+              "HMITagname": {
+                "dataType": "Integer",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{HMITagname}"
+                }
+              },
+              "PLCName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{PLCName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Control Modules/HFPG_Phase_Parameter_Displayed"
+          },
+          {
+            "name": "Displayed_2",
+            "parameters": {
+              "ArrayNumber": {
+                "dataType": "Integer",
+                "value": 2
+              },
+              "HMITagname": {
+                "dataType": "Integer",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{HMITagname}"
+                }
+              },
+              "PLCName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{PLCName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Control Modules/HFPG_Phase_Parameter_Displayed"
+          },
+          {
+            "name": "Displayed_3",
+            "parameters": {
+              "ArrayNumber": {
+                "dataType": "Integer",
+                "value": 3
+              },
+              "HMITagname": {
+                "dataType": "Integer",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{HMITagname}"
+                }
+              },
+              "PLCName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{PLCName}"
+                }
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Control Modules/HFPG_Phase_Parameter_Displayed"
+          },
+          {
+            "name": "Dropwdown_Menu_1",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{HMITagname}"
+                }
+              },
+              "Rank": {
+                "dataType": "String",
+                "value": "Menu_1"
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Control Modules/HFPG_DropDown_Control"
+          },
+          {
+            "name": "Dropwdown_Menu_2",
+            "parameters": {
+              "DeviceName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{HMITagname}"
+                }
+              },
+              "PLCName": {
+                "dataType": "String",
+                "value": {
+                  "bindType": "parameter",
+                  "binding": "{PLCName}"
+                }
+              },
+              "Rank": {
+                "dataType": "String",
+                "value": "Menu_2"
+              }
+            },
+            "tagType": "UdtInstance",
+            "typeId": "Control Modules/HFPG_DropDown_Control"
+          },
+          {
+            "dataType": "Int4",
+            "name": "NumOfParams",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Num_Of_Params_Displayed"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "String",
+            "name": "Step Desc",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Step_Desc_Displayed"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "name": "Real",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "dataType": "Float4",
+            "name": "Real_0_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[0]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_1_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[1]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_2_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[2]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_3_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[3]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_4_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[4]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_5_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[5]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_6_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[6]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_7_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[7]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_8_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[8]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Real_9_",
+            "opcItemPath": {
+              "bindType": "parameter",
+              "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Real[9]"
+            },
+            "opcServer": "Ignition OPC-UA Server",
+            "tagType": "AtomicTag",
+            "valueSource": "opc"
+          }
+        ]
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Save",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{Tagname}.Save"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  },
+  {
+    "name": "HFPG_Phase_Parameter_Displayed",
+    "parameters": {
+      "ArrayNumber": {
+        "dataType": "Integer",
+        "value": null
+      },
+      "HMITagname": {
+        "dataType": "Integer",
+        "value": null
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "dataType": "String",
+        "name": "PV_Desc",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Parameters_Displayed[{ArrayNumber}].PV_Desc"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "String",
+        "name": "PV_Value",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Parameters_Displayed[{ArrayNumber}].PV_Value"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "String",
+        "name": "SP_Desc",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Parameters_Displayed[{ArrayNumber}].SP_Desc"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "String",
+        "name": "SP_Value",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Parameters_Displayed[{ArrayNumber}].SP_Value"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "String",
+        "name": "Symbol",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Parameters_Displayed[{ArrayNumber}].Symbol"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "String",
+        "name": "Units",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{HMITagname}.Parameters_Displayed[{ArrayNumber}].Units"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  },
+  {
+    "name": "HFPG_Phase_TransferStatus",
+    "parameters": {
+      "PLCName": {
+        "dataType": "String",
+        "value": {
+          "bindType": "parameter",
+          "binding": "{PLCName}"
+        }
+      },
+      "TransferStatus": {
+        "dataType": "String",
+        "value": null
+      }
+    },
+    "tagType": "UdtType",
+    "tags": [
+      {
+        "dataType": "Boolean",
+        "name": "Complete",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TransferStatus}.Complete"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Held",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TransferStatus}.Held"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Idle",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TransferStatus}.Idle"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Running",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TransferStatus}.Running"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Int4",
+        "name": "Step Index",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TransferStatus}.StepIndex"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Stopped",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{TransferStatus}.Stopped"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      }
+    ]
+  }
+]

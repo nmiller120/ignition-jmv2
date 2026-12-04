@@ -1,0 +1,573 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {
+    "defaultSize": {
+      "height": 400,
+      "width": 300
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "custom": {
+              "index": 0
+            },
+            "events": {
+              "dom": {
+                "onClick": {
+                  "config": {
+                    "script": "\tself.parent.custom.tabIndex \u003d self.custom.index"
+                  },
+                  "scope": "G",
+                  "type": "script"
+                }
+              }
+            },
+            "meta": {
+              "name": "ControlTab",
+              "tooltip": {
+                "delay": 1000,
+                "enabled": true,
+                "text": "Control"
+              }
+            },
+            "position": {
+              "basis": "40px"
+            },
+            "propConfig": {
+              "props.style.classes": {
+                "binding": {
+                  "config": {
+                    "expression": "if({parent.custom.tabIndex}\u003d{this.custom.index}, \r\n\"HFPG/SCADA/Faceplate/TabHoverStyle_Sel\",\r\n\"HFPG/SCADA/Faceplate/TabHoverStyle\")"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "path": "material/construction",
+              "style": {
+                "padding": "6px"
+              }
+            },
+            "type": "ia.display.icon"
+          },
+          {
+            "custom": {
+              "index": 1
+            },
+            "events": {
+              "dom": {
+                "onClick": {
+                  "config": {
+                    "script": "\tself.parent.custom.tabIndex \u003d self.custom.index"
+                  },
+                  "scope": "G",
+                  "type": "script"
+                }
+              }
+            },
+            "meta": {
+              "name": "AlarmTab",
+              "tooltip": {
+                "delay": 1000,
+                "enabled": true,
+                "text": "Alarms"
+              }
+            },
+            "position": {
+              "basis": "40px"
+            },
+            "propConfig": {
+              "props.color": {
+                "binding": {
+                  "config": {
+                    "expression": "if({/root.custom.inAlarm}, \"--error\", \"\")"
+                  },
+                  "type": "expr"
+                }
+              },
+              "props.style.classes": {
+                "binding": {
+                  "config": {
+                    "expression": "if({parent.custom.tabIndex}\u003d{this.custom.index}, \r\n\"HFPG/SCADA/Faceplate/TabHoverStyle_Sel\",\r\n\"HFPG/SCADA/Faceplate/TabHoverStyle\")"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "path": "material/notifications",
+              "style": {
+                "padding": "6px"
+              }
+            },
+            "type": "ia.display.icon"
+          },
+          {
+            "custom": {
+              "index": 2
+            },
+            "events": {
+              "dom": {
+                "onClick": {
+                  "config": {
+                    "script": "\tself.parent.custom.tabIndex \u003d self.custom.index"
+                  },
+                  "scope": "G",
+                  "type": "script"
+                }
+              }
+            },
+            "meta": {
+              "name": "InterlockTab",
+              "tooltip": {
+                "delay": 1000,
+                "enabled": true,
+                "text": "Interlocks"
+              }
+            },
+            "position": {
+              "basis": "40px"
+            },
+            "propConfig": {
+              "props.color": {
+                "binding": {
+                  "config": {
+                    "expression": "if({/root.custom.interlock}, \"--info\", \"\")"
+                  },
+                  "type": "expr"
+                }
+              },
+              "props.style.classes": {
+                "binding": {
+                  "config": {
+                    "expression": "if({parent.custom.tabIndex}\u003d{this.custom.index}, \r\n\"HFPG/SCADA/Faceplate/TabHoverStyle_Sel\",\r\n\"HFPG/SCADA/Faceplate/TabHoverStyle\")"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "path": "material/info",
+              "style": {
+                "padding": "6px"
+              }
+            },
+            "type": "ia.display.icon"
+          }
+        ],
+        "custom": {
+          "tabIndex": 0
+        },
+        "meta": {
+          "name": "Tabs"
+        },
+        "position": {
+          "basis": "40px",
+          "shrink": 0
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "backgroundColor": "--neutral-40"
+          }
+        },
+        "type": "ia.container.flex"
+      },
+      {
+        "children": [
+          {
+            "meta": {
+              "name": "Label_1"
+            },
+            "props": {
+              "style": {
+                "fontSize": "20px",
+                "padding": "2px",
+                "textAlign": "center"
+              },
+              "text": "FV2201"
+            },
+            "type": "ia.display.label"
+          },
+          {
+            "meta": {
+              "name": "Label_0"
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "config": {
+                    "expression": "if({.../Tabs.custom.tabIndex}\u003d0, \"Control\",\r\n\tif({.../Tabs.custom.tabIndex}\u003d1, \"Alarms\",\r\n\t\tif({.../Tabs.custom.tabIndex}\u003d2, \"Interlocks\", \"\")))\r\n"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "style": {
+                "textAlign": "center"
+              }
+            },
+            "type": "ia.display.label"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "MultiStateButton"
+                    },
+                    "position": {
+                      "basis": "260px",
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.indicatorValue": {
+                        "binding": {
+                          "config": {
+                            "path": "this.props.controlValue"
+                          },
+                          "type": "property"
+                        }
+                      }
+                    },
+                    "props": {
+                      "controlValue": 2,
+                      "orientation": "row",
+                      "states": [
+                        {
+                          "selectedStyle": {
+                            "backgroundColor": "blue",
+                            "classes": "",
+                            "color": "white"
+                          },
+                          "text": "Auto",
+                          "unselectedStyle": {
+                            "classes": ""
+                          },
+                          "value": 2
+                        },
+                        {
+                          "selectedStyle": {
+                            "backgroundColor": "orange",
+                            "classes": "",
+                            "color": "white"
+                          },
+                          "text": "Manual",
+                          "unselectedStyle": {
+                            "classes": ""
+                          },
+                          "value": 0
+                        }
+                      ]
+                    },
+                    "type": "ia.input.multi-state-button"
+                  }
+                ],
+                "meta": {
+                  "name": "FlexContainer"
+                },
+                "position": {
+                  "basis": "70px"
+                },
+                "props": {
+                  "style": {
+                    "margin": "2px"
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "MultiStateButton"
+                    },
+                    "position": {
+                      "basis": "260px",
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.indicatorValue": {
+                        "binding": {
+                          "config": {
+                            "path": "this.props.controlValue"
+                          },
+                          "type": "property"
+                        }
+                      }
+                    },
+                    "props": {
+                      "controlValue": 2,
+                      "orientation": "row",
+                      "states": [
+                        {
+                          "selectedStyle": {
+                            "backgroundColor": "#00FF00",
+                            "classes": "",
+                            "color": "black"
+                          },
+                          "text": "Open",
+                          "unselectedStyle": {
+                            "classes": ""
+                          },
+                          "value": 2
+                        },
+                        {
+                          "selectedStyle": {
+                            "backgroundColor": "#F84553",
+                            "classes": "",
+                            "color": "white"
+                          },
+                          "text": "Close",
+                          "unselectedStyle": {
+                            "classes": ""
+                          },
+                          "value": 0
+                        }
+                      ]
+                    },
+                    "type": "ia.input.multi-state-button"
+                  }
+                ],
+                "meta": {
+                  "name": "FlexContainer_0"
+                },
+                "position": {
+                  "basis": "70px"
+                },
+                "props": {
+                  "style": {
+                    "margin": "2px"
+                  }
+                },
+                "type": "ia.container.flex"
+              }
+            ],
+            "meta": {
+              "name": "ControlTab"
+            },
+            "position": {
+              "basis": "87px",
+              "grow": 1
+            },
+            "propConfig": {
+              "position.display": {
+                "binding": {
+                  "config": {
+                    "expression": "{.../Tabs.custom.tabIndex}\u003d0"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "direction": "column",
+              "justify": "center"
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "FlexRepeater"
+                },
+                "position": {
+                  "basis": "320px",
+                  "grow": 1
+                },
+                "props": {
+                  "direction": "column",
+                  "elementPosition": {
+                    "basis": "2em",
+                    "grow": 0,
+                    "shrink": 0
+                  },
+                  "elementStyle": {
+                    "padding": "2px"
+                  },
+                  "instances": [
+                    {
+                      "inputParams": {
+                        "inAlarm": false,
+                        "label": "Full Stall"
+                      },
+                      "instancePosition": {},
+                      "instanceStyle": {
+                        "classes": ""
+                      }
+                    },
+                    {
+                      "inputParams": {
+                        "inAlarm": false,
+                        "label": "Transit Stall"
+                      },
+                      "instancePosition": {},
+                      "instanceStyle": {
+                        "classes": ""
+                      }
+                    },
+                    {
+                      "inputParams": {
+                        "inAlarm": true,
+                        "label": "I/O Fault"
+                      },
+                      "instancePosition": {},
+                      "instanceStyle": {
+                        "classes": ""
+                      }
+                    }
+                  ],
+                  "path": "HFPG/SCADA/Faceplates/Components/Alarm Repeater Instance",
+                  "style": {
+                    "padding": "10px"
+                  },
+                  "useDefaultViewHeight": false,
+                  "useDefaultViewWidth": false
+                },
+                "type": "ia.display.flex-repeater"
+              }
+            ],
+            "meta": {
+              "name": "AlarmsTab"
+            },
+            "position": {
+              "basis": "200px",
+              "grow": 1
+            },
+            "propConfig": {
+              "position.display": {
+                "binding": {
+                  "config": {
+                    "expression": "{.../Tabs.custom.tabIndex}\u003d1"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "direction": "column"
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "FlexRepeater"
+                },
+                "position": {
+                  "basis": "320px",
+                  "grow": 1
+                },
+                "props": {
+                  "direction": "column",
+                  "elementPosition": {
+                    "basis": "2em",
+                    "grow": 0,
+                    "shrink": 0
+                  },
+                  "elementStyle": {
+                    "padding": "2px"
+                  },
+                  "instances": [
+                    {
+                      "inputParams": {
+                        "isOk": true,
+                        "label": "Interlock Description"
+                      },
+                      "instancePosition": {},
+                      "instanceStyle": {
+                        "classes": ""
+                      }
+                    },
+                    {
+                      "inputParams": {
+                        "isOk": true,
+                        "label": "Interlock Description"
+                      },
+                      "instancePosition": {},
+                      "instanceStyle": {
+                        "classes": ""
+                      }
+                    },
+                    {
+                      "inputParams": {
+                        "isOk": false,
+                        "label": "Interlock Description"
+                      },
+                      "instancePosition": {},
+                      "instanceStyle": {
+                        "classes": ""
+                      }
+                    }
+                  ],
+                  "path": "HFPG/SCADA/Faceplates/Components/Interlock Repeater Instance",
+                  "style": {
+                    "padding": "10px"
+                  },
+                  "useDefaultViewHeight": false,
+                  "useDefaultViewWidth": false
+                },
+                "type": "ia.display.flex-repeater"
+              }
+            ],
+            "meta": {
+              "name": "InterlockTab"
+            },
+            "position": {
+              "basis": "200px",
+              "grow": 1
+            },
+            "propConfig": {
+              "position.display": {
+                "binding": {
+                  "config": {
+                    "expression": "{.../Tabs.custom.tabIndex}\u003d2"
+                  },
+                  "type": "expr"
+                }
+              }
+            },
+            "props": {
+              "direction": "column"
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "Body"
+        },
+        "position": {
+          "basis": "200px",
+          "grow": 1
+        },
+        "props": {
+          "direction": "column"
+        },
+        "type": "ia.container.flex"
+      }
+    ],
+    "custom": {
+      "inAlarm": false,
+      "interlock": false
+    },
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "style": {
+        "backgroundColor": "--neutral-10",
+        "fontSize": "14px"
+      }
+    },
+    "type": "ia.container.flex"
+  }
+}

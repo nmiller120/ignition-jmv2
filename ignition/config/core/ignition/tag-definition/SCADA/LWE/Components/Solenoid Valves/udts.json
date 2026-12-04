@@ -1,0 +1,286 @@
+[
+  {
+    "name": "_test1",
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "Alm_FullStall",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Alm_IntlkTrip",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Alm_IOFault",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Alm_TransitStall",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Inp_Reset",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "OCmd_Reset",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceControl",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "CmdClose",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "CmdOpen",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "CmdOper",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "CmdProg",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "name": "DeviceOutput",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "Out",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "StsClosed",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsClosing",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsIOFault",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsNotRdy",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsOpened",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsOpening",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsOper",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsProg",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "_test2",
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve",
+    "tags": [
+      {
+        "name": "Alarming",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "Alm_FullStall",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Alm_IntlkTrip",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Alm_IOFault",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Alm_TransitStall",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "Inp_Reset",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "name": "OCmd_Reset",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          }
+        ]
+      },
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceControl",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "CmdClose",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "CmdOpen",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "CmdOper",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "CmdProg",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "name": "DeviceOutput",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "Out",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "StsClosed",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsClosing",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsIOFault",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsNotRdy",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsOpened",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsOpening",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsOper",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              },
+              {
+                "name": "StsProg",
+                "tagType": "AtomicTag",
+                "valueSource": "memory"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "FV311",
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV312",
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV319",
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV330",
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  }
+]
