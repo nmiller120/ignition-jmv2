@@ -626,6 +626,10 @@
           "bindType": "parameter",
           "binding": "{PLCName}"
         }
+      },
+      "InputMember": {
+        "dataType": "String",
+        "value": null
       }
     },
     "tagType": "UdtType",
@@ -647,6 +651,18 @@
         "opcItemPath": {
           "bindType": "parameter",
           "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.Sts_Intlk.{Number}"
+        },
+        "opcServer": "Ignition OPC-UA Server",
+        "readOnly": true,
+        "tagType": "AtomicTag",
+        "valueSource": "opc"
+      },
+      {
+        "dataType": "Boolean",
+        "name": "Input",
+        "opcItemPath": {
+          "bindType": "parameter",
+          "binding": "ns\u003d1;s\u003d[{PLCName}]{DeviceName}.{InputMember}"
         },
         "opcServer": "Ignition OPC-UA Server",
         "readOnly": true,
@@ -685,6 +701,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 0
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk00"
           }
         },
         "tagType": "UdtInstance",
@@ -703,6 +723,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 1
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk01"
           }
         },
         "tagType": "UdtInstance",
@@ -721,6 +745,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 2
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk02"
           }
         },
         "tagType": "UdtInstance",
@@ -739,6 +767,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 3
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk03"
           }
         },
         "tagType": "UdtInstance",
@@ -757,6 +789,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 4
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk04"
           }
         },
         "tagType": "UdtInstance",
@@ -775,6 +811,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 5
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk05"
           }
         },
         "tagType": "UdtInstance",
@@ -793,6 +833,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 6
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk06"
           }
         },
         "tagType": "UdtInstance",
@@ -811,6 +855,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 7
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk07"
           }
         },
         "tagType": "UdtInstance",
@@ -829,6 +877,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 8
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk08"
           }
         },
         "tagType": "UdtInstance",
@@ -847,6 +899,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 9
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk09"
           }
         },
         "tagType": "UdtInstance",
@@ -865,6 +921,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 10
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk10"
           }
         },
         "tagType": "UdtInstance",
@@ -883,6 +943,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 11
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk11"
           }
         },
         "tagType": "UdtInstance",
@@ -901,6 +965,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 12
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk12"
           }
         },
         "tagType": "UdtInstance",
@@ -919,6 +987,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 13
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk13"
           }
         },
         "tagType": "UdtInstance",
@@ -937,6 +1009,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 14
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk14"
           }
         },
         "tagType": "UdtInstance",
@@ -955,6 +1031,10 @@
           "Number": {
             "dataType": "Integer",
             "value": 15
+          },
+          "InputMember": {
+            "dataType": "String",
+            "value": "Inp_Intlk15"
           }
         },
         "tagType": "UdtInstance",

@@ -40,7 +40,7 @@
           "props.text": {
             "binding": {
               "config": {
-                "expression": "if({view.params.inputParams.isOk}, \"OK\", \"NOK\")"
+                "expression": "if({view.params.inputParams.isOk}, \"OK\", \"X\")"
               },
               "type": "expr"
             }

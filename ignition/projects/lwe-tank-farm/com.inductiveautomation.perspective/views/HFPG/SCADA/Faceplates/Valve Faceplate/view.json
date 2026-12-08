@@ -722,46 +722,36 @@
                   "elementStyle": {
                     "padding": "2px"
                   },
-                  "instances": [
-                    {
-                      "inputParams": {
-                        "isOk": true,
-                        "label": "Interlock Description"
-                      },
-                      "instancePosition": {},
-                      "instanceStyle": {
-                        "classes": ""
-                      }
-                    },
-                    {
-                      "inputParams": {
-                        "isOk": true,
-                        "label": "Interlock Description"
-                      },
-                      "instancePosition": {},
-                      "instanceStyle": {
-                        "classes": ""
-                      }
-                    },
-                    {
-                      "inputParams": {
-                        "isOk": false,
-                        "label": "Interlock Description"
-                      },
-                      "instancePosition": {},
-                      "instanceStyle": {
-                        "classes": ""
-                      }
-                    }
-                  ],
+                  "instances": [],
                   "path": "HFPG/SCADA/Faceplates/Components/Interlock Repeater Instance",
                   "style": {
-                    "padding": "10px"
+                    "padding": "10px",
+                    "overflowY": "auto"
                   },
                   "useDefaultViewHeight": false,
                   "useDefaultViewWidth": false
                 },
-                "type": "ia.display.flex-repeater"
+                "type": "ia.display.flex-repeater",
+                "propConfig": {
+                  "props.instances": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "indirect",
+                        "references": {
+                          "tagpath": "{view.params.inputParams.tagpath}"
+                        },
+                        "tagPath": "{tagpath}/Interlock/Interlock"
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\trows \u003d []\n\tif value is None or not quality.isGood():\n\t\treturn rows\n\tfor index in range(16):\n\t\tkey \u003d \"Interlock_%02d\" % index\n\t\tif key not in value:\n\t\t\tcontinue\n\t\tcondition \u003d value[key]\n\t\tlabel \u003d condition[\"Condition Description\"]\n\t\tif label and label.strip():\n\t\t\trows.append({\"inputParams\": {\"label\": label, \"isOk\": condition[\"Input\"] \u003d\u003d True}})\n\treturn rows"
+                        }
+                      ]
+                    }
+                  }
+                }
               }
             ],
             "meta": {
