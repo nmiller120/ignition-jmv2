@@ -1,286 +1,314 @@
 [
   {
-    "name": "_test1",
-    "tagType": "UdtInstance",
-    "typeId": "Components/SolenoidValve",
-    "tags": [
-      {
-        "name": "Alarming",
-        "tagType": "Folder",
-        "tags": [
-          {
-            "name": "Alm_FullStall",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Alm_IntlkTrip",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Alm_IOFault",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Alm_TransitStall",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Inp_Reset",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "OCmd_Reset",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          }
-        ]
+    "name": "FV301",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV301"
       },
-      {
-        "name": "Control",
-        "tagType": "Folder",
-        "tags": [
-          {
-            "name": "DeviceControl",
-            "tagType": "Folder",
-            "tags": [
-              {
-                "name": "CmdClose",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "CmdOpen",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "CmdOper",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "CmdProg",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              }
-            ]
-          },
-          {
-            "name": "DeviceOutput",
-            "tagType": "Folder",
-            "tags": [
-              {
-                "name": "Out",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              }
-            ]
-          },
-          {
-            "name": "DeviceStatus",
-            "tagType": "Folder",
-            "tags": [
-              {
-                "name": "StsClosed",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsClosing",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsIOFault",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsNotRdy",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsOpened",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsOpening",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsOper",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsProg",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              }
-            ]
-          }
-        ]
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
       }
-    ]
-  },
-  {
-    "name": "_test2",
-    "tagType": "UdtInstance",
-    "typeId": "Components/SolenoidValve",
-    "tags": [
-      {
-        "name": "Alarming",
-        "tagType": "Folder",
-        "tags": [
-          {
-            "name": "Alm_FullStall",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Alm_IntlkTrip",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Alm_IOFault",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Alm_TransitStall",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "Inp_Reset",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          },
-          {
-            "name": "OCmd_Reset",
-            "tagType": "AtomicTag",
-            "valueSource": "memory"
-          }
-        ]
-      },
-      {
-        "name": "Control",
-        "tagType": "Folder",
-        "tags": [
-          {
-            "name": "DeviceControl",
-            "tagType": "Folder",
-            "tags": [
-              {
-                "name": "CmdClose",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "CmdOpen",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "CmdOper",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "CmdProg",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              }
-            ]
-          },
-          {
-            "name": "DeviceOutput",
-            "tagType": "Folder",
-            "tags": [
-              {
-                "name": "Out",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              }
-            ]
-          },
-          {
-            "name": "DeviceStatus",
-            "tagType": "Folder",
-            "tags": [
-              {
-                "name": "StsClosed",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsClosing",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsIOFault",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsNotRdy",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsOpened",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsOpening",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsOper",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              },
-              {
-                "name": "StsProg",
-                "tagType": "AtomicTag",
-                "valueSource": "memory"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "FV311",
+    },
     "tagType": "UdtInstance",
     "typeId": "Components/SolenoidValve"
   },
   {
+    "name": "FV302",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV302"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV303",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV303"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV304",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV304"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV305",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV305"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV306",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV306"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV308",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV308"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV310",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV310"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV311",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV311"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve",
+    "tags": [
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "StsOper",
+                "readOnly": false,
+                "tagType": "AtomicTag"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "name": "FV312",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV312"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve",
+    "tags": [
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "StsOper",
+                "readOnly": false,
+                "tagType": "AtomicTag"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "FV313",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV313"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV314",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV314"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV318",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV318"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
     "tagType": "UdtInstance",
     "typeId": "Components/SolenoidValve"
   },
   {
     "name": "FV319",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV319"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV320",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV320"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  },
+  {
+    "name": "FV321",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV321"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
     "tagType": "UdtInstance",
     "typeId": "Components/SolenoidValve"
   },
   {
     "name": "FV330",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV330"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
     "tagType": "UdtInstance",
-    "typeId": "Components/SolenoidValve"
+    "typeId": "Components/SolenoidValve",
+    "tags": [
+      {
+        "name": "Control",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "DeviceStatus",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "name": "StsOper",
+                "readOnly": false,
+                "tagType": "AtomicTag"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -64,6 +64,17 @@
           "y": 158.35
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV303"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -98,6 +109,17 @@
           "y": 88.19
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV302"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -116,6 +138,17 @@
           "y": 9.95
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV301"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -135,6 +168,17 @@
           "y": 74.12
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV314"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -254,6 +298,17 @@
           "y": 483.391
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV304"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -272,6 +327,17 @@
           "y": 592.391
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV310"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -290,6 +356,17 @@
           "y": 632.391
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV305"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -309,6 +386,17 @@
           "y": 636.545
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV321"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -328,6 +416,17 @@
           "y": 644.541
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV306"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -347,6 +446,17 @@
           "y": 727.27
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV313"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -365,6 +475,17 @@
           "y": 776.541
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV308"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -383,6 +504,17 @@
           "y": 671.5412450027466
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV319"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Valve"
         },
         "type": "ia.display.view"
@@ -408,7 +540,8 @@
                   "anchor": "50% 50%",
                   "angle": "0deg"
                 }
-              }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV311"
             }
           },
           "path": "HFPG/SCADA/Symbols/Valve"
@@ -429,6 +562,34 @@
           "y": 355.53
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "colorMap": [
+                {
+                  "indicator": "left",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "right",
+                  "offPaint": "#D1D5DB",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "bottom",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#D1D5DB"
+                }
+              ],
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV330"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Divert Valve"
         },
         "type": "ia.display.view"
@@ -447,6 +608,34 @@
           "y": 512.533
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "colorMap": [
+                {
+                  "indicator": "left",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "right",
+                  "offPaint": "#D1D5DB",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "bottom",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#D1D5DB"
+                }
+              ],
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV312"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Divert Valve"
         },
         "type": "ia.display.view"
@@ -465,6 +654,34 @@
           "y": 759.428
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "colorMap": [
+                {
+                  "indicator": "left",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "right",
+                  "offPaint": "#D1D5DB",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "bottom",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#D1D5DB"
+                }
+              ],
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV320"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Divert Valve"
         },
         "type": "ia.display.view"
@@ -480,6 +697,34 @@
           "y": 799.43
         },
         "props": {
+          "params": {
+            "inputParams": {
+              "colorMap": [
+                {
+                  "indicator": "left",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "right",
+                  "offPaint": "#D1D5DB",
+                  "onPaint": "#00FF00"
+                },
+                {
+                  "indicator": "bottom",
+                  "offPaint": "#00FF00",
+                  "onPaint": "#D1D5DB"
+                }
+              ],
+              "position": {
+                "rotate": {
+                  "anchor": "50% 50%",
+                  "angle": "0deg"
+                }
+              },
+              "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV318"
+            }
+          },
           "path": "HFPG/SCADA/Symbols/Divert Valve"
         },
         "type": "ia.display.view"

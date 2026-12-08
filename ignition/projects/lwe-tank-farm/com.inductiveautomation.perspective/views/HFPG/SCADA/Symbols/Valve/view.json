@@ -1,5 +1,115 @@
 {
-  "custom": {},
+  "custom": {
+    "tags": {
+      "Alarming": {
+        "Alm_FullStall": false,
+        "Alm_IOFault": false,
+        "Alm_IntlkTrip": false,
+        "Alm_TransitStall": false,
+        "Inp_Reset": false,
+        "OCmd_Reset": false
+      },
+      "Control": {
+        "DeviceControl": {
+          "CmdClose": false,
+          "CmdOpen": false,
+          "CmdOper": false,
+          "CmdProg": false
+        },
+        "DeviceOutput": {
+          "Out": false
+        },
+        "DeviceStatus": {
+          "StsClosed": false,
+          "StsClosing": false,
+          "StsIOFault": false,
+          "StsNotRdy": false,
+          "StsOpened": false,
+          "StsOpening": false,
+          "StsOper": false,
+          "StsProg": false
+        }
+      },
+      "General": {
+        "Cfg_FailOpen": false,
+        "Description": "FV311",
+        "DeviceName": "FV311",
+        "HasInterlock": false,
+        "Label": "FV311"
+      },
+      "Interlock": {
+        "Inp_IntlkOK": false,
+        "Inp_NBIntlkOK": false,
+        "Interlock": {
+          "Interlock_00": {
+            "Condition Description": "Interlock_00",
+            "Sts_Intlk": false
+          },
+          "Interlock_01": {
+            "Condition Description": "Interlock_01",
+            "Sts_Intlk": false
+          },
+          "Interlock_02": {
+            "Condition Description": "Interlock_02",
+            "Sts_Intlk": false
+          },
+          "Interlock_03": {
+            "Condition Description": "Interlock_03",
+            "Sts_Intlk": false
+          },
+          "Interlock_04": {
+            "Condition Description": "Interlock_04",
+            "Sts_Intlk": false
+          },
+          "Interlock_05": {
+            "Condition Description": "Interlock_05",
+            "Sts_Intlk": false
+          },
+          "Interlock_06": {
+            "Condition Description": "Interlock_06",
+            "Sts_Intlk": false
+          },
+          "Interlock_07": {
+            "Condition Description": "Interlock_07",
+            "Sts_Intlk": false
+          },
+          "Interlock_08": {
+            "Condition Description": "Interlock_08",
+            "Sts_Intlk": false
+          },
+          "Interlock_09": {
+            "Condition Description": "Interlock_09",
+            "Sts_Intlk": false
+          },
+          "Interlock_10": {
+            "Condition Description": "Interlock_10",
+            "Sts_Intlk": false
+          },
+          "Interlock_11": {
+            "Condition Description": "Interlock_11",
+            "Sts_Intlk": false
+          },
+          "Interlock_12": {
+            "Condition Description": "Interlock_12",
+            "Sts_Intlk": false
+          },
+          "Interlock_13": {
+            "Condition Description": "Interlock_13",
+            "Sts_Intlk": false
+          },
+          "Interlock_14": {
+            "Condition Description": "Interlock_14",
+            "Sts_Intlk": false
+          },
+          "Interlock_15": {
+            "Condition Description": "Interlock_15",
+            "Sts_Intlk": false
+          }
+        },
+        "Sts_IntlkOK": false
+      }
+    }
+  },
   "params": {
     "inputParams": {
       "position": {
@@ -7,10 +117,25 @@
           "anchor": "50% 50%",
           "angle": "0deg"
         }
-      }
+      },
+      "tagpath": "[SCADA]LWE/Components/Solenoid Valves/FV311"
     }
   },
   "propConfig": {
+    "custom.tags": {
+      "binding": {
+        "config": {
+          "fallbackDelay": 2.5,
+          "mode": "indirect",
+          "references": {
+            "tagpath": "{view.params.inputParams.tagpath}"
+          },
+          "tagPath": "{tagpath}"
+        },
+        "type": "tag"
+      },
+      "persistent": true
+    },
     "params.inputParams": {
       "paramDirection": "input",
       "persistent": true
@@ -289,7 +414,36 @@
               "height": 1,
               "width": 1
             },
+            "propConfig": {
+              "props.params.inputParams.alarm": {
+                "binding": {
+                  "config": {
+                    "path": "/root.custom.alarm"
+                  },
+                  "type": "property"
+                }
+              },
+              "props.params.inputParams.interlock": {
+                "binding": {
+                  "config": {
+                    "path": "/root.custom.interlock"
+                  },
+                  "type": "property"
+                }
+              },
+              "props.params.inputParams.operator": {
+                "binding": {
+                  "config": {
+                    "path": "/root.custom.operator"
+                  },
+                  "type": "property"
+                }
+              }
+            },
             "props": {
+              "params": {
+                "inputParams": {}
+              },
               "path": "HFPG/SCADA/Symbols/_Symbol Overlay"
             },
             "type": "ia.display.view"
@@ -310,19 +464,53 @@
         "type": "ia.container.coord"
       }
     ],
-    "custom": {
-      "alarm": false,
-      "interlock": false,
-      "normallyClosed": true,
-      "on": false,
-      "operator": false
-    },
     "meta": {
       "name": "root"
     },
+    "propConfig": {
+      "custom.alarm": {
+        "binding": {
+          "config": {
+            "expression": "{view.custom.tags.Alarming.Alm_FullStall} ||\r\n{view.custom.tags.Alarming.Alm_IOFault} ||\r\n{view.custom.tags.Alarming.Alm_TransitStall} ||\r\n{view.custom.tags.Alarming.Alm_IntlkTrip}"
+          },
+          "type": "expr"
+        }
+      },
+      "custom.interlock": {
+        "binding": {
+          "config": {
+            "expression": "({view.custom.tags.Interlock.Inp_IntlkOK} \u003d False) ||\r\n({view.custom.tags.Interlock.Inp_NBIntlkOK} \u003d False)\r\n"
+          },
+          "type": "expr"
+        }
+      },
+      "custom.normallyClosed": {
+        "binding": {
+          "config": {
+            "expression": "if({view.custom.tags.General.Cfg_FailOpen}, False, True)"
+          },
+          "type": "expr"
+        }
+      },
+      "custom.on": {
+        "binding": {
+          "config": {
+            "expression": "{view.custom.tags.Control.DeviceOutput.Out}"
+          },
+          "type": "expr"
+        }
+      },
+      "custom.operator": {
+        "binding": {
+          "config": {
+            "expression": "{view.custom.tags.Control.DeviceStatus.StsOper}"
+          },
+          "type": "expr"
+        }
+      }
+    },
     "props": {
-      "direction": "column",
-      "style": {}
+      "direction": "column"
     },
     "type": "ia.container.flex"
   }

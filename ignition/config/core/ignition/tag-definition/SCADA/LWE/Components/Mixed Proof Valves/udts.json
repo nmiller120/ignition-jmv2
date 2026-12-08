@@ -1,0 +1,17 @@
+[
+  {
+    "name": "FV304",
+    "parameters": {
+      "DeviceName": {
+        "dataType": "String",
+        "value": "FV319"
+      },
+      "PLCName": {
+        "dataType": "String",
+        "value": "LWE1"
+      }
+    },
+    "tagType": "UdtInstance",
+    "typeId": "Components/SolenoidValve"
+  }
+]
