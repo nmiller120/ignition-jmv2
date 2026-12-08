@@ -32,10 +32,10 @@
       },
       "General": {
         "Cfg_FailOpen": false,
-        "Description": "FV311",
-        "DeviceName": "FV311",
+        "Description": "FV330",
+        "DeviceName": "FV330",
         "HasInterlock": false,
-        "Label": "FV311"
+        "Label": "FV330"
       },
       "Interlock": {
         "Inp_IntlkOK": false,
@@ -119,6 +119,7 @@
     "custom.tags": {
       "binding": {
         "config": {
+          "bidirectional": true,
           "fallbackDelay": 2.5,
           "mode": "indirect",
           "references": {
@@ -295,7 +296,7 @@
           }
         ],
         "custom": {
-          "tabIndex": 0
+          "tabIndex": 2
         },
         "meta": {
           "name": "Tabs"
@@ -363,6 +364,17 @@
               {
                 "children": [
                   {
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "config": {
+                            "script": "\ttagCmdOper \u003d \"{root}/Control/DeviceControl/CmdOper\".format(root \u003d self.view.params.inputParams.tagpath)\n\ttagCmdProg \u003d \"{root}/Control/DeviceControl/CmdProg\".format(root \u003d self.view.params.inputParams.tagpath)\n\ttagCmdClose \u003d \"{root}/Control/DeviceControl/CmdClose\".format(root \u003d self.view.params.inputParams.tagpath)\n\ttagCmdOpen \u003d \"{root}/Control/DeviceControl/CmdOpen\".format(root \u003d self.view.params.inputParams.tagpath)\n\t# 0 \u003d\u003d Auto\n\tif self.props.controlValue \u003d\u003d 0:\n\t\tsystem.tag.writeBlocking([tagCmdProg], [True])\n\t\n\t# 1 \u003d\u003d Man\n\telif self.props.controlValue \u003d\u003d 1:\n\t\tsystem.tag.writeBlocking([tagCmdOper], [True])\n"
+                          },
+                          "scope": "G",
+                          "type": "script"
+                        }
+                      }
+                    },
                     "meta": {
                       "name": "MultiStateButton"
                     },
@@ -387,7 +399,7 @@
                       }
                     },
                     "props": {
-                      "controlValue": 1,
+                      "controlValue": 0,
                       "orientation": "row",
                       "states": [
                         {
@@ -435,6 +447,17 @@
               {
                 "children": [
                   {
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "config": {
+                            "script": "\ttagCmdOper \u003d \"{root}/Control/DeviceControl/CmdOper\".format(root \u003d self.view.params.inputParams.tagpath)\n\ttagCmdProg \u003d \"{root}/Control/DeviceControl/CmdProg\".format(root \u003d self.view.params.inputParams.tagpath)\n\ttagCmdClose \u003d \"{root}/Control/DeviceControl/CmdClose\".format(root \u003d self.view.params.inputParams.tagpath)\n\ttagCmdOpen \u003d \"{root}/Control/DeviceControl/CmdOpen\".format(root \u003d self.view.params.inputParams.tagpath)\n\t# 0 \u003d\u003d Open\n\tif self.props.controlValue \u003d\u003d 1:\n\t\tsystem.tag.writeBlocking([tagCmdOpen], [True])\n\t\n\t# 1 \u003d\u003d Close\n\telif self.props.controlValue \u003d\u003d 0:\n\t\tsystem.tag.writeBlocking([tagCmdClose], [True])"
+                          },
+                          "scope": "G",
+                          "type": "script"
+                        }
+                      }
+                    },
                     "meta": {
                       "name": "MultiStateButton"
                     },
@@ -459,7 +482,7 @@
                       }
                     },
                     "props": {
-                      "controlValue": 0,
+                      "controlValue": 1,
                       "orientation": "row",
                       "states": [
                         {
@@ -503,128 +526,6 @@
                   }
                 },
                 "type": "ia.container.flex"
-              },
-              {
-                "children": [
-                  {
-                    "custom": {
-                      "selected": false,
-                      "states": [
-                        {
-                          "selectedStyle": {
-                            "backgroundColor": "blue",
-                            "classes": "",
-                            "color": "white"
-                          },
-                          "text": "Auto",
-                          "unselectedStyle": {
-                            "classes": ""
-                          },
-                          "value": 0
-                        },
-                        {
-                          "selectedStyle": {
-                            "backgroundColor": "orange",
-                            "classes": "",
-                            "color": "white"
-                          },
-                          "text": "Manual",
-                          "unselectedStyle": {
-                            "classes": ""
-                          },
-                          "value": 1
-                        }
-                      ]
-                    },
-                    "meta": {
-                      "name": "Button"
-                    },
-                    "position": {
-                      "basis": "80px",
-                      "grow": 1
-                    },
-                    "propConfig": {
-                      "props.style.backgroundColor": {
-                        "binding": {
-                          "config": {
-                            "path": "this.custom.states[0].selectedStyle.backgroundColor"
-                          },
-                          "type": "property"
-                        }
-                      },
-                      "props.style.fontWeight": {
-                        "binding": {
-                          "config": {
-                            "expression": "if({this.custom.selected}, \"bold\", \"normal\")"
-                          },
-                          "type": "expr"
-                        }
-                      }
-                    },
-                    "props": {
-                      "style": {
-                        "classes": "HFPG/TransparentButton",
-                        "color": "black",
-                        "margin": "2px"
-                      }
-                    },
-                    "type": "ia.input.button"
-                  },
-                  {
-                    "meta": {
-                      "name": "Button_0"
-                    },
-                    "position": {
-                      "basis": "80px",
-                      "grow": 1
-                    },
-                    "props": {
-                      "style": {
-                        "classes": "HFPG/TransparentButton",
-                        "color": "black",
-                        "fontWeight": "normal",
-                        "margin": "2px"
-                      }
-                    },
-                    "type": "ia.input.button"
-                  }
-                ],
-                "custom": {
-                  "states": [
-                    {
-                      "selectedStyle": {
-                        "backgroundColor": "blue",
-                        "classes": "",
-                        "color": "white"
-                      },
-                      "text": "Auto",
-                      "unselectedStyle": {
-                        "classes": ""
-                      },
-                      "value": 0
-                    },
-                    {
-                      "selectedStyle": {
-                        "backgroundColor": "orange",
-                        "classes": "",
-                        "color": "white"
-                      },
-                      "text": "Manual",
-                      "unselectedStyle": {
-                        "classes": ""
-                      },
-                      "value": 1
-                    }
-                  ]
-                },
-                "meta": {
-                  "name": "FlexContainer_1"
-                },
-                "position": {
-                  "basis": "70px",
-                  "display": false
-                },
-                "type": "ia.container.flex"
               }
             ],
             "meta": {
@@ -660,6 +561,32 @@
                   "basis": "320px",
                   "grow": 1
                 },
+                "propConfig": {
+                  "props.instances[0].inputParams.inAlarm": {
+                    "binding": {
+                      "config": {
+                        "path": "view.custom.tags.Alarming.Alm_FullStall"
+                      },
+                      "type": "property"
+                    }
+                  },
+                  "props.instances[1].inputParams.inAlarm": {
+                    "binding": {
+                      "config": {
+                        "path": "view.custom.tags.Alarming.Alm_TransitStall"
+                      },
+                      "type": "property"
+                    }
+                  },
+                  "props.instances[2].inputParams.inAlarm": {
+                    "binding": {
+                      "config": {
+                        "path": "view.custom.tags.Alarming.Alm_IOFault"
+                      },
+                      "type": "property"
+                    }
+                  }
+                },
                 "props": {
                   "direction": "column",
                   "elementPosition": {
@@ -673,7 +600,6 @@
                   "instances": [
                     {
                       "inputParams": {
-                        "inAlarm": false,
                         "label": "Full Stall"
                       },
                       "instancePosition": {},
@@ -683,7 +609,6 @@
                     },
                     {
                       "inputParams": {
-                        "inAlarm": false,
                         "label": "Transit Stall"
                       },
                       "instancePosition": {},
@@ -693,7 +618,6 @@
                     },
                     {
                       "inputParams": {
-                        "inAlarm": true,
                         "label": "I/O Fault"
                       },
                       "instancePosition": {},
@@ -710,6 +634,50 @@
                   "useDefaultViewWidth": false
                 },
                 "type": "ia.display.flex-repeater"
+              },
+              {
+                "children": [
+                  {
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "config": {
+                            "script": "\tself.view.custom.tags.Alarming.Inp_Reset \u003d True"
+                          },
+                          "scope": "G",
+                          "type": "script"
+                        }
+                      }
+                    },
+                    "meta": {
+                      "name": "Button"
+                    },
+                    "position": {
+                      "basis": "80px"
+                    },
+                    "props": {
+                      "style": {
+                        "classes": "HFPG/TransparentButton",
+                        "color": "black"
+                      },
+                      "text": "Reset"
+                    },
+                    "type": "ia.input.button"
+                  }
+                ],
+                "meta": {
+                  "name": "FlexContainer"
+                },
+                "position": {
+                  "basis": "40px"
+                },
+                "props": {
+                  "justify": "center",
+                  "style": {
+                    "margin": "10px"
+                  }
+                },
+                "type": "ia.container.flex"
               }
             ],
             "meta": {

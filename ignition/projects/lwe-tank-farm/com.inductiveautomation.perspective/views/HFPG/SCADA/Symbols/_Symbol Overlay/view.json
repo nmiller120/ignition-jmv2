@@ -104,7 +104,7 @@
             "showCloseIcon": true,
             "title": "Generic Faceplate",
             "type": "open",
-            "viewPath": "HFPG/SCADA/Faceplates/Generic Faceplate",
+            "viewPath": "HFPG/SCADA/Faceplates/Valve Faceplate",
             "viewportBound": false
           },
           "scope": "C",
